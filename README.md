@@ -12,3 +12,7 @@ Public research checkpoint, 2026-12-26. This branch records a theoretical and co
 Current results are preliminary AI-assisted research, not independently human-verified findings. They are conditional on the stated models; no real-instrument validation, universal performance guarantee, priority claim, or manuscript readiness is asserted. The documented recovery checkpoint v240 includes 2,484 ZIP entries, including its checksum manifest; some historical original artifacts are still missing. This public branch is a selected public-facing checkpoint, not a full historical Git migration or the private recovery archive.
 
 See [PLAN.md](PLAN.md) and [historical source scope](docs/primary-source-scope.md).
+
+## Private full recovery backup
+
+The repository was changed to private on 2026-12-26. The complete currently preserved v240 recovery ZIP is stored as ordered, checksummed binary parts at [backups/v240](backups/v240/README.md), including the available Git history bundle. The original ZIP can be reconstructed byte-for-byte. Previously missing historical originals remain explicitly identified.

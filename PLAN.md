@@ -9,3 +9,7 @@
 5. Prepare public-facing milestones only after content and provenance review. Preserve private recovery materials separately.
 
 No physical experiments are planned. No submission or acceptance is implied. Independent human verification, original compliant authoring, and venue-specific policy review remain required.
+
+## Private backup maintenance
+
+Preserve each substantial verified recovery checkpoint in this private repository, with a SHA-256 manifest and restore procedure. Keep the Library copy independently. Verify each published part and archive integrity before recording completion. Never force-push or replace the main branch.
