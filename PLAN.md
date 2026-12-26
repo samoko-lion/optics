@@ -19,3 +19,8 @@ Preserve each substantial verified recovery checkpoint in this private repositor
 - Review recent primary mixture-identifiability work and Euclid colour-gradient calibration without conflating scientific targets or claiming priority.
 - Use the visible O1 review receipt and legacy-name crosswalk in [author evidence note](focused_shear/manuscript/AUTHOR_20261226_RESEARCH_PRIORITY_AND_O1_REVIEW_STATUS.md). Human independent O1–O3 proof reproduction remains pending.
 - New author records are ordinary tracked paths on private main in addition to the complete verified ZIP and separate Library copy.
+
+## v242 next gates
+
+- [Grouped primary-source comparison](focused_shear/manuscript/AUTHOR_20261226_FUNCTIONAL_AND_OUTCOME_PRIOR_ART.md) narrows the defensible originality question and separates source weighting conventions from real astronomical estimands.
+- Prioritize independent human O1–O3 proof verdict and a specific priority evaluation, not repeated generic searches.
