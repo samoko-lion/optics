@@ -1,3 +1,14 @@
 # Optics research
 
-This repository hosts research materials for theoretical and computational optics. Research updates are maintained separately on the `bonsi/optics-research` branch.
+Public research checkpoint, 2026-12-26. This branch records a theoretical and computational investigation of information limits in broadband astronomical imaging, motivated by chromatic uncertainty in weak gravitational lensing.
+
+## Current research directions
+
+- Exact identifiability versus ambiguity under specified idealized observation models.
+- Separation of exact identifiability from stability and finite-sample statistical guarantees.
+- Comparison of ideal measurement categories under an explicitly fixed incident-opportunity budget.
+- Transparent provenance, mathematical audit, and a bounded primary-literature review.
+
+Current results are preliminary AI-assisted research, not independently human-verified findings. They are conditional on the stated models; no real-instrument validation, universal performance guarantee, priority claim, or manuscript readiness is asserted. The documented recovery checkpoint v240 includes 2,484 ZIP entries, including its checksum manifest; some historical original artifacts are still missing. This public branch is a selected public-facing checkpoint, not a full historical Git migration or the private recovery archive.
+
+See [PLAN.md](PLAN.md) and [historical source scope](docs/primary-source-scope.md).

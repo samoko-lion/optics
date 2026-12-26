@@ -1,0 +1,11 @@
+# Research plan
+
+## Current checkpoint (2026-12-26)
+
+1. Preserve the distinction between exact-law mathematical results, statistical claims, and physical validation.
+2. Independently reconstruct the key mathematical arguments, record hypotheses and limitations, and retain unresolved cases explicitly.
+3. Complete the primary-literature and priority review. Historical access to Frieden (1967) and the O'Neill annular-aperture erratum (1956) has been resolved; broader novelty is not established.
+4. Maintain auditable provenance and separate original recovered bytes from newly reconstructed documents.
+5. Prepare public-facing milestones only after content and provenance review. Preserve private recovery materials separately.
+
+No physical experiments are planned. No submission or acceptance is implied. Independent human verification, original compliant authoring, and venue-specific policy review remain required.
