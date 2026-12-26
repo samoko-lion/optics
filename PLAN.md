@@ -12,4 +12,4 @@ No physical experiments are planned. No submission or acceptance is implied. Ind
 
 ## Private backup maintenance
 
-Preserve each substantial verified recovery checkpoint in this private repository, with a SHA-256 manifest and restore procedure. Keep the Library copy independently. Verify each published part and archive integrity before recording completion. Never force-push or replace the main branch.
+Preserve each substantial verified recovery checkpoint in this private repository, with a SHA-256 manifest and restore procedure. Keep the Library copy independently. Verify each published part and archive integrity before recording completion. Use the default `main` branch for normal research and backup commits; do not force-push or rewrite history.
