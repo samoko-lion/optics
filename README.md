@@ -9,10 +9,14 @@ Research checkpoint, 2026-12-26. This private repository records a theoretical a
 - Comparison of ideal measurement categories under an explicitly fixed incident-opportunity budget.
 - Transparent provenance, mathematical audit, and a bounded primary-literature review.
 
-Current results are preliminary AI-assisted research, not independently human-verified findings. They are conditional on the stated models; no real-instrument validation, universal performance guarantee, priority claim, or manuscript readiness is asserted. The documented recovery checkpoint v240 includes 2,484 ZIP entries, including its checksum manifest; some historical original artifacts are still missing. The repository contains the complete currently preserved recovery checkpoint in addition to research documentation; this does not reconstruct missing original historical Git history.
+Current results are preliminary AI-assisted research, not independently human-verified findings. They are conditional on the stated models; no real-instrument validation, universal performance guarantee, priority claim, or manuscript readiness is asserted. The documented recovery checkpoint v241 includes 2,485 ZIP entries, including its checksum manifest; some historical original artifacts are still missing. The repository contains the complete currently preserved recovery checkpoint in addition to research documentation; this does not reconstruct missing original historical Git history.
 
 See [PLAN.md](PLAN.md) and [historical source scope](docs/primary-source-scope.md).
 
 ## Private full recovery backup
 
-The repository was changed to private on 2026-12-26. The default `main` branch is the authoritative destination for subsequent research updates and verified backups. The complete currently preserved v240 recovery ZIP is stored as ordered, checksummed binary parts at [backups/v240](backups/v240/README.md), including the available Git history bundle. The original ZIP can be reconstructed byte-for-byte. Previously missing historical originals remain explicitly identified.
+The repository was changed to private on 2026-12-26. The default `main` branch is the authoritative destination for subsequent research updates and verified backups. The complete currently preserved v241 recovery ZIP is stored as ordered, checksummed binary parts at [backups/v241](backups/v241/README.md), including the available Git history bundle. The original ZIP can be reconstructed byte-for-byte. Previously missing historical originals remain explicitly identified.
+
+## Research update (v241)
+
+[Primary literature comparison and O1 review status](focused_shear/manuscript/AUTHOR_20261226_RESEARCH_PRIORITY_AND_O1_REVIEW_STATUS.md). The new author evidence note is tracked directly on main as well as included in the full backup. It records recent mathematical prior art, scientific scope, and the historical source navigation correction; no new theorem or instrument validation. Linked frozen proof leaves are available inside the restored recovery project. [Previous v240 backup](backups/v240/README.md) remains intact.

@@ -13,3 +13,9 @@ No physical experiments are planned. No submission or acceptance is implied. Ind
 ## Private backup maintenance
 
 Preserve each substantial verified recovery checkpoint in this private repository, with a SHA-256 manifest and restore procedure. Keep the Library copy independently. Verify each published part and archive integrity before recording completion. Use the default `main` branch for normal research and backup commits; do not force-push or rewrite history.
+
+## v241 next gates
+
+- Review recent primary mixture-identifiability work and Euclid colour-gradient calibration without conflating scientific targets or claiming priority.
+- Use the visible O1 review receipt and legacy-name crosswalk in [author evidence note](focused_shear/manuscript/AUTHOR_20261226_RESEARCH_PRIORITY_AND_O1_REVIEW_STATUS.md). Human independent O1–O3 proof reproduction remains pending.
+- New author records are ordinary tracked paths on private main in addition to the complete verified ZIP and separate Library copy.
