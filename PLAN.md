@@ -24,3 +24,7 @@ Preserve each substantial verified recovery checkpoint in this private repositor
 
 - [Grouped primary-source comparison](focused_shear/manuscript/AUTHOR_20261226_FUNCTIONAL_AND_OUTCOME_PRIOR_ART.md) narrows the defensible originality question and separates source weighting conventions from real astronomical estimands.
 - Prioritize independent human O1–O3 proof verdict and a specific priority evaluation, not repeated generic searches.
+
+## v243 next gates
+
+- Use the [O1–O3 navigation crosswalk](focused_shear/manuscript/AUTHOR_20261226_COLD_READER_O1_O3_NESTED_NAVIGATION.md) with existing review-status and human checklists. Independent human verdict remains pending; navigation and agent receipts cannot substitute for it.
