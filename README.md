@@ -12,13 +12,13 @@
 | [候选稿](research/manuscripts/) | 13 份候选稿与证明稿 |
 | [数学理论](research/theory/) | 833 份按光瞳、统计、模型和目标分类的理论材料 |
 | [审查与复核](research/reviews/) | 1120 份按主题和审核类型归档的记录 |
-| [文献](research/literature/) | 56 份相关文献与优先权研究 |
+| [文献](research/literature/) | 57 份相关文献与优先权研究 |
 | [作者研究记录](research/notes/) | 287 份作者侧论证、问题、进度材料 |
 | [复现材料](research/reproducibility/) | 152 份已有代码、输入、输出、复核记录 |
 | [图件](research/figures/) | 9 份既有图件 |
 | [早期课题](research/early-projects/) | 36 份早期研究快照和说明 |
 
-[中文研究概述](research/notes/general/foundations/AUTHOR_TWO_MANUSCRIPTS_EXECUTIVE_SUMMARY_ZH.md) · [当前计划](PLAN.md) · [人工复核清单](research/reviews/general/editorial/foundations/AUTHOR_HUMAN_LED_REPRODUCIBILITY_SIGNOFF_CHECKLIST.md) · [最新文献对照](research/literature/AUTHOR_20261227_LOGISTIC_FINITE_AND_NONPOLYNOMIAL_FUNCTIONAL_PRIOR_ART.md)
+[中文研究概述](research/notes/general/foundations/AUTHOR_TWO_MANUSCRIPTS_EXECUTIVE_SUMMARY_ZH.md) · [当前计划](PLAN.md) · [人工复核清单](research/reviews/general/editorial/foundations/AUTHOR_HUMAN_LED_REPRODUCIBILITY_SIGNOFF_CHECKLIST.md) · [最新文献对照](research/literature/AUTHOR_20261227_HEMISPHERICAL_ZONOID_AND_DYNAMIC_LOGIT_IDENTIFICATION_PRIOR_ART.md)
 
 ## 保存与出处
 

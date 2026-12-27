@@ -13,3 +13,4 @@
 - [source-targets/](source-targets/) · 3 份
 
 - [有限 Logistic 混合和非多项式泛函先例](AUTHOR_20261227_LOGISTIC_FINITE_AND_NONPOLYNOMIAL_FUNCTIONAL_PRIOR_ART.md)
+- [半球核、zonoid 与动态 Logit 泛函识别先例](AUTHOR_20261227_HEMISPHERICAL_ZONOID_AND_DYNAMIC_LOGIT_IDENTIFICATION_PRIOR_ART.md)
