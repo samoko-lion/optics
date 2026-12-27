@@ -33,3 +33,8 @@ Preserve each substantial verified recovery checkpoint in this private repositor
 
 - [Literature comparison](focused_shear/manuscript/AUTHOR_20261227_DIVERSITY_PRECEDENTS_AND_SPECTRAL_VALUE.md): place the candidate in the historical context of restricted spectral-spatial source models and conditional physical relevance, without claiming a new proof.
 - Independently verify the already archived O1–O3 proofs and separate candidate; assess scope-specific primary sources, no generic novelty or practical performance claims.
+
+
+## v245 — contemporary diversity precedent and source audit
+
+[Research-preparation literature evidence](focused_shear/manuscript/AUTHOR_20261227_CONTEMPORARY_DIVERSITY_AND_SOURCE_AUDIT.md) records a directly inspected 2024 gray-world assumption, the accessible Cramér–Wold author preprint, scope corrections for projection and model-discrepancy literature, and scientific negative controls. The 1962 original full text, independent human O1–O3 verdict, and priority remain open. No new theorem or simulation.
