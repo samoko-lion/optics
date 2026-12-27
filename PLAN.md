@@ -38,3 +38,8 @@ Preserve each substantial verified recovery checkpoint in this private repositor
 ## v245 — contemporary diversity precedent and source audit
 
 [Research-preparation literature evidence](focused_shear/manuscript/AUTHOR_20261227_CONTEMPORARY_DIVERSITY_AND_SOURCE_AUDIT.md) records a directly inspected 2024 gray-world assumption, the accessible Cramér–Wold author preprint, scope corrections for projection and model-discrepancy literature, and scientific negative controls. The 1962 original full text, independent human O1–O3 verdict, and priority remain open. No new theorem or simulation.
+
+
+## v246 — scientific uses of cubic and logarithmic spectrum statistics
+
+[Scientific-context evidence note](focused_shear/manuscript/AUTHOR_20261227_SPECTRAL_STATISTICS_SCIENTIFIC_APPLICATIONS.md) records published examples of a passband-weighted geometric effective wavelength (2012) and a transition-specific cubic fluorescence spectral statistic used in radiative-lifetime estimation (2017), alongside independent scientific context and negative controls. These are not unweighted incident-moment applications or proof of shear calibration. No new theorem or simulation; independent human review remains open.

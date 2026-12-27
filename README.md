@@ -9,13 +9,13 @@ Research checkpoint, 2026-12-27. This private repository records a theoretical a
 - Comparison of ideal measurement categories under an explicitly fixed incident-opportunity budget.
 - Transparent provenance, mathematical audit, and a bounded primary-literature review.
 
-Current results are preliminary AI-assisted research, not independently human-verified findings. They are conditional on the stated models; no real-instrument validation, universal performance guarantee, priority claim, or manuscript readiness is asserted. The documented recovery checkpoint v245 includes 2,489 ZIP entries, including its checksum manifest; some historical original artifacts are still missing. The repository contains the complete currently preserved recovery checkpoint in addition to research documentation; this does not reconstruct missing original historical Git history.
+Current results are preliminary AI-assisted research, not independently human-verified findings. They are conditional on the stated models; no real-instrument validation, universal performance guarantee, priority claim, or manuscript readiness is asserted. The documented recovery checkpoint v246 includes 2,490 ZIP entries, including its checksum manifest; some historical original artifacts are still missing. The repository contains the complete currently preserved recovery checkpoint in addition to research documentation; this does not reconstruct missing original historical Git history.
 
 See [PLAN.md](PLAN.md) and [historical source scope](docs/primary-source-scope.md).
 
 ## Private full recovery backup
 
-The repository was changed to private on 2026-12-26. The default `main` branch is the authoritative destination for subsequent research updates and verified backups. The complete currently preserved v245 recovery ZIP is stored as ordered, checksummed binary parts at [backups/v245](backups/v245/README.md), including the available Git history bundle. The original ZIP can be reconstructed byte-for-byte. Previously missing historical originals remain explicitly identified.
+The repository was changed to private on 2026-12-26. The default `main` branch is the authoritative destination for subsequent research updates and verified backups. The complete currently preserved v246 recovery ZIP is stored as ordered, checksummed binary parts at [backups/v246](backups/v246/README.md), including the available Git history bundle. The original ZIP can be reconstructed byte-for-byte. Previously missing historical originals remain explicitly identified.
 
 ## Research update (v241)
 
@@ -37,3 +37,8 @@ The repository was changed to private on 2026-12-26. The default `main` branch i
 ## v245 — contemporary diversity precedent and source audit
 
 [Research-preparation literature evidence](focused_shear/manuscript/AUTHOR_20261227_CONTEMPORARY_DIVERSITY_AND_SOURCE_AUDIT.md) records a directly inspected 2024 gray-world assumption, the accessible Cramér–Wold author preprint, scope corrections for projection and model-discrepancy literature, and scientific negative controls. The 1962 original full text, independent human O1–O3 verdict, and priority remain open. No new theorem or simulation.
+
+
+## v246 — scientific uses of cubic and logarithmic spectrum statistics
+
+[Scientific-context evidence note](focused_shear/manuscript/AUTHOR_20261227_SPECTRAL_STATISTICS_SCIENTIFIC_APPLICATIONS.md) records published examples of a passband-weighted geometric effective wavelength (2012) and a transition-specific cubic fluorescence spectral statistic used in radiative-lifetime estimation (2017), alongside independent scientific context and negative controls. These are not unweighted incident-moment applications or proof of shear calibration. No new theorem or simulation; independent human review remains open.
