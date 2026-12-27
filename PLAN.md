@@ -10,6 +10,8 @@
 | P1 | 复现与出处 | 保留既有核查、收据与原始成员，不把代理复核当人工验证 |
 | P2 | 写作与审稿准备 | 人类负责正式文本；检查期刊规范，不承诺刊发 |
 
+[五卷候选推导](research/notes/general/foundations/Optics-七阶段研究总览.md)已归档。下一轮人审优先核对第五卷 §§3–4 的算子分离和零频条件、[§5.2 的 Abel 端点反例与修订](research/reviews/annular-pupil/mathematical/labels-and-masks/Optics-V-反例导向复审.md)，以及[第三卷 §3.3](research/theory/annular-pupil/spectral-information/Optics-III-spectral.md) 的有限计数下界。
+
 [人审清单](research/reviews/general/editorial/foundations/AUTHOR_HUMAN_LED_REPRODUCIBILITY_SIGNOFF_CHECKLIST.md) · [文献](research/literature/AUTHOR_20261227_FINITE_SCALE_MIXING_AND_EARLY_PHOTOMETRY.md) · [研究总览](research/README.md)
 
 新普通文件按研究用途直接提交私有 main，阶段里程碑更新具体研究目录和 Git 提交。历史出处、旧版目录和恢复记录单独放在 docs/provenance；backups 为冻结的旧快照，不再新增内容。

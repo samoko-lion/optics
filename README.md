@@ -4,17 +4,19 @@
 
 **当前阶段：** 候选理论、文献对照与代理复审已形成；独立人工证明、严格优先权与科学适用性仍待验收。未宣称投稿成功、真实仪器验证或新的无条件定理。
 
+[七阶段研究总览](research/notes/general/foundations/Optics-七阶段研究总览.md) · [第五卷反例导向复审](research/reviews/annular-pupil/mathematical/labels-and-masks/Optics-V-反例导向复审.md) · [复现材料与证书](research/reproducibility/spectral-information/README.md)
+
 ## 研究目录
 
 | 目录 | 内容 |
 | --- | --- |
 | [研究总览](research/README.md) | 研究路线、各类成果的入口 |
 | [候选稿](research/manuscripts/) | 13 份候选稿与证明稿 |
-| [数学理论](research/theory/) | 833 份按光瞳、统计、模型和目标分类的理论材料 |
-| [审查与复核](research/reviews/) | 1120 份按主题和审核类型归档的记录 |
-| [文献](research/literature/) | 58 份相关文献与优先权研究 |
-| [作者研究记录](research/notes/) | 287 份作者侧论证、问题、进度材料 |
-| [复现材料](research/reproducibility/) | 152 份已有代码、输入、输出、复核记录 |
+| [数学理论](research/theory/) | 838 份按光瞳、统计、模型和目标分类的理论材料 |
+| [审查与复核](research/reviews/) | 1122 份按主题和审核类型归档的记录 |
+| [文献](research/literature/) | 60 份相关文献与优先权研究 |
+| [作者研究记录](research/notes/) | 288 份作者侧论证、问题、进度材料 |
+| [复现材料](research/reproducibility/) | 161 份已有代码、输入、输出、复核记录 |
 | [图件](research/figures/) | 9 份既有图件 |
 | [早期课题](research/early-projects/) | 36 份早期研究快照和说明 |
 

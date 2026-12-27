@@ -10,5 +10,6 @@
 - [author_arithmetic_check/](author_arithmetic_check/) · 39 份
 - [previous-runs/](previous-runs/) · 54 份
 - [receipt-extracts/](receipt-extracts/) · 5 份
+- [spectral-information/](spectral-information/README.md) · 9 份，含第五卷证书与验算脚本
 
 原模块内部层级和相对文件路径保留，已有收据保留原状态。

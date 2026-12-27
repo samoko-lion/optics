@@ -2,6 +2,8 @@
 
 各目录存放实际文件，而非仅索引链接。文件保留历史 basename；内容不因目录移动改变，只有少量 Markdown 内部链接适配新路径；原始布局与逐字节原始内容保留在 v248 完整备份。
 
+[七阶段研究总览](notes/general/foundations/Optics-七阶段研究总览.md) · [理论优先权核查](literature/general/Optics-理论优先权核查.md) · [数学复核记录](reviews/general/mathematical/foundations/Optics-数学复核记录.md) · [第五卷反例导向复审](reviews/annular-pupil/mathematical/labels-and-masks/Optics-V-反例导向复审.md) · [复现材料与证书](reproducibility/spectral-information/README.md)
+
 | 目录 | 用途 |
 | --- | --- |
 | [manuscripts](manuscripts/) | 核心候选稿及完整证明候选稿 |

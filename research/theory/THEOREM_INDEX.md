@@ -3,6 +3,12 @@
 先按科学问题查阅下列最新证明，再打开配对独立复审；不必逐个阅读历史阶段。数学与物理范围复审是静态论证质量检查，不是同行评审发表、实测仪器校准或有限光子实验复现。各结论均限于自己的模型、先验与观测定义。
 
 
+### 宽带成像五卷候选推导与复审
+
+[Ⅰ　O1–O3 与 S2](annular-pupil/spectral-information/Optics-I-O1-O3-S2.md) · [Ⅱ　解析标签 A1–A7](annular-pupil/spectral-information/Optics-II-A1-A7.md) · [Ⅲ　测光与有限计数](annular-pupil/spectral-information/Optics-III-spectral.md) · [Ⅳ　透明圆孔与形状](clear-pupil/shape-and-targets/Optics-IV-Airy.md) · [Ⅴ　标签最小数](annular-pupil/spectral-information/Optics-V-labels.md)
+
+[七阶段总览](../notes/general/foundations/Optics-七阶段研究总览.md)汇总模型和结论。第五卷 §5.2 的 Abel 引理只推出 $[a,c)$ 上的结论，右端原子由下一段处理。详见[反例及修订文字](../reviews/annular-pupil/mathematical/labels-and-masks/Optics-V-反例导向复审.md)与[有限算例证书](../reproducibility/spectral-information/README.md)。完整证明待独立人审。
+
 ### v170 当前最锋利的单色全联合信息边界
 
 [单色真实源的锐利空间圆盘阈值](apodized-pupil/mathematical-structure/SCIENCE_INTEGER_POLYNOMIAL_APODIZER_SHARP_MONOCHROME_DISK_RADIUS_THRESHOLD.md) — [数学一审](../reviews/apodized-pupil/mathematical/mathematical-structure/SCIENCE_INTEGER_POLYNOMIAL_APODIZER_SHARP_MONOCHROME_DISK_RADIUS_THRESHOLD_MATH_REVIEW.md)、[第二独立数学](../reviews/apodized-pupil/mathematical/mathematical-structure/SCIENCE_INTEGER_POLYNOMIAL_APODIZER_SHARP_MONOCHROME_DISK_RADIUS_THRESHOLD_SECOND_MATH_REVIEW.md)、[物理](../reviews/apodized-pupil/physical/mathematical-structure/SCIENCE_INTEGER_POLYNOMIAL_APODIZER_SHARP_MONOCHROME_DISK_RADIUS_THRESHOLD_PHYSICAL_REVIEW.md)。固定已知 m≥1、内部单色真源 s*、准入圆盘 R，竞争源无限谱也允许。R≤j0s*（含等号）所有单色真源唯一；R>j0s* 每个半径均有弥散单色/连续谱真同律正反例。只说存在，并非以上半径所有真源都混叠。无有限计数分辨率含义。[Salo–Shahgholian 经典 Helmholtz 正性半径先例](../literature/polarization/SCIENCE_PRIMARY_SALO_SHAHGHOLIAN_BESSEL_ZERO_SUPPORT_THRESHOLD_SCOPE.md)，不将数学零点机制本身作为光学逆问题新颖性保证。
