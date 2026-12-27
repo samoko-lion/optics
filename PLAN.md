@@ -1,50 +1,21 @@
-# Research plan
+# Research plan｜当前任务与验收标准
 
-## Current checkpoint (2026-12-27)
+## 研究主线
 
-1. Preserve the distinction between exact-law mathematical results, statistical claims, and physical validation.
-2. Independently reconstruct the key mathematical arguments, record hypotheses and limitations, and retain unresolved cases explicitly.
-3. Complete the primary-literature and priority review. Historical access to Frieden (1967) and the O'Neill annular-aperture erratum (1956) has been resolved; broader novelty is not established.
-4. Maintain auditable provenance and separate original recovered bytes from newly reconstructed documents.
-5. Prepare public-facing milestones only after content and provenance review. Preserve private recovery materials separately.
+确定校准宽带成像的目标特异性信息边界，区分精确可辨识性、有限样本稳定性及真实科学目标的适用条件。研究以数学理论、公开文献和现存可复现证据为基础。
 
-No physical experiments are planned. No submission or acceptance is implied. Independent human verification, original compliant authoring, and venue-specific policy review remain required.
+## 当前关口
 
-## Private backup maintenance
+| 优先级 | 任务 | 验收 |
+|---|---|---|
+| P0 | O1–O3 独立人工复核 | 逐条检查假设、推理与边界，依据原证明源给出明确判决；代理复审不代替人工验收。 |
+| P0 | 严格优先权与近邻先例 | 精确列出一手文献定理适用范围，限定主张，不以检索未发现当作首创证明。 |
+| P1 | 科学意义与目标范围 | 阐明所讨论统计量对应的真实分布、观测与辅助条件；不要把测光/荧光先例直接当作剪切验证。 |
+| P1 | 复现和出处 | 保持现有检查代码、收据、历史源的对应，有缺失则标明。 |
+| P2 | 写作准备 | 人工负责原文，审慎核验稿件内容及期刊要求，不声称已满足投稿标准。 |
 
-Preserve each substantial verified recovery checkpoint in this private repository, with a SHA-256 manifest and restore procedure. Keep the Library copy independently. Verify each published part and archive integrity before recording completion. Use the default `main` branch for normal research and backup commits; do not force-push or rewrite history.
+## 协作
 
-## v241 next gates
+新文献工作放在 `focused_shear/literature/`，证明清单索引放在 `focused_shear/proofs/`，审计入口放在 `focused_shear/reviews/`。已冻结的源文件和相对引用保留原路径。里程碑通过后更新研究入口与完整备份，保留版本历史；不能以备份次数计作科研突破。
 
-- Review recent primary mixture-identifiability work and Euclid colour-gradient calibration without conflating scientific targets or claiming priority.
-- Use the visible O1 review receipt and legacy-name crosswalk in [author evidence note](focused_shear/manuscript/AUTHOR_20261226_RESEARCH_PRIORITY_AND_O1_REVIEW_STATUS.md). Human independent O1–O3 proof reproduction remains pending.
-- New author records are ordinary tracked paths on private main in addition to the complete verified ZIP and separate Library copy.
-
-## v242 next gates
-
-- [Grouped primary-source comparison](focused_shear/manuscript/AUTHOR_20261226_FUNCTIONAL_AND_OUTCOME_PRIOR_ART.md) narrows the defensible originality question and separates source weighting conventions from real astronomical estimands.
-- Prioritize independent human O1–O3 proof verdict and a specific priority evaluation, not repeated generic searches.
-
-## v243 next gates
-
-- Use the [O1–O3 navigation crosswalk](focused_shear/manuscript/AUTHOR_20261226_COLD_READER_O1_O3_NESTED_NAVIGATION.md) with existing review-status and human checklists. Independent human verdict remains pending; navigation and agent receipts cannot substitute for it.
-
-## v244 next gates
-
-- [Literature comparison](focused_shear/manuscript/AUTHOR_20261227_DIVERSITY_PRECEDENTS_AND_SPECTRAL_VALUE.md): place the candidate in the historical context of restricted spectral-spatial source models and conditional physical relevance, without claiming a new proof.
-- Independently verify the already archived O1–O3 proofs and separate candidate; assess scope-specific primary sources, no generic novelty or practical performance claims.
-
-
-## v245 — contemporary diversity precedent and source audit
-
-[Research-preparation literature evidence](focused_shear/manuscript/AUTHOR_20261227_CONTEMPORARY_DIVERSITY_AND_SOURCE_AUDIT.md) records a directly inspected 2024 gray-world assumption, the accessible Cramér–Wold author preprint, scope corrections for projection and model-discrepancy literature, and scientific negative controls. The 1962 original full text, independent human O1–O3 verdict, and priority remain open. No new theorem or simulation.
-
-
-## v246 — scientific uses of cubic and logarithmic spectrum statistics
-
-[Scientific-context evidence note](focused_shear/manuscript/AUTHOR_20261227_SPECTRAL_STATISTICS_SCIENTIFIC_APPLICATIONS.md) records published examples of a passband-weighted geometric effective wavelength (2012) and a transition-specific cubic fluorescence spectral statistic used in radiative-lifetime estimation (2017), alongside independent scientific context and negative controls. These are not unweighted incident-moment applications or proof of shear calibration. No new theorem or simulation; independent human review remains open.
-
-
-## v247 — historical spectral definition and observed spatial mixing
-
-[Historical source and observed-data comparison](focused_shear/manuscript/AUTHOR_20261227_HISTORICAL_SPECTRAL_AND_OBSERVED_MIXING_SCOPE.md) records the 1982 original-author log-wavelength precedent, response conventions, model-based mass comparison, and observed SPIDER and NGC 604 spectral complexity with explicit inference boundaries. No new theorem or simulation. Human proof and scoped priority review remain open.
+[人审清单](focused_shear/manuscript/AUTHOR_HUMAN_LED_REPRODUCIBILITY_SIGNOFF_CHECKLIST.md) · [文献索引](focused_shear/literature/README.md) · [归档与目录规范](docs/PROJECT_LAYOUT.md)

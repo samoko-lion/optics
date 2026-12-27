@@ -1,0 +1,71 @@
+<!-- Independent mathematics and physical scope reviews PASS. New proof record. -->
+
+# Finite ordered spectral islands: exact interval cubic shift classifier plus actual isolated singleton-chain peeling
+
+**New synthesis and precise additional mixed interval/singleton sufficient theorem, independent mathematical and physical scope review required.** No arbitrary compact hull necessity, covariance, finite counts, optical computation or hardware. Distinguish complete result for finite union of actual nondegenerate closed intervals from partial sufficiency when isolated spectral singletons occur.
+
+## 1. Exact fixed model and statement
+
+Known calibrated normalized hard annulus D_1−D_rho, fixed 0<rho<1, positive compact admitted cutoff bracket, unit true gain and zero displacement, registered native square, compact spatial support K with interior for positive counterpairs. Unknown broad unit positive joint P(ds,dx); complete exact actual ordinary HIT mean on nonempty open 2D pose patch with true MISS complement. Same statements for known ideal category finite submeasure on the indicated admitted spectral set (no independent mass or retained-count normalization). Fix admitted E=C ∪ A, where C finite union of disjoint actual nondegenerate closed positive intervals (positive gaps), A finite set of isolated singleton colors disjoint from C. All positive measures on this actual E, including continuum-supported atoms anywhere in C, allowed. If E only a collection of hulls containing a possibly sparse unknown allowed set, necessity below is not implied. Raw pure incident target ∫s³dP.
+
+1. If A empty (finite union of actual nondegenerate intervals), cubic identified iff
+
+    C ∩ (C/rho) = empty.                                      (1)
+
+No individual interval width guard needed in statement; (1) implies each individual interval ratio strictly below 1/rho. If (1) fails, actual counterpair supported on one/two short subintervals of C; singleton colors elsewhere if any do not remove it.
+
+2. If A nonempty and (1) holds, classify its finite maximal consecutive scaling chains
+    a_0, a_1=a_0/rho, ..., a_m=a_0/rho^m
+with all listed colors in A, and neither rho a_0 nor a_m/rho in A. Single member allowed m=0. These chains partition A (finite directed graph, strictly increasing scaling).
+
+For each chain call left terminal exposed if rho a_0 ∉ C, right terminal exposed if a_m/rho ∉ C. If each chain has at least one exposed terminal, the complete actual ordinary field identifies the entire signed spatial measure of each singleton color and the overall cubic scalar. This includes all finite pure singleton E as C empty, all extreme-singleton cases in two-island narrow chart, and some interior chains. It does not require a global separation of all of E and E/rho; internal exact shifts between the singleton colors permitted.
+
+3. When (1) holds but some atomic chain has both terminal thresholds covered by continuum intervals, the present pruning theorem does not decide cubic. We derive its exact internal entire-characteristic linear relations, and specify the missing terminal isolation step. No inference of actual positive alias from that absence.
+
+## 2. Actual physical split and finite interval classification
+
+For equal actual fields real signed joint difference D, compact pose-bandwidth and known native-square multiplier give zero all-direction true pre-square difference. Let P_clip be true clear OTF, P_nat(y)=1−(4/pi)∫_0^y sqrt(1−v²)dv its native active analytic germ. Central signed annular parity with saturated mixed cross yields genuine native summed clear zero germ and its actual clipped arithmetic lip-average zero:
+
+    S_clip(t)=∫[P_clip(st)+rho²P_clip(st/rho)] exp(−it e·x)dD=0
+    for every t≥0 and real unit e.                              (2)
+
+This is exact same-source analytic inference, not a measured independent component. Antecedent SCIENCE_HARD_ANNULUS_DISCONNECTED_COMPACT_SPECTRAL_SUPPORT_SHIFT_SEPARATION_SCALAR_RECOVERY.md with _independent_redteam_audit_20261224.md (7059 B).
+
+If E=C and (1) holds, the actual finite pure clear-threshold cluster theorem in that donor applies to disjoint compact threshold families (same condition in log coordinate C_log∩(C_log−log rho)=empty); hence cubic scalar exact recovery. To recall the relevant reason: finite positive-distance opposite-type threshold clusters allow consecutive genuine all-active-subset native zero identities on physical gap intervals; subtract neighboring gap native identities to isolate every pure-type family cluster. Sum all outer and inner isolated pieces to obtain both genuine native clear germs separately zero. Real directional z³ Taylor coefficients of P_nat(sz) and P_nat(sz/rho) against exp(−iz e·x) give respectively (2/pi)∫s(e·x)²+(2/(3pi))∫s³ and (2/(pi rho))∫s(e·x)²+(2/(3pi rho³))∫s³ equal zero, so cubic zero after subtracting rho^(-1) times first. This invokes no extra component observation.
+
+Necessity: if C∩(C/rho) nonempty, some actual interval I_i scaled by1/rho meets some I_j; because intervals ordered, only i≤j possible (the higher shifted interval cannot meet lower). If i=j, that interval has width ratio≥1/rho and the accepted connected hard-annulus pure-cubic scalar alias embeds in its admitted support. If i<j and shifted intersection positive length, choose genuine short compact interior paired supports J, J/rho of the two actual intervals. Previously audited strict vector cofactor actual radial null SCIENCE_ANNULAR_STRICT_OVERLAP_GENERAL_CUBIC_ALIAS.md provides bounded finite radial-polynomial spectral coefficients with literal raw cubic DC pairing 54(1−rho²)(rho^(-3)+rho^(-4))∫psi(s) s^11 ds>0 for nonnegative nonzero compact test psi in low J, after true high Jacobian. If i<j and intersection exactly one point, positive interval widths imply either right low endpoint a_* meets left high endpoint a_*/rho (orientation +) or left low endpoint a_* meets right high endpoint a_*/rho (orientation −). Use accepted disconnected endpoint Green radial null on sufficiently short one-sided intervals separately within these actual supports:
+    SCIENCE_HARD_ANNULUS_FINITE_STEP_BINARY_MASK_CUBIC_WIDTH_OBSTRUCTION.md
+    plus _independent_redteam_audit_20261223.md and distinct independent physical scope audit.
+Its ordinary pre-lift coefficients have mass zero, cubic DC ±54(rho^(-2)−1)(1+rho^(-1))/(a_* (a_*/rho))!=0. Orientation sign negative for +, positive for −. No spectral seam distributions added; physical middle derivative radicals and active flags identical. Same exact coefficients used in pending two-interval synthesis SCIENCE_HARD_ANNULUS_TWO_NARROW_CLOSED_ISLANDS_EXACT_CUBIC_AND_SINGLETON.md, not a limit argument. Both strict and contact pre-lift radial nulls have exact mass zero.
+
+Positive pure scalar lift as usual: real compact smooth spatial unit bump chi in int K; signed bounded joint density Σ_j f_j(s)(−Delta_x)^j chi. Its marginal f0, true mass zero, cubic DC nonzero; pre-square true radial transfer zero, square integration preserves zero. Small opposite amplitudes on common unit spectral positive reserve on chosen actual intervals × spatial baseline strictly positive on supp chi give normalized positive compact counterpair. Other colors including admitted singleton atoms may be common identical positive reserve (choose any fixed probabilities if desired); no change in alias. No q fixed. For i=j the connected pure polynomial author SCIENCE_HARD_ANNULUS_PURE_SPECTRAL_POLYNOMIAL_EXACT_CLASSIFIER_SEPARATION_THRESHOLD.md already proves same normalized pure scalar counterpair for contact or overlap. Thus if (1) fails, genuine actual full-law cubic ambiguity, regardless singleton set or mixed cross geometry.
+
+## 3. Exact local matched-atom relation via true physical threshold
+
+For each singleton color a∈A write signed spatial measure D_a=D({a},dx), and entire directional G_a(z)=∫exp(−iz e·x)dD_a. Use reciprocal threshold coordinate v=1/t. A singleton a contributes outer branch P_clip(a t)G_a(t), and inner rho²P_clip((a/rho)t)G_a(t); their threshold coordinates a and a/rho, respectively. Continuum threshold-coordinate set C∪(C/rho) compact. Atom thresholds themselves finite set.
+
+Consider an isolated atom threshold coordinate v_* outside C∪(C/rho), perhaps shared by at most two atoms (outer one of color v_* and inner one of color rho v_*). In a sufficiently small open real frequency neighborhood of t_*=1/v_*, the only branches changing at t_* are these matched atom branches. Every other continuum/atom clear branch stays either wholly active or wholly extinct in this neighborhood when classified pointwise in s. More rigorously, threshold set of all other branches compact and separated from v_*, hence positive frequency margin; on a smaller real interval separating their active/inactive subsets uniformly, their active native kernels and compact x factor extend holomorphically to a complex neighborhood about t_*; inactive ones zero. Thus actual equation (2) reads there
+
+    0 = B(t)+P_clip(v_* t) A_*(t),                             (3)
+
+where B analytic across t_* from these other fixed-status branches, and A_* is entire sum of either one or both matched source functions, with weights 1 outer and rho² inner. At t>t_* slightly, matched term extinct exactly; B(t)=0 on nonempty real interval. Hence B identically zero on common local analytic neighborhood. At t<t_* slightly, matched P_clip positive, so A_*(t)=0 on real interval and A_*=0 entire by compact x analyticity. This uses positive actual clipped support and protected threshold only. No conjugation, differentiation across moving optical cutoffs, synthetic channel, or presumed regularity of conditional spectra. Applies for each direction and also at real signed measures with atoms elsewhere. We used geometric separation from ALL continuum thresholds, not just measure-zero endpoints.
+
+For fixed chain a_0,...,a_m, each internal threshold v=a_i=a_(i−1)/rho for 1≤i≤m is ALWAYS isolated from C∪(C/rho): v∈A disjoint C, rho v=a_(i−1)∈A disjoint C. Other atom thresholds at v can be only these two as scaling injective; thus (3) gives exact entire relation
+
+    G_(a_i)(z) + rho² G_(a_(i−1))(z) = 0,    1≤i≤m.            (4)
+
+In particular G_(a_i)=(-rho²)^i G_(a_0) on every directional ray, and real signed spatial measures obey same proportional relation by all-angle Fourier uniqueness. This is a genuine actual constraint, not arbitrary assigned branch summaries.
+
+At left terminal v=a_0, there is no neighboring atom with inner threshold there by maximality. It is outside C since singleton and isolated from C/rho iff rho a_0∉C. So when left exposed, (3) with just outer G_a0 gives G_a0=0. At right terminal v=a_m/rho, no neighboring atom outer threshold there by maximality; outside C/rho since rho v=a_m∈A, isolated from C iff a_m/rho∉C. Thus when right exposed, (3) gives rho²G_am=0. Either exposed endpoint annihilates entire chain via (4), rho>0 invertible. If each chain exposed one end, all D_a vanish (all-angle Fourier uniqueness). If C empty this already proves full finite atom equality of joint difference, consistent with earlier finite discrete-color cutoff peeling.
+
+Remove all such singleton contributions from true physical and analytic clear sums: net equal actual full law for continuum difference (their actual annular contributions literally zero since D_a=0). When all chains peeled and (1) holds, §2's finite interval sufficiency gives ∫_C s³ dD=0, total cubic zero. No additional individual group reconstruction claim for continuum part. Even one chain with internal touching matched atom thresholds permitted; atom-only contacts do not create ordinary interval Green counterpair.
+
+## 4. Both-end covered chains: precise remaining issue, not nonidentifiability
+
+If rho a_0∈C and a_m/rho∈C, each terminal threshold lies in compact continuum threshold-coordinate range. A continuum branch can switch active/inactive in every frequency neighborhood, or may itself have an endpoint spectral atom exactly matching the singleton. The proof of local analytic B(t) in (3) fails for those terminal thresholds, so this proof cannot force G_a0=0. Internal equations (4) still hold, and can remove any independently exposed chains; a chain with both ends covered is not made exposed by removing other singleton chains, since obstruction is fixed continuum support.
+
+Concrete predeclared geometry with no continuum pair shift contact and one blocked singleton: rho=1/2, C=[9/10,11/10]∪[39/10,41/10], A={2}. Then C/rho=[9/5,11/5]∪[39/5,41/5], disjoint C. But rho*2=1∈C and 2/rho=4∈C, so neither terminal of this singleton exposed. Actual low continuum inner threshold contains v=2, high continuum outer threshold contains v=4. No other singleton to form internal relation. This is NOT an actual ambiguity witness. Arbitrary joint continuum profiles may still be constrained by exact global same-source clear/cross identities; equal actual law can impose more than these local guards. Finite-atom injectivity also cannot be directly applied with arbitrary intervals present. Needed new theorem would isolate/relate terminal aggregate without analytic B or construct genuine compact positive terminal-linked null. No such result here.
+
+For two spectral islands at least one singleton, the chain is necessarily exposed: an extreme singleton at minimum color has no lower continuum rho a_0, or maximum color has no higher continuum a_m/rho. More generally any singleton chain spanning minimum or maximum actual admitted color is exposed. The theorem goes beyond just extremal atoms via chains of matched thresholds, including interior ones with one free end. If A empty and C consists of finitely many nondegenerate intervals, condition (1) is globally exact; if any pair intersects, local alias embeds, otherwise finite pure-cluster recovery holds. Mixed chains unresolved only in the specified both-end covered regime, not an assertion of arbitrary singleton/cross-contact obstruction.
+
+No covariance or normalized selected-moment result, noisy/finite counts, arbitrary masks, arbitrary compact supports with holes not admitted, hardware or execution. Independent math and physical reviews requested.
