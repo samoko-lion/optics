@@ -43,3 +43,8 @@ Preserve each substantial verified recovery checkpoint in this private repositor
 ## v246 — scientific uses of cubic and logarithmic spectrum statistics
 
 [Scientific-context evidence note](focused_shear/manuscript/AUTHOR_20261227_SPECTRAL_STATISTICS_SCIENTIFIC_APPLICATIONS.md) records published examples of a passband-weighted geometric effective wavelength (2012) and a transition-specific cubic fluorescence spectral statistic used in radiative-lifetime estimation (2017), alongside independent scientific context and negative controls. These are not unweighted incident-moment applications or proof of shear calibration. No new theorem or simulation; independent human review remains open.
+
+
+## v247 — historical spectral definition and observed spatial mixing
+
+[Historical source and observed-data comparison](focused_shear/manuscript/AUTHOR_20261227_HISTORICAL_SPECTRAL_AND_OBSERVED_MIXING_SCOPE.md) records the 1982 original-author log-wavelength precedent, response conventions, model-based mass comparison, and observed SPIDER and NGC 604 spectral complexity with explicit inference boundaries. No new theorem or simulation. Human proof and scoped priority review remain open.
