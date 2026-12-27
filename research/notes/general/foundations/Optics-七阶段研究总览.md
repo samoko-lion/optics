@@ -2,7 +2,7 @@
 
 **版本**　以本地 `main` 的 `f6239547d4ef5629701d1f3223460b386cacdadb7699f770fe40ed6b29d97a12` 为基线。本页汇总五卷候选推导。独立人审和新推论的专项优先权核查仍未完成，未向期刊投稿。
 
-**复审补充**　[第五卷反例导向复审 §2](../../../reviews/annular-pupil/mathematical/labels-and-masks/Optics-V-反例导向复审.md)明确了 Abel 引理只覆盖半开区间 $[a,c)$，右端原子由下一段处理，末段严格越过谱带上端。请将该限定与原卷一并阅读。
+**端点修订**　[第五卷 §§5.2–5.3](../../../theory/annular-pupil/spectral-information/Optics-V-labels.md)已按[复审 §2 的反例](../../../reviews/annular-pupil/mathematical/labels-and-masks/Optics-V-反例导向复审.md)修订。测度版 Abel 引理只恢复 $[a,c)\cap[L,S]$ 上的对角解析芽。下一段从 $c$ 开始，末段严格越过 $S$，以覆盖接缝和上端点的原子。
 
 [研究基线与导航](../../../../docs/Optics-仓库分析与复核导航.md) · [理论优先权核查](../../../literature/general/Optics-理论优先权核查.md) · [数学复核记录](../../../reviews/general/mathematical/foundations/Optics-数学复核记录.md) · [复现材料与证书](../../../reproducibility/spectral-information/README.md)
 

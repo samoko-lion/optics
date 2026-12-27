@@ -26,11 +26,11 @@ python -I -B -S -X utf8 ./v5/退化标签.py
 
 系数表按微分阶数 1 至 12 排列，每一阶含多项式从 0 到 15 次的系数。每对数值 $[a,b]$ 表示 $a+b\sqrt2$。独立验算器按 Euler 基验证八组多项式恒等式和八次系数破坏对照。[生成器](v5/生成系数.py)依赖 python-flint 0.9.0，运行时会重写同目录的系数表，建议在副本中重新生成。
 
-[原始复核证书包](Optics-V-复核证书.zip)保留了原始复审文本、三份被引用的证明、脚本、系数表、运行记录及 SHA256SUMS.txt。归档到各主题目录的复审报告已改用仓库相对链接。第五卷原件与下表五项均与包内成员逐字节相同。
+[原始复核证书包](Optics-V-复核证书.zip)保留了原始复审文本、三份被引用的证明、脚本、系数表、运行记录及 SHA256SUMS.txt。归档到各主题目录的复审报告已改用仓库相对链接。下表第一行校验包内被审的原稿（提交 `f549684`）。[第五卷现行稿](../../theory/annular-pupil/spectral-information/Optics-V-labels.md)已修订 §§5.2–5.3，原稿哈希不适用于现行稿。其余五个解包文件仍与包内成员逐字节相同。
 
 | 文件 | SHA-256 |
 | --- | --- |
-| [Optics-V-labels.md](../../theory/annular-pupil/spectral-information/Optics-V-labels.md) | `ca27e4e628a8de6ac8d2d99edf68e8e8855c6802b1f10e9e6c345ffbe7a40e92` |
+| 包内原稿 `Optics-V-labels.md` | `ca27e4e628a8de6ac8d2d99edf68e8e8855c6802b1f10e9e6c345ffbe7a40e92` |
 | [生成系数.py](v5/生成系数.py) | `9a2c9d276887c7474f7a0be41e5f1c3b0888aec9e363bb0aa50ebcdca8d6e56d` |
 | [独立验算.py](v5/独立验算.py) | `5f40585b3dcdef45e6a05f5b9dc3fa589a2332d7afc832e5fa395bcab9c28ae9` |
 | [退化标签.py](v5/退化标签.py) | `83bd80e32288ea80e086c16cd40c605d917b4c0befbb549e91c823a3ab745904` |

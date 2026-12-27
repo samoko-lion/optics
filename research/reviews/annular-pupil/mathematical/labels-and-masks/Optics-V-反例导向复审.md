@@ -2,7 +2,9 @@
 
 **判决　主分类未被反例推翻。§5.2 的右端点范围需要明示，修正后下游结论不变。**
 
-核查对象为 [Optics-V-labels.md](../../../../theory/annular-pupil/spectral-information/Optics-V-labels.md)，文件 SHA-256 为 `ca27e4e628a8de6ac8d2d99edf68e8e8855c6802b1f10e9e6c345ffbe7a40e92`。原仓库基线为 `f6239547d4ef5629701d1f3223460b386cacdadb7699f770fe40ed6b29d97a12`。下文用 V: 行号指该文件，I、II 对应[第一卷](../../../../theory/annular-pupil/spectral-information/Optics-I-O1-O3-S2.md)和[第二卷](../../../../theory/annular-pupil/spectral-information/Optics-II-A1-A7.md)。本次由同一 AI 在已读前稿的前提下另行推导，未作盲审、人工签署、首创性核查或形式化证明。仓库的历史审阅状态不作为本次证明的前提。
+核查对象为[原始复核证书包](../../../../reproducibility/spectral-information/Optics-V-复核证书.zip)内的 `Optics-V-labels.md`（提交 `f549684`），SHA-256 为 `ca27e4e628a8de6ac8d2d99edf68e8e8855c6802b1f10e9e6c345ffbe7a40e92`。原仓库基线为 `f6239547d4ef5629701d1f3223460b386cacdadb7699f770fe40ed6b29d97a12`。下文用 V: 行号指该文件，I、II 对应[第一卷](../../../../theory/annular-pupil/spectral-information/Optics-I-O1-O3-S2.md)和[第二卷](../../../../theory/annular-pupil/spectral-information/Optics-II-A1-A7.md)。本次由同一 AI 在已读前稿的前提下另行推导，未作盲审、人工签署、首创性核查或形式化证明。仓库的历史审阅状态不作为本次证明的前提。
+
+**修订说明**　[第五卷现行稿](../../../../theory/annular-pupil/spectral-information/Optics-V-labels.md) §§5.2–5.3 已采纳下文 §2 的半开区间修订。下表和正文保留对原稿的判决，所有 V: 行号与上述哈希均指包内原稿。
 
 ## 1　复审范围和裁决
 

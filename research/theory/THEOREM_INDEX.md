@@ -7,7 +7,7 @@
 
 [Ⅰ　O1–O3 与 S2](annular-pupil/spectral-information/Optics-I-O1-O3-S2.md) · [Ⅱ　解析标签 A1–A7](annular-pupil/spectral-information/Optics-II-A1-A7.md) · [Ⅲ　测光与有限计数](annular-pupil/spectral-information/Optics-III-spectral.md) · [Ⅳ　透明圆孔与形状](clear-pupil/shape-and-targets/Optics-IV-Airy.md) · [Ⅴ　标签最小数](annular-pupil/spectral-information/Optics-V-labels.md)
 
-[七阶段总览](../notes/general/foundations/Optics-七阶段研究总览.md)汇总模型和结论。第五卷 §5.2 的 Abel 引理只推出 $[a,c)$ 上的结论，右端原子由下一段处理。详见[反例及修订文字](../reviews/annular-pupil/mathematical/labels-and-masks/Optics-V-反例导向复审.md)与[有限算例证书](../reproducibility/spectral-information/README.md)。完整证明待独立人审。
+[七阶段总览](../notes/general/foundations/Optics-七阶段研究总览.md)汇总模型和结论。第五卷 §§5.2–5.3 已把单步结论限定在 $[a,c)\cap[L,S]$，下一段包含左端 $c$，末段严格越过 $S$。详见[原稿的端点反例](../reviews/annular-pupil/mathematical/labels-and-masks/Optics-V-反例导向复审.md)与[有限算例证书](../reproducibility/spectral-information/README.md)。完整证明待独立人审。
 
 ### v170 当前最锋利的单色全联合信息边界
 
