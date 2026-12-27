@@ -1,0 +1,53 @@
+**New recovery-stage document, independently statically audited; not an original historical byte stream.** Calibrated nominal two-level selector plug raw debit when admitted same-state comparison valid; distinct unknown smooth pose-dependent maps with small deviations can match complete actual T/R/M science and auxiliary records and differ in target. Constant group DC/cusp rank only those two rows, not equal calibrated operator or general uncertainty.
+
+# Exterior selector gain/leakage: calibrated discrepancy debit and exact same-law limit
+
+**Analytic author supplement, for independent audit.** Use the fixed clear-Airy active-block square model with the same known true incident spectrum \(\nu\), known efficiency \(\eta\), signed phase \(d\), exact registered physical optics and common extended source between science and its auxiliary arm. This note separates a verified small selector error from a genuinely uncalibrated observation map. No data, physical implementation, exposure or device claim.
+
+## Actual categorical means and a sufficient calibrated debit
+
+Let \(U\) be the active colors, \(B\) the exterior. Let \(b(z)=Y_B(z)\), \(u(z)=Y_U(z)\) be their raw original-incidence square HIT rates, \(H(z)=b(z)+u(z)\), and \(m_B=\int_B\eta\,d\nu,\ m_U=\int_U\eta\,d\nu\), so \(b\le m_B,\ u\le m_U\). Write \(C_\kappa(z)\) for normalized conditional square capture. Suppose the auxiliary actual exterior-HIT label has probability
+\[
+ T(z)=\int_B \eta\,\gamma(\kappa,z)C_\kappa(z)\,d\nu
+      +\int_U\eta\,\lambda(\kappa,z)C_\kappa(z)\,d\nu
+\]
+with scalar routing probabilities \(\gamma,\lambda\in[0,1]\). These only split actual raw HITs; residual HIT is \(H-T\) and genuine MISS is \(1-H\). This proves exact true-incidence conservation. If a leakage process alters the square capture, adds detections from true MISS, changes phase or changes the source, it is not this law and a new calibrated observation comparison is necessary.
+
+Use nominal two-level constants \(\alpha_0,\lambda_0\) and nonzero contrast \(c_0=\alpha_0-\lambda_0\). The exactly known ideal two-level selector satisfies \(b=(T-\lambda_0 H)/c_0\) without observing per-incident wavelength. If actual routing is not exact but independently verified to obey \(|\gamma-\alpha_0|\le\delta_\alpha\), \(|\lambda-\lambda_0|\le\delta_\lambda\) throughout the relevant spectral/pose support, then
+\[
+ \left|\frac{T-\lambda_0H}{c_0}-b\right|
+ \le \frac{\delta_\alpha\,b+\delta_\lambda\,u}{|c_0|}
+ \le \epsilon_{\rm cal}
+ :=\frac{\delta_\alpha m_B+\delta_\lambda m_U}{|c_0|}.
+\]
+No signed cancellation between the two nuisance terms is assumed. In the nominal leak-free case \(\lambda_0=0\), if \(|\gamma/\alpha_0-1|\le e_\alpha\) and \(0\le\lambda\le\lambda_{\max}\), the debit is \(e_\alpha m_B+\lambda_{\max}m_U/\alpha_0\). Small absolute leakage is not the same as small error at small tag contrast; neither more science nor more control photons reduces this deterministic debit. Calibrated positive common color-independent residual/throughput is not implied by a cropped normalization.
+
+For actual finite ancillary counts keep *every* incidence in the denominator, including residual HIT and MISS. The empirical scores for T and H share data if measured together; no independence assumption is needed for a simultaneous union bound. A certified error pair \(r_T,r_H\) to the **actual** categorical means gives exterior plug radius \((r_T+|\lambda_0|r_H)/|c_0|+\epsilon_{\rm cal}\). Count error can be bounded from actual Bernoulli probabilities, not an optimistic no-leak variance. For a fixed finite grid, add \(L_B h\) from the admitted **ideal exterior field** at the measured pose sites. An uncertain pose-dependent selector may make the distorted field nonbandlimited; this interpolation uses the ideal field's Lipschitz constant between sites and the verified site errors, not a derivative assumption on the distortion. A bound on gain/leakage only at a location is not a uniform continuum field certificate without an exposure/interpolation contract.
+
+Provided the primary science arm and the ideal exterior response genuinely belong to one admitted calibrated optical/source model, a joint admitted near-fit can use the enlarged exterior radius. Its pairwise active-field discrepancy is at most three times the sum of the science and exterior radii, in the conventions of the previously derived finite-grid/continuous-pose confidence proofs. The fixed-gap, protected-sinc comparison propagates this through that same admitted-field modulus (with separate exterior true target moment errors if not independently known). The result is a deterministic calibration floor in a **sufficient** target-error envelope, not a generic lower or a permission to analytically continue the actual miscalibrated record. A nominal model outside the actual science/optical family, or an unbounded unknown distortion or missing pose registration, does not get a raw-error bound by assertion. If spectral labels or extra weighted exterior target rows are physically retained, require their own calibrated leakage/mixing response and incidence normalization rather than reusing this scalar argument.
+
+## Exact same-law examples with uncalibrated pose-dependent routing, at fixed positive nominal exterior gain
+
+Choose the admitted finite-M Airy bridge witness at \(d=0\), \(\tau=1\), with \(\eta^{-1}\) distinct positive constants on two separated active blocks and a fixed continuous interpolation in B. It passes the *blockwise* guards, fails the common-union guard, preserves every stipulated exterior conditional moment through M, and gives an exact complete science alias with different true target shear. Starting from one strict compact positive baseline write the two positive conditionals as \(f^\pm=f^0\pm t\psi\), with t small and nonzero. The trace-free covariance difference is nonzero of order t, with center and trace unchanged and each world physically lifted under the same selected isotropic intrinsic prior. Its actual raw outside/active split is
+\[
+ b_\pm=b_0\pm tD,\qquad u_\pm=u_0\mp tD .
+\]
+There is a finite K with \(|\psi_\kappa|\le K f^0_\kappa\), since the signed derivative is uniformly bounded and supported strictly inside one uniformly positive baseline reserve; outside that reserve the signed term is zero. Positivity of the optical integration therefore implies \(|D|\le Kb_0\) and \(|D|\le Ku_0\) at all poses. For nonzero incident masses and an actual nonempty square, \(b_0,u_0>0\): a normalized circular Airy intensity does not vanish on any open square, even off center. These relative bounds permit small perturbation at distant poses without assuming a global positive floor on their absolute HIT rates.
+
+* **Unknown exterior gain map, zero leak.** Fix \(0<\alpha_0<1\), and in each candidate use the actual pose-dependent exterior label probability \(\alpha_\pm(z)=\alpha_0 b_0(z)/b_\pm(z)\). When \(tK<1\),
+\[
+ |\alpha_\pm/\alpha_0-1|\le tK/(1-tK).
+\]
+Choose t sufficiently small to keep the maps in \((0,1]\) and in any specified positive relative envelope. The actual exterior-labeled means in both worlds are exactly \(\alpha_0 b_0\); pooled science, residual and true MISS are also exactly common at every pose. The gain maps are smooth as real intensity fields with positive denominators, not artifacts of label-dependent current source decisions. This is still a single passive probability split of each HIT with an unknown pose setting law, not an extra photon.
+* **Known exterior gain, unknown small active leak map.** Fix the exterior label probability exactly \(\alpha_0\in(0,1)\). Choose \(0<\lambda_0<\min(\alpha_0,\lambda_{\max})\), for instance \(\lambda_0=\lambda_{\max}/2\) for \(\lambda_{\max}<\alpha_0\), and in each world route active HITs with
+\[
+ \lambda_\pm(z)=\frac{\lambda_0u_0(z)\mp\alpha_0 tD(z)}
+                    {u_0(z)\mp tD(z)} .
+\]
+Then \(|\lambda_\pm-\lambda_0|\le|\alpha_0-\lambda_0|tK/(1-tK)\); a sufficiently small fixed nonzero t keeps \(0\le\lambda_\pm\le\lambda_{\max}\le1\). The actual auxiliary rate is exactly \(\alpha_0b_0+\lambda_0u_0\) in both worlds, and the other two recorded probabilities again agree. This can use arbitrarily small leakage relative to a fixed good nominal exterior gain. It does not require suppressing the exterior optics or choosing a vanishing nominal tag. A deliberately unknown but fixed admissible map per world may vary with pose; the two maps are **not prescribed common known calibrations**.
+
+In both examples identical conditional categorical vectors at every pose give identical exact primary-plus-auxiliary laws for any common exogenous fixed/causal pose rule with independent incidents, while the true target shear differs. These are actual equal-law pairs in a larger nuisance class, not insertion of an arbitrary residual into a known optical operator. For the fixed witness one may choose t proportional to a small allowed relative gain radius (or leakage-to-contrast radius), giving a linear nonzero separation along this explicit family; no universal calibration lower is proved. An independently known same-source exterior-selector reference response that resolves these posed routing maps is a different observation and can distinguish the worlds. Primary point/dose normalization alone does not observe an unknown routing map in an arm that was not measured in the same state.
+
+## What is not ruled out: common constant scalar self-calibration
+
+Do not read these examples as impossibility for an unknown **pose-independent scalar** gain with leak-free exterior routing and known true rates. If a full exact leak-free tag field on an open pose patch is in the known compact-frequency family, equality extends globally, and \(\int T(z)dz=A_Q\alpha m_B\) identifies its scalar \(\alpha\) for \(m_B>0\). With two unknown pose- and color-independent group constants \(\alpha,\lambda\), absolute mass and the one-sided Airy cusp after known aperture division give the two rows \(\alpha m_B+\lambda m_U\) and \(\alpha m_{B,s}+\lambda m_{U,s}\), \(m_{D,s}=\int_D\eta/\kappa\,d\nu\); conditional unit flux and the real first-cusp coefficient remove morphology. These identify both when group masses are positive and their inverse-cutoff means differ. Exterior decomposition still needs nonzero \(\alpha-\lambda\). If \(\alpha=\lambda\), the tag is just a scaled pooled HIT and supplies no exterior distinction, even with a clean known categorical law. Thus exact operation under a qualified constrained scalar model differs materially from merely bounded arbitrary pose-dependent leakage/gain, finite calibration noise, or a changed pupil. No finite noisy self-calibration rate, device or experiment.

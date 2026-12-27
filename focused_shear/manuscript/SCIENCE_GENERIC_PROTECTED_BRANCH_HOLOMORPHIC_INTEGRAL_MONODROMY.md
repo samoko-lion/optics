@@ -1,0 +1,25 @@
+**Stage v138: independently math-reviewed geometry or generic analytic guard. No separate optical observation implied.**
+
+# Protected branch paths and finite-measure analytic integrals: a common-log guard
+
+Generic complex-analysis lemma, 2026-12-24. No optical field, measured Fourier value, identifiability theorem or statistical bridge asserted.
+
+Let S be a compact parameter set, \(\mu\) a finite signed (or complex) measure, and \(\gamma\) a fixed piecewise smooth path of finite length in the complex plane. Suppose the scalar kernels \(L_s(z)\), \(s\in S\), have initial holomorphic germs and **compatible chosen analytic lifts** along a common finite chain of open disks covering \(\gamma\) in traversal order (successive lifts agree on their overlap). For each disk assume the lift is measurable in s for each z and has a locally uniform-in-s absolute bound, or more generally a \(|\mu|\)-integrable majorant on each compact subdisk. These are important additional hypotheses; absence of moving branch points from the path by itself does not specify compatible lifts or bounds for arbitrary families.
+
+Let \(\Phi_s(z)\) be any measurable family of entire factors with common compact-local bounds. In particular it may be the arbitrary Fourier-Laplace factor \(\Phi_s(z)=\int e^{-izx}\nu_s(dx)\) of compactly supported finite measures, with a common support \([-R,R]\) and uniform total variation \(M\); then \(|\Phi_s(z)|\le M e^{R|\operatorname{Im}z|}\), regardless of its shape or dependence on s. (An integrable product majorant also suffices.)
+
+**Claim.** The integral \(\int_S L_s(z)\Phi_s(z)d\mu(s)\) is holomorphic on each chosen disk and its branches continue each other along \(\gamma\). If \(\gamma\) is a loop and the individual lifted kernels upon return to the starting disk have common monodromy
+\[
+                  L_s^{\rm ret}(z)-L_s^{\rm init}(z)=2\pi i\,a(z)
+\]
+for all s, with a a single-valued holomorphic coefficient not identically zero there, then the integrated monodromy is exactly
+\[
+  2\pi i\,a(z)\int_S\Phi_s(z)\,d\mu(s).
+\]
+Neither a conjugated source factor nor a color-dependent additional measurement appears in this identity. If the initial integrated germ is identically zero (or vanishes on a positive-length real subinterval inside the initial disk), all continued germs are zero by the identity theorem on the chain. The displayed product is then identically zero. The integrated entire factor therefore vanishes identically: divide on the nonempty open set where a is nonzero, then apply the identity theorem.
+
+**Proof.** On every compact subdisk the majorant and finite measure justify integration of the holomorphic factors and interchange of contour and measure integration (dominated convergence gives continuity and Fubini gives zero integral around every triangle, hence Morera). Lifts agree on overlaps pointwise in s and thus after integration. A loop may revisit the same location on another sheet; subtract its two protected integrals on the starting disk and use the supplied common monodromy and single-valuedness of \(\Phi_s\). Compact-local bounds give holomorphy of the aggregate entire factor by the same argument. The identity conclusions follow as stated.
+
+**When moving branch-point separation supplies the bound.** As a simple explicit case consider logarithms \(\log(z-b_j(s))\) with finitely many bounded measurable moving points and a uniform positive distance \(d\) between \(\gamma\) and all these points (and zero if \(\log z\) is present). Choose common disks of radius less than \(d/4\) along the path. Each logarithm has derivative \(1/(z-b_j(s))\) bounded by \(2/d\) there; measurable initial values can be chosen with bounded argument at the base point, whose modulus is bounded above and below by compact separation. Continuing by integrating this derivative gives compatible measurable lifts with bounds from the initial values, path length and local disk radius, uniform in s. Finite sums/products with similarly measurable locally uniformly bounded single-valued holomorphic coefficients therefore satisfy the lemma. This explains a concrete setting in which separation plus the initial-value and multiplier bounds suffice, rather than asserting such bounds for arbitrary singularity-free families.
+
+In this logarithm case a positively oriented loop once about the common origin produces \(2\pi i\) in \(\log z\); each moving logarithm contributes \(2\pi i\operatorname{wind}(\gamma,b_j(s))\). For the stated common monodromy one must also verify that the other factors return to their initial lifts, or that their winding contributions combine to exactly the stipulated common coefficient; for instance all remaining winding numbers may be zero. Uniform distance from the path alone does **not** fix those integers (they can differ across disconnected parameter sets), nor does it ensure absence of additional branch switching for more general kernels. A loop with a genuine common log coefficient times the same single-valued factor is sufficient; an unspecified collection of disjoint moving singularities is not. This is the sole abstract conclusion. No execution.

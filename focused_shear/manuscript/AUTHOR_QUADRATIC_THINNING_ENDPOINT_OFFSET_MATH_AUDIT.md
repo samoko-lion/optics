@@ -1,0 +1,9 @@
+# Independent mathematical audit: proportional quadratic true-count thinning/reserve
+
+PASS for exact donor SCIENCE_CLEAR_AIRY_QUADRATIC_PROPORTIONAL_TAG_EXACT_THINNING_AND_ENDPOINT_OFFSET.md (8,498 bytes, 62 lines). No run.
+
+On fixed calibrated s∈[1/2,1], w=1/s, m2=3/8. For c2≥c1>0, retain each actual T at c1/c2, otherwise O; preserve O/MISS. This exactly gives T_c1 and H−T_c1, same pose, survival and one actual true-incidence category. Repeating under common-history induction reproduces any specific weaker-design causal pose policy via simulated weaker history (not a claim about changes in allowable policies or costs). c=1 residual integrated mass ln2−3/8>0 gives true O floor under common compact j_*>0 even though h1(1)=1. Uniform continuous spectrum excludes atom-only endpoint issue.
+
+Y_c=T/barh_c with barh_c=3c/8 is unbiased for identical normalized f_R, E[Y_c²|p]=f_R/barh_c. Orthogonal probability basis actual covariance exact difference (1/n)(1/barh_c1−1/barh_c2)∫f_R ψψ^T; strictly PD finite dimensions since f_R≥j_*. At c=1 second-moment envelope 8/(3n) vs 16/(3n) at half c; N_c doubles and corresponding variance TERM upper √ decreases by 1/√2 for fixed reconstruction degree, not counts or overall RMSE; same deterministic normalized signed order3 extraction and bias.
+
+Known offset h=d+cs² (legal,c≠0) gives same weighted field by (T−dH)/c, with H=T+O on same records. Endpoint h_E=(4/3)s²−1/3 legal and actual scores 8/3 on T,2/3 on O decode (8/3)s², MISS zero. T→T with c and O→T with c/4 yields c/4+(3c/4)h_E=cs²; no effect survival or MISS. Endpoint strict coefficient second-moment gap l∫(u−a)J_s dλ≥l j_*(u ln2−1)>0 with a=(8/3)s², l=2/3,u=8/3. Thus max proportional c=1 is not best over allowed offsets for this normalized direct field under the exact restricted garbling/score criteria; no arbitrary-mask/global decision or risk optimum. Prior endpoint result directly applies. No hardware or practical dose claim.

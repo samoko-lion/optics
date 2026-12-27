@@ -1,0 +1,73 @@
+from fractions import Fraction as F
+import numpy as np
+
+PADS=((8921,0,650),(-4615,7555,650),(-4564,-7606,650))
+X,Y=F(17,50),F(-1,10)
+def scans(N):
+    R=N//4
+    h=51*R//64
+    assert 64*h==51*R
+    # Physical coordinates are in exact units of 1/(20000 R).
+    mid=(np.arange(N, dtype=np.int64)-N//2)*20000
+    assert 2*(max(map(abs,mid))+10000+20000*R)**2 < 2**63
+    def axis(center):
+        dist=np.abs(mid-2*R*center)
+        return np.maximum(dist-10000,0),dist+10000
+    def disk(x,y,r):
+        xn,xf=axis(x)
+        yn,yf=axis(y)
+        f=(2*R*r)**2
+        return (yn[:,None]**2 + xn[None,:]**2 <= f,
+                yf[:,None]**2 + xf[None,:]**2 <= f)
+    outer_any,outer_all=disk(0,0,10000)
+    inner,outer=outer_all.copy(),outer_any.copy()
+    zn,zf=axis(0)
+    lim=220*R
+    inner&=(zn[:,None]>lim)&(zn[None,:]>lim)
+    outer&=(zf[:,None]>lim)&(zf[None,:]>lim)
+    for pin in ((0,0,3300),)+PADS:
+        any_,all_=disk(*pin)
+        inner&=~any_
+        outer&=~all_
+    assert not np.any(inner&~outer)
+    assert 3*h>2*R  # physical aperture width cannot fit four consecutive sites
+    def counts(M):
+        return tuple(int(np.count_nonzero(x)) for x in
+          (M,M[:,:-h]&M[:,h:],M[:,:-2*h]&M[:,2*h:],
+           M[:,:-2*h]&M[:,h:-h]&M[:,2*h:]))
+    L,U=counts(inner),counts(outer)
+    a1lo=F(L[1],U[0])
+    a2lo,a2hi=F(L[2],U[0]),F(U[2],L[0])
+    a1hi=F(U[1],L[0])
+    clo,chi=F(L[3],U[0]),F(U[3],L[0])
+    bloose=a1hi-2*clo
+    r=X-bloose
+    rad=2*chi*(a2hi+Y)
+    margin=r*r-rad
+    possible=abs(X)<=a1lo and abs(Y)<=a2lo
+    ok=possible and r>0 and rad>=0 and margin>0
+    print(N,h,L,U,'ceilings lower',a1lo,a2lo,possible,
+      'joint',bloose,rad, 'signed',r, 'squared margin',margin, float(margin),ok)
+    if not ok:
+       def adj_possible(I,O):
+           plo=np.pad(I,((0,0),(h,h)),constant_values=False)
+           return int(np.count_nonzero(O[:,:-h]&O[:,h:]&
+                                    ~plo[:,:N-h]&~plo[:,3*h:N+2*h]))
+       u=adj_possible(inner,outer)
+       Bhi=F(u,L[0])
+       rr=X-Bhi
+       mm=rr*rr-rad
+       print("adjacent only direct upper",u,Bhi,'signed',rr,'squared margin',mm,float(mm),
+             possible and rr>0 and rad>=0 and mm>0)
+       if N==1024:
+           cap=F(339,1000)
+           assert cap>Bhi and (cap-Bhi)**2>rad
+           assert possible and rr>0 and rad>=0 and mm>0
+    if N==2048:
+        cap=F(42,125)
+        assert cap>bloose and (cap-bloose)**2>rad
+        assert ok
+    return ok
+
+for n in (256,512,1024,2048):
+    if scans(n): break

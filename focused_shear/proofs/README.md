@@ -36,4 +36,5 @@ Start with the [human-led reproducibility checklist](../manuscript/AUTHOR_HUMAN_
 - [SCIENCE HARD ANNULUS V4 RATIO LOG DENOMINATOR STRICT CROSS LOG ALIAS](../manuscript/SCIENCE_HARD_ANNULUS_V4_RATIO_LOG_DENOMINATOR_STRICT_CROSS_LOG_ALIAS.md)
 - [SCIENCE INTEGER POLYNOMIAL APODIZER ACTUAL CLIPPED ODE FULL LAW RAW HARMONIC IFF](../manuscript/SCIENCE_INTEGER_POLYNOMIAL_APODIZER_ACTUAL_CLIPPED_ODE_FULL_LAW_RAW_HARMONIC_IFF.md)
 
-These are the available directly tracked source leaves selected from the existing reading checklists. No new proof is claimed. Additional dependencies beyond this bounded set remain in the complete recovery package.
+These are the available directly tracked source leaves selected from the existing reading checklists. No new proof is claimed. Additional preserved dependencies are directly browsable via the [complete thematic catalog](../catalog/README.md). Historical missing originals remain marked.
+

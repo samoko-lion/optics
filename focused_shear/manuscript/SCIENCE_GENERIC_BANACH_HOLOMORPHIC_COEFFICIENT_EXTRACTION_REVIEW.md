@@ -1,0 +1,7 @@
+# Independent math audit: Banach holomorphic coefficient extraction under common complex bounds
+
+PASS, 2026-12-24. Exact donor `SCIENCE_GENERIC_BANACH_HOLOMORPHIC_COEFFICIENT_EXTRACTION.md`, 3,330 B, 29 lines.
+
+If local uniform norm Cauchy fails, choose bad pairs n_k,m_k→∞ and z_k in fixed compact K with gap≥ε. Complex Hahn–Banach gives norm≤1 linear functional per pair/point with scalar gap≥ε/2 (exact norming also possible). These varying scalarizations are holomorphic and locally bounded uniformly by twice original local bound. Scalar Montel, not Banach Montel, yields a common locally uniform scalar subsequential limit. Bochner L1 Cauchy on compact positive-length interval implies scalar integrated absolute gap→0 by functional norm ≤1; uniform convergence on that interval implies scalar limit zero there, hence on connected disk. Uniform convergence on K contradicts gaps at varying z_k. No weak-star compactness of functionals required. Completeness gives norm locally uniform limit, Banach Cauchy formula proves norm holomorphy and coefficient estimate R^{-j} sup_{|z|=R}||f_n−f||. Uniqueness of Bochner L1 limit correct. Fixed-order convergence only, no quantitative uniform analytic continuation bound.
+
+Essential common complex local bound, common positive-length interior interval with Bochner norm-L1 Cauchy, and norm-holomorphic source sequence. Mere pointwise/real mixed convergence does not suffice; no proof that an optical graph/closure satisfies this bound or any optical/statistical implication. Generic functional analysis only, no execution.

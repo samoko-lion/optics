@@ -23,4 +23,5 @@ Independent AI-agent review records and author-review notes (not human sign-off)
 - [SCIENCE HARD ANNULUS PURE LOG SCALAR STRICT CROSS COLLAR AND CUBIC ORTHOGONALITY MATH REVIEW](../manuscript/SCIENCE_HARD_ANNULUS_PURE_LOG_SCALAR_STRICT_CROSS_COLLAR_AND_CUBIC_ORTHOGONALITY_MATH_REVIEW.md)
 - [SCIENCE HARD ANNULUS PURE LOG SCALAR STRICT CROSS COLLAR AND CUBIC ORTHOGONALITY PHYSICAL REVIEW](../manuscript/SCIENCE_HARD_ANNULUS_PURE_LOG_SCALAR_STRICT_CROSS_COLLAR_AND_CUBIC_ORTHOGONALITY_PHYSICAL_REVIEW.md)
 
-Any source leaf not included in this curated working set is available if preserved in the full recovery package. Historical missing originals are explicitly noted.
+All other preserved source leaves are directly browsable via the [complete thematic catalog](../catalog/README.md). Historical missing originals are explicitly noted.
+

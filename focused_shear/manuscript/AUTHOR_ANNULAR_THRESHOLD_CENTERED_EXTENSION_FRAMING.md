@@ -1,0 +1,17 @@
+**New recovery-stage document; not original historical byte stream.** Author threshold-centered earlier framing, separate from statistical extension and human review.
+
+> Proposed author-only main extension. The constituent analytic proofs are independently audited; the integrated statement and this framing await author-side readback. The existing clear-Airy main and fixed-mask companion drafts remain unchanged.
+
+# An exact spectral-support threshold for cubic-weighted covariance in annular diffraction
+
+## Abstract
+
+We study a calibrated annular incoherent imaging law and spectral-weighted covariance of the unblurred source. Fix pupil radius ratio \(\rho\), uniform incident reciprocal outer cutoff \(s\in[L,U]\), known unit gain and zero chromatic displacement. Unknown compact unit-mass profiles vary independently with color, with strict positive support reserve on the entire closed band including endpoints. From exact per-incident square HIT/MISS probabilities on a nonempty open two-dimensional pose patch, covariance weighted by the normalized cubic \(a=A s^3\) is identifiable iff \(\rho U<L\). Under separation, analytic boundary averaging reconstructs the summed clear field whose own collar exposes the cubic moment. Under strict overlap, a two-interval vector adjoint yields positive sources matching every outcome but differing in covariance. At touching supports, a regular endpoint-flux construction gives ambiguity without spectral atoms. The result is target- and prior-specific; it does not prescribe a pupil or finite photon dose.
+
+## Three contributions
+
+1. **A sharp target-specific threshold for one calibrated optical family.** Keep the incident spectrum, target weighting, true aperture law and source prior fixed. Identify precisely when this normalized cubic covariance is a function of that complete law. This extends the earlier annular two-row sufficient and outside-four-row necessary conditions for this one target, not to every spectral weight. The established annular OTF is credited to [O’Neill (1956), JOSA 46, 285–288](https://doi.org/10.1364/JOSA.46.000285) and [erratum](https://doi.org/10.1364/JOSA.46.1096_1).
+2. **Recovery even without an exposed original annular collar.** Exact signed germs and boundary averaging identify a mathematically determined outer-plus-inner clear field. Its separated cutoff structure and known unit-flux correction recover the selected spatial moments. This is an inference from the same full measured law, not a new recorded channel, direct measurement of a separated component, or stable continuation from finite noise.
+3. **Two complementary physical nonidentifiability constructions.** Joint cancellation on interior relative-color intervals proves the strict-overlap case; equal physical endpoint Green flux proves the touching case under the full-band positivity reserve. Both preserve normalization and match every outcome, while changing the selected covariance. This is different from bandwidth-averaged PSF correction or response variation at the same applied shear, as treated by [Semboloni et al., Eqs. 11, 16 and 25](https://doi.org/10.1093/mnras/stt602). Physical shear needs its own selected intrinsic-isotropy premise. No general gain, phase, endpoint taper, logarithmic-weight classification, or practical dose follows.
+
+The bounded primary check did not locate an equivalent theorem in the accessible checked passages. It is non-exhaustive and not a priority or acceptance assessment. No new search, run, or edit to either established draft.

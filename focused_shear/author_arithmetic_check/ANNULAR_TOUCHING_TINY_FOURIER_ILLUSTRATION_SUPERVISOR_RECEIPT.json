@@ -1,0 +1,28 @@
+{
+  "actual_exit_code": 0,
+  "argv": [
+    "-E",
+    "-B",
+    "verify_annular_touching_fourier_transfer.py"
+  ],
+  "authorized_once": true,
+  "combined_capture_bytes": 16384,
+  "cwd": "dedicated empty one-shot scratch directory (internal absolute path omitted)",
+  "elapsed_s": 4.680863,
+  "external_termination_reason": null,
+  "file_cap_bytes": 16384,
+  "hard_cpu_limit_s": 25,
+  "interpreter": "trusted runtime Python 3.12.16 (absolute installation path omitted)",
+  "memory_AS_bytes": 134217728,
+  "output_bytes": {
+    "stderr": 0,
+    "stdout": 7666
+  },
+  "python": "3.12.16",
+  "record_scope": "actual external supervisor receipt, only internal cwd/interpreter path strings redacted",
+  "soft_cpu_limit_s": 24,
+  "source_sha256": "5b4dca65b98e8d8215093dacc4a43443fdea227fbd45a195a343ab145000256f",
+  "source_sha256_after": "5b4dca65b98e8d8215093dacc4a43443fdea227fbd45a195a343ab145000256f",
+  "wall_cap_s": 25,
+  "zero_core_dump": true
+}

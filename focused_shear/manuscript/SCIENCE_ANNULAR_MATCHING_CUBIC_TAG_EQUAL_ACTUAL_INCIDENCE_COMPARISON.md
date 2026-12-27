@@ -1,0 +1,57 @@
+**New recovery-stage analytic proof, independently static mathematical PASS.** Equal true n science opportunities, same known rho_n=1/3−n^-a, no reference; every bounded fresh causal untagged policy has liminf worst RMSE>0 via fixed m>1/(2a), calibrated same-kernel matching tag qualified fixed iid upper→0. Direct logical consequence of separate audited bounds, no universal finite-n or physical hardware/read/entrance budget.
+
+# Author methods comparison: one same-kernel cubic HIT label at equal true incidence
+
+**Acquisition and matched-budget law audit PASS.** Reviewed the author donor optics_annular_calibrated_matching_cubic_HIT_tag_uniform_subpower_and_approx_row_20261223.md. Its separate quantitative math PASS is sealed at optics_annular_calibrated_matching_cubic_HIT_tag_uniform_subpower_and_approx_row_independent_redteam_audit_20261223.md, confirmed by root. This note checks its actual data contract, exact label comparison and the logical conjunction with the already audited untagged count lower. It does not re-prove the tagged quantitative continuation/rate, optimize a dose, invent a hardware implementation, or run an experiment.
+
+## 1. One actual incident, two nested records
+
+For the same known hard-annular operator, registered square and pose, unit normalized admitted efficiency, known uniform reciprocal outer cutoff s∈[1,3], zero phase, common compact source and positive selected-target tensor reserve, let J_s(p) be the actual raw optical square capture conditional on s. The original experiment has one binary mark with
+
+ordinary HIT probability J(p)=∫ J_s(p)dν(s),   true MISS probability 1−J(p),
+dν=ds/2.
+
+For the new ideal **same spatial kernel** spectral assignment, use the fixed known probability h(s)=s³/54 conditional on a physical HIT. Its range is [1/54,1/2], so a legal probability on the entire admitted interval. Its incident-weighted mean is
+
+bar h = (∫_1^3 s³ ds)/(2·54)=10/54=5/27,
+h/bar h=s³/10=τ(s).
+
+This is the known prewindow normalized matching target row, not the tagged fraction among captured photons (which would depend on source morphology and pose). The three actual mutually exclusive categorical probabilities are
+
+p_T(p)=∫h(s)J_s(p)dν(s),      p_O(p)=∫(1−h(s))J_s(p)dν(s),
+p_M(p)=1−∫J_s(p)dν(s).
+
+These probabilities are nonnegative and sum to one. Because the split takes place only conditional on an actual HIT without changing its spatial law, p_T+p_O=J, and the same true MISS probability remains. A true admitted incident returns exactly one of T, O or M; no independently counted second photon, separately paid tag sample, or full observed color is supplied. The data in both matched experiments are the same number n of fresh known true science opportunities at registered poses; the tagged record retains one additional visible HIT category. A separate source exposure to acquire this row would instead need its own charged incident count and a different joint experiment.
+
+For a fixed common iid pose design on a nonempty real fitting square, the map (pose,T/O/M)↦(pose,HIT/MISS) that merges T,O and keeps M is deterministic, parameter independent, and preserves the true incidence ledger (including posed misses). Thus the tagged experiment Blackwell-dominates the untagged one at identical n under this ideal data model. No extra physical samples or calibration/reference rows are hidden in this comparison. An arbitrary real instrument may change efficiency, phase, spatial response or readout cost when implementing a label; the equal-kernel law is an explicit assumption, not a consequence of choosing a nominal splitting probability.
+
+## 2. Exact identifiability, not free continuous information
+
+On a fixed calibrated central signed Fourier branch, the tagged field has the same annular transfer multiplied in the spectral integral by the known h. The author donor's signed-germ average uses the same source characteristic factor on both signed branches, cancels the optical terms, and yields exactly the unnormalized h-weighted source characteristic. Division by the known bar h normalizes it to the selected τ (not a capture ratio). First and second signed directional jets on axes/diagonal, then a single ordinary centralization, determine the actual selected covariance, and physical shear under its stated target-specific isotropy/positive tensor reserve.
+
+This sufficiency uses complete exact actual tagged pose means on an open 2D patch, not a realized finite array of labelled photons, and not a second imaging oracle. In the broad exact untagged model, when ρU≥L the admitted positive same-law sources differ in the selected cubic covariance. They cannot have equal tagged HIT fields on the entire same open patch, since the new exact matching row would identify their target. In the common fixed iid pose law with positive density on that patch this gives different one-incidence joint pose/category laws (the continuous field must differ on a nonempty open portion), even though their ordinary pose/HIT/MISS laws, and hence all n-fold iid records of those ordinary fields, agree exactly. Thus no state-independent reverse randomization of that untagged fixed-design record can produce the actual tagged record over the entire broad prior in that regime. This is a strict information distinction, not an assertion of a uniform finite-n testing margin or an optical port/readout saving.
+
+Within this *freely designed, ideal equal-kernel spectral probability row* class, exact target identification requires zero added HIT categories in strict separation (untagged theorem already suffices); at contact or overlap, zero cannot satisfy uniform identification and the above one freely chosen label suffices. The minimum is about added observable spectral HIT categories in these exact laws. One extra label means three logical outcome slots total, not another acquisition event. It is not a minimal physical device, digitizer read, or arbitrary fixed-mask design.
+
+A separately paid ordinary point reference does not reveal this extended-source weighted morphology row. Under the original same conditional point law across the two untagged alias worlds it contributes zero distinguishing information to the pair. If reference photons are added they must be paid; the direct same-budget comparison below uses none in either policy.
+
+## 3. Direct actual equal-budget finite-count comparison
+
+The donor's finite tagged score is Z_i=1_{T}, available on **each true incident** with value zero on O and MISS. Its mean conditional on pose is p_T. The histogram/fit input is therefore true incident occupancy in each pose bin and actual tagged-HIT count, not the random tag-only/captured denominator. No extra independence between outcomes within one photon is used. With the same actual n iid poses and true photons, its separately independently audited analytic upper is
+
+R_tag,iid(n,ρ)≤C exp[−c log n/loglog n]+D_g/n
+
+uniformly in known ρ∈[1/4,1/2], fixed calibrated h and common source/tensor reserve. The acquisition contract for that proof is coherent: fit admitted source pairs at the same known operator/row, and score the true selected τ, with the finite sample exceptional loss bounded. This note does not rederive the guarded raw-field or signed-segment estimates.
+
+The already audited hard-annulus untagged lower (actual counted, bounded fresh causal poses) applies to exactly the same broad source model, known state and bounded pose set with the same true science cap n, but no spectral labels. Two particularly clear matched comparisons follow from those separate accepted inputs:
+
+- **At fixed contact or overlap** (ρ≥1/3 in this bracket), the exact ordinary same-law pair gives a positive constant selected-shear RMSE obstruction even with every true incident and the permitted bounded causal choices. The audited tagged finite upper makes the proposed same-n fixed iid design consistent for its strictly richer marked experiment. At fixed known ρ<1/3 both ordinary and marked complete continuum laws identify; this alone does not rank finite sample errors.
+- **Approaching from strict separation at polynomial gap:** Fix any a>0 independently of n and predeclare the known state sequence ρ_n=1/3−n^{-a} for sufficiently large n (then within [1/4,1/2]). Use the identical source prior, spectral/target weights, declared incidence and fixed pose bound in each experiment, n true science incidents in each policy, no point. The audited untagged moving-source lower gives, for every separately fixed m, a positive pair gap Δ_m and KL≤B_m n e_n^{2m}. Choose one integer m>1/(2a) once. Then n e_n^{2m}→0, so for every predeclared common fresh causal untagged policy on the bounded pose domain with n true source incidences (indeed also under a cap n), liminf worst RMSE is at least Δ_m/2>0. The audited tagged fixed qualified iid design has RMSE tending to zero uniformly over the very same known state sequence while using exactly n true source incidents and one categorical outcome per incident. This is a direct logical combination of already separate bounds, not a new lower/upper rate proof or a common fixed m growing with n.
+
+This makes the relevant acquisition distinction concrete: the two policies can have equal true photon-opportunity count and identical known pupil/spectrum/pose domain, yet the ideal extra calibrated HIT mark can remove an information obstruction. The stronger finite-count claim compares a richer fixed iid design to all the original bounded causal policies at the same n or incident cap; it does not rank causal against iid within either experiment. It is not an equal physical hardware budget unless one separately qualifies the extra mark's actual response/throughput/read/resource cost. No universal finite-n gain, numerical count or practical exposure threshold is supplied. The vanishing error conclusion uses the independently audited tagged statistical upper, not the validity of finite category accounting alone.
+
+## 4. Calibration and deviation boundary
+
+The conditional color-only tag probability and unchanged spatial kernel/phase/registration are required. Known normalized admitted spectrum and positive known bar h are part of the model; observed tag fractions or identical nominal exposure do not establish them. If the actual calibrated row is a known bounded h with normalized w=h/bar h differing from τ, the donor's deterministic pair allowance is 6R² ξ in covariance, ξ=∫|w−τ|dν on a support ball radius R. This is an upper allowance for estimating the desired target through the actual recovered w row, not a proved unavoidable bias floor; an unknown or state-dependent misrouting law is not admitted. A fixed nonzero residual does not give the above consistency conclusion unless additional information controls it. No physical passive-causal realization of the polynomial probability, pre-pupil throughput equality, read-count saving or independent state calibration has been inferred.
+
+**Manuscript copy recommendation:** name measurement alphabets and true opportunities separately: “Binary raw HIT/MISS versus one calibrated additional spectral HIT category (T,O,M), at the same fixed admitted science incidence count n and registered pose domain.” The exact target statement, the independently audited untagged lower and the independently audited tagged iid upper should remain separate claims. No new execution, numerical evidence or instrument proposal.

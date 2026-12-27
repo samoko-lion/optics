@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="694" viewBox="0 0 1180 694" role="img" aria-labelledby="title description">
+  <title id="title">Qualitative true-incidence regimes near annular cutoff contact</title>
+  <desc id="description">For the same known annular optical family with positive gap d tending to zero, the necessary consistency test is that log of n plus one divided by log of one over d diverges. The sufficient test for the specified fixed independent and identically distributed pose law is that d to the power three halves times log n over log log n diverges. A fixed polynomial count path fails necessity and is excluded for uniform consistency. The count path exp of one over d satisfies necessity but not the sufficient test, and is unresolved by these bounds. The count path exp of one over d squared satisfies the sufficient test. The three rows are symbolic example paths, not numerical counts or a performance axis. Each science opportunity records true square HIT or MISS.</desc>
+  <defs>
+    <style>
+      text { font-family: "DejaVu Sans", Arial, sans-serif; fill: #182735; }
+      .title { font-size: 31px; font-weight: 700; }
+      .subtitle { font-size: 20px; }
+      .heading { font-size: 21px; font-weight: 700; }
+      .formula { font-size: 23px; font-weight: 600; }
+      .path { font-size: 24px; font-weight: 600; }
+      .result { font-size: 22px; font-weight: 700; }
+      .body { font-size: 19px; }
+      .detail { font-size: 18px; }
+      .muted { fill: #425467; }
+      .lower-box { fill: #f5f7f9; stroke: #587087; stroke-width: 1.5; }
+      .upper-box { fill: #f5f7f9; stroke: #587087; stroke-width: 1.5; }
+      .row { fill: #ffffff; stroke: #cbd3da; stroke-width: 1.4; }
+      .rule { stroke: #b8c4cf; stroke-width: 1; }
+    </style>
+  </defs>
+
+  <rect width="1180" height="694" fill="#ffffff"/>
+  <text class="title" x="30" y="40">True-incidence regimes near annular cutoff contact</text>
+  <text class="subtitle" x="31" y="72">Known pupil ρ = 1/3 − d, d &gt; 0; fixed uniform s in [1, 3], unit gain, zero shift, τ = s³/10.</text>
+  <text class="subtitle" x="31" y="100">As d → 0, n counts fresh science opportunities including every square MISS.</text>
+
+  <g id="lower-test" aria-label="Necessary test from the moving-source lower, bounded predictable poses">
+    <rect class="lower-box" x="24" y="121" width="558" height="109" rx="8"/>
+    <text class="heading" x="42" y="148">Necessary condition · lower</text>
+    <text class="formula" x="42" y="182">log(n + 1) / log(1/d) → ∞</text>
+    <text class="detail muted" x="42" y="213">Common bounded predictable pose policies</text>
+  </g>
+  <g id="upper-test" aria-label="Sufficient test from the specified fixed iid pose upper">
+    <rect class="upper-box" x="598" y="121" width="558" height="109" rx="8"/>
+    <text class="heading" x="616" y="148">Sufficient condition · upper</text>
+    <text class="formula" x="616" y="182">d<tspan font-size="16" baseline-shift="super">3/2</tspan> log n / log log n → ∞</text>
+    <text class="detail muted" x="616" y="213">Specified fixed iid pose design</text>
+  </g>
+
+  <text class="heading" x="42" y="266">Example count path</text>
+  <text class="heading" x="365" y="266">Relation to these tests</text>
+  <text class="heading" x="804" y="266">Consistency implication</text>
+
+  <g id="polynomial" aria-label="Fixed polynomial path: uniform consistency excluded by lower">
+    <rect class="row" x="24" y="279" width="1132" height="107" rx="7"/>
+    <rect x="24" y="286" width="6" height="93" rx="2" fill="#7b6148"/>
+    <path class="rule" d="M346 292 V373 M784 292 V373"/>
+    <text class="path" x="42" y="318">n(d) ∼ d<tspan font-size="17" baseline-shift="super">−p</tspan></text>
+    <text class="detail muted" x="42" y="352">Any fixed finite p &gt; 0</text>
+    <text class="body" x="365" y="317">Fails necessary condition</text>
+    <text class="detail muted" x="365" y="350">Log count ratio stays finite</text>
+    <text class="result" x="804" y="317">Excluded</text>
+    <text class="body" x="804" y="349">No uniform consistency</text>
+  </g>
+
+  <g id="intermediate" aria-label="Exponential in inverse gap: unresolved by these bounds">
+    <rect class="row" x="24" y="394" width="1132" height="107" rx="7"/>
+    <rect x="24" y="401" width="6" height="93" rx="2" fill="#8695a3"/>
+    <path class="rule" d="M346 407 V488 M784 407 V488"/>
+    <text class="path" x="42" y="433">n(d) ∼ exp(1/d)</text>
+    <text class="detail muted" x="42" y="467">Symbolic example</text>
+    <text class="body" x="365" y="432">Meets necessary condition,</text>
+    <text class="body" x="365" y="462">fails sufficient test</text>
+    <text class="result" x="804" y="432">Unresolved</text>
+    <text class="body" x="804" y="464">By these bounds</text>
+  </g>
+
+  <g id="exponential" aria-label="Exponential in inverse gap squared: sufficient by fixed iid upper">
+    <rect class="row" x="24" y="509" width="1132" height="107" rx="7"/>
+    <rect x="24" y="516" width="6" height="93" rx="2" fill="#466b86"/>
+    <path class="rule" d="M346 522 V603 M784 522 V603"/>
+    <text class="path" x="42" y="548">n(d) ∼ exp(1/d²)</text>
+    <text class="detail muted" x="42" y="582">Symbolic example</text>
+    <text class="body" x="365" y="547">Meets sufficient condition</text>
+    <text class="detail muted" x="365" y="580">For the stated fixed iid design</text>
+    <text class="result" x="804" y="547">Sufficient</text>
+    <text class="body" x="804" y="579">Uniform RMSE → 0</text>
+  </g>
+
+  <text class="detail muted" x="31" y="649">Exact contact d = 0 has a separate same-law alias. The count tests do not match.</text>
+  <text class="detail muted" x="31" y="677">Asymptotic example paths only; no count axis, performance curve, or practical exposure prescription.</text>
+</svg>

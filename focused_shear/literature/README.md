@@ -10,6 +10,9 @@
 - [AUTHOR 20261227 HISTORICAL SPECTRAL AND OBSERVED MIXING SCOPE](../manuscript/AUTHOR_20261227_HISTORICAL_SPECTRAL_AND_OBSERVED_MIXING_SCOPE.md)
 - [AUTHOR 20261227 SPECTRAL STATISTICS SCIENTIFIC APPLICATIONS](../manuscript/AUTHOR_20261227_SPECTRAL_STATISTICS_SCIENTIFIC_APPLICATIONS.md)
 
+- [2026-12-27：有限尺度相关混合及早期测光先例](AUTHOR_20261227_FINITE_SCALE_MIXING_AND_EARLY_PHOTOMETRY.md)
+
 [当前复核清单](../manuscript/AUTHOR_HUMAN_LED_REPRODUCIBILITY_SIGNOFF_CHECKLIST.md) · [研究计划](../../PLAN.md)
 
 No novelty is established solely by a bounded search. Distinguish an original final publication, original-author preprint, abstract, search-index excerpt and agent review.
+

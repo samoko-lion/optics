@@ -1,0 +1,11 @@
+**Independent static audit/readback; no human sign-off or device validation.**
+
+# Independent audit: known actual gain-shape target mismatch tolerance
+
+PASS of SCIENCE_INVERSE_CUBIC_KNOWN_ACTUAL_GAIN_RELATIVE_SHAPE_TARGET_TOLERANCE.md (reported 2,933 B / 20 lines, updated 2026-12-23T18:03:45.973141Z). Direct analytic inequalities only, no new measured gain, device or dose.
+
+For same known actual legal color-only retention eta and probability incident nu, normalized recovered cubic weight tau_c=s³eta/E[s³eta]. Let D=E|tau_c−1|. Source support radius R_src gives mean difference<=R_src D, raw second tensor difference<=R_src²D in operator AND Frobenius norm because ||xx^T||_F=||x||². Both normalized means length<=R_src; outer-product subtraction as sum of two rank-one factors bounds either norm by2R_src²D. Thus once-centered covariance difference<=3R_src²D. Sufficient covariance mismatch budget D<=C_cal/(3R_src²) when R_src>0. For actual known eta=c(L/s)^3(1+e), |e|<=epsilon_g<1, common positive c, cancellation of cL³ gives tau_c−1=(e−Ee)/(1+Ee), denominator >=1−epsilon_g, hence D<=2epsilon_g/(1−epsilon_g). Solving 6R_src² epsilon_g/(1−epsilon_g)<=C_cal gives frozen sufficient epsilon_g<=C_cal/(6R_src²+C_cal). Actual eta already legal <=1; envelope alone must not be used to assert an arbitrary violating probability law.
+
+Independent check of cited shear Lipschitz constant: write covariance tI+spin p (p=((Σ11−Σ22)/2,Σ12)), r=|p|, Δ=sqrt(t²−r²), g=p/(t+Δ). On Σ>=mI, t−r>=m>0. Directional tangential derivative norm 1/(t+Δ)<=1/(2m); radial/t derivative block norm sqrt(t²+r²)/[Δ(t+Δ)] <=(t+r)/[Δ(t+Δ)]<=1/[2(t−r)]<=1/(2m), since 2Δ<=t+Δ. Independent tangential and radial output components. Frobenius input norm is sqrt2 times Euclidean norm of dt,dp, so Lipschitz <=1/(2sqrt2 m) by integrating derivative on convex SPD floor set, including r=0 by continuity. Thus shear-coordinate tolerance needs both tensors' same justified positive eigenfloor and separate selected-isotropy meaning.
+
+Final ACCEPT deterministic target-weight debit and sufficient gain-shape calibration contract ONLY, no exact recovery of ordinary incident target for approximate shape, no unknown operator correction or count interval, no necessity from failed sufficient tolerance, no actual eta/residual or instrument admission.

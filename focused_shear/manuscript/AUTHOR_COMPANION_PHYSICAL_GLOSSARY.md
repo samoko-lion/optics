@@ -1,0 +1,19 @@
+# Human-reader glossary — physical terms in the accepted v235 companion
+
+Static editorial glossary. These definitions describe the calibrated ideal model of the exact analytic/finite-step HIT-label comparison, not an instrument design or a new theorem.
+
+**Reciprocal cutoff, s.** The reciprocal of the calibrated monochromatic outer spatial-frequency cutoff, in the theorem's angular-wavevector convention. Thus the dimensionless radial transfer argument is y=s|k|, and the outer clear cutoff is y=1. It is a positive known coordinate on the admitted band [L,S], not the reciprocal of wavelength by definition or an independently observed spectral value on each photon.
+
+**Known normalized pupil versus entrance throughput.** The hard-annular shape and its scale are fixed and known; its incoherent PSF is normalized to spatial integral one, so the optical transfer has Hρ(0)=1. This describes the admitted input population with unit modeled gain. It does NOT measure how many photons entered or survived an upstream physical aperture or detector. Different upstream or chromatic survival would need separate calibration.
+
+**Actual HIT / MISS.** A HIT is capture by the registered native square at the chosen pose, conditional on color and source location with the known probability Q(s,x;p). A MISS is its true complement for that admitted incidence. With an ideal spectral mark, each HIT receives exactly ONE of the added labels or residual ordinary label; a MISS has no color recorded. All categories use identical Q at each fixed s, although Q generally varies with color. “Actual” means literal physical response of the stipulated calibrated forward model, not a performed experiment.
+
+**True incident mass and category mass.** The unknown joint incident source P has total probability one before spatial capture. For a known tag probability h(s), its category input is the finite positive submeasure hP, with true mass m_h=∫h(s)dP. This is not the fraction of retained HITs in that category. In the exact model the full tagged pose field integral divided by known square area gives m_h, as a mathematical consequence of the complete field and unit PSF normalization. No additional flux measurement is assumed. A category mass alone does not identify every possible weighted integral of its submeasure.
+
+**Exact pose field.** The actual mean capture probability as a function of the real square-center pose p, with one mean for each exhaustive category, known exactly on a nonempty open two-dimensional patch in the identification problem. The compact-bandwidth model allows exact equality to imply global equality mathematically. It is not a finite list of measured pixels, photons, poses, or noisy data, and does not establish stable reconstruction from finite precision.
+
+**Calibrated versus measured.** Here “calibrated” means the operator, cutoff mapping, registered square, normalization, zero chromatic displacement and any same-kernel routing law are stipulated known and fixed. An ideal exact-law theorem under those premises does not demonstrate that a real device has been measured to satisfy them. No actual filter realization, measured throughput, physical calibration uncertainty, exposure budget or practical performance is certified.
+
+The target is a raw normalized pure incident spectral scalar under this model, not absolute flux without an incident-rate normalization, and not centered covariance or physical shear. Added labels count named additional HIT categories, not extra photons, independent reads or distinct optical arms.
+
+Scope references: the reviewed analytic/finite-step companion author text through v235; its independent physical editorial readback of the v234 candidate; and the companion physical forward-model reader checklist. No new derivation, simulation, measurement, optical execution or revisit of interrupted proof work.

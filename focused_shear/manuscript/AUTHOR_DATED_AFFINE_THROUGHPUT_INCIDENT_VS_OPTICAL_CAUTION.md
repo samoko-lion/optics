@@ -1,0 +1,17 @@
+**New dated author-only notes, not original historical streams, human verification, priority or submission readiness.** The uniform theorem sequence is supplemented by later exact known nonuniform-weight and rank7 data-testable audits. No new noisy rate inferred.
+
+# Dated author caution | 2026-12-23, after the 12:22 UTC affine-throughput audit
+
+**Do not describe the constant-throughput uniform-s sharp theorem as exact identification robust to a nearby known throughput.** Keep true incidence uniform on [l,u]⊂(0,∞), and change only the known pre-window efficiency. Use the same normalized clear Airy, registered square, d(s)=(s²,s⁴), and one calibrated nonconstant affine tag under exact true-incident HIT/MISS laws on an open pose patch. The conditional source is a normalized nonnegative compact spatial measure polynomial in s. The resulting effective optical weight q(s) is strictly positive affine, with a real root α∉[l,u]. A common known scaling makes the efficiency a probability in (0,1]; rejected efficiency or square capture is part of true pooled MISS.
+
+| Claim under this fixed optical weight | Last degree identifiable / first exact alias |
+|---|---|
+| Full conditional source | **23 / 24**, for all stated external α. |
+| True **incident-uniform** aggregate shear, before throughput | **23 / 24**, for all stated external α. This loses the constant-throughput incident shear degree 24. |
+| True shear of the **q-weighted pre-window** aggregate | **24 / 25** under the guard below. This retains the constant-throughput degree cut for this *changed target weight*. It is not covariance conditioned on a recorded HIT. |
+
+**Exact guard for the q-weighted conclusion.** Let B₈(s)=(s−l)⁴(u−s)⁴, r(α)=[(sB₈)⁽⁴⁾(α)]/[B₈⁽⁴⁾(α)] and Z(0)=6(l+u). The sufficient hypothesis is r(α)/2+Z(0)/3≠0; in particular α<−4(l+u) or α>u suffices. Do not assert the q-weighted threshold at an unguarded exceptional root. For either physical shear statement, impose positive intrinsic aggregate isotropy for that designated weighting, not as a common fact for both weightings.
+
+**Concrete caution.** For any 0<ε<1/[4(l+u)], take η_ε(s)=(1+εs)/(1+εu), so α=−1/ε satisfies the guard and η_ε→1 uniformly. The known arbitrarily small efficiency change creates positive degree-24 alternatives with identical full optical laws but different true incident shear. The same degree-24 construction cancels the quadratic contrast under the q-weighted aggregate; the theorem shows **every** degree-24 optical alias preserves that q-weighted tensor under the guard. The algebraic reason is that the optical null acts on G=qF: its root at α and the weighted moment constraint do not imply cancellation of the unweighted incident moment of F=G/q. Thus exact recovery depends on which source tensor is named, even with perfect knowledge of this perturbation. The degree-25 q-weighted different-shear witness is separate.
+
+**Editing consequence.** Keep the earlier sharp uniform-spectrum theorems and noisy upper explicitly in their fixed constant-throughput/matched-weight models. Do not replace them by a neighborhood claim, transfer the noisy rate to this affine perturbation, or assert a generic theorem for other weights. The reciprocal-throughput candidate is not admitted in this note. Independent receipt: optics_airy_one_affine_tag_affine_polynomial_throughput_exact_threshold_weight_split_independent_audit_20261223.md. Author-only caution; no new sources, data, optical work or publication claim.

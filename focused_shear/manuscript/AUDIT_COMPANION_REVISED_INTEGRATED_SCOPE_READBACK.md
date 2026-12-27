@@ -1,0 +1,11 @@
+**New recovery-stage document; not an original historical byte stream.** Independent static author-only scope readback of exact revised companion.
+
+# Independent readback: revised analytical-mask companion
+
+PASS for the revised author-only companion, at the same manuscript locator `optics_author_companion_integrated_analytic_masks_manuscript_candidate_20261223.md` (readback revision 2026-12-23 13:56:18Z, 41,673 B, 213 lines; author-reported SHA-256 b0578c62b4e99f3353138ade3a596e26bc758e4257796cd75f0f4c4f0b1399b6, not separately recomputed here).
+
+1. Theorem 1, §2 now requires label independence from latent spatial position and blur **conditional on cutoff and true square HIT**, with the same physical spatial transfer/aperture/phase/throughput. Section 3 has the same condition.
+2. Theorem 2, §3 now states **ν-a.e.** membership over the active set for bounded measurable mask probabilities. It limits equivalent pointwise membership to continuous representatives of the target and all relevant weight rows. Product formation is before restriction to the active set. The rational common-denominator a.e. criterion and finite symbolic signed-jet certificate are unchanged in scope.
+3. The known-exterior example in §5 explicitly makes both smooth selectors nonnegative and verifies a≥1, hence legal 0<η≤1 throughout the enclosing band, including the transition gap. The strictly quantified comparison remains one whole tagged field versus no finite globally analytic **global-DC** chart, not a lower for separate per-block DC or for finite counts.
+
+The previous proof/scope PASS therefore stands without conditional copy holds. Fixed analytic full-law, usual exact DC, finite stochastic counts and physical hardware are kept separate. Connected global target-specific minimum equivalence applies under global analyticity and independent source perturbability, not to fixed charts or their entire leading spaces. The smooth flat-contact example uses smooth nonanalytic target and no supplied gap. The later separated-band per-block-DC examples may be cited separately, but are not needed for or conveyed by this draft readback. No new search, numerical calculation, repo change, external citation verification, or submission approval.

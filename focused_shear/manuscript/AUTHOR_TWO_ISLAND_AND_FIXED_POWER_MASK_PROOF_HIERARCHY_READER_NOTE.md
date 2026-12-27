@@ -1,0 +1,21 @@
+<!-- Dated v185 static reader note; direct strict SINGLE-hull positive-power theorem now separately dual-reviewed in v186. No unrestricted free mask result. -->
+
+# Reader hierarchy update: disconnected islands and fixed power contact (v185)
+
+**Read-only scope update from parent-confirmed accepted stage/audit receipts; no new derivation, archive edit, simulation, or execution.** Both new v185 theorem leaves have paired _MATH_REVIEW and _PHYSICAL_REVIEW receipts. Reader filenames below are confirmed under focused_shear/manuscript/.
+
+1. The v178 ordinary continuous pure spectral row chart and v180 direct-scalar/contiguous-partition theorems remain the baseline. The contiguous interval-family minimum is strict geometric and exact within its restricted design. The arbitrary wide-band one-tag versus two-tag simultaneous cubic/log minimum is a different question.
+
+2. The v181 known-compact-support sufficient criterion uses disjoint threshold sets {1/s:s∈E} and {ρ/s:s∈E} for cubic, and {ℓ/s:s∈E} and {u/s:s∈E} for log, allowing finite pure gap clusters even without one global real collar. Failure of that geometric closure mechanism is not a complete-field impossibility theorem.
+
+3. **Now accepted v185:** `SCIENCE_HARD_ANNULUS_TWO_DISCONNECTED_SPECTRAL_ISLANDS_LOG_RECOVERY_PIVOT_CUBIC_ALIAS.md`. For two ordered disjoint known compact subbrackets, each hull ratio strictly below u/ℓ, per-island incident mass/log information is recovered by inferred actual physical cross gaps even when shifted threshold sets touch or overlap. The pivot example ρ=√2−1, R=1/ρ=u/ℓ and E=[3a/4,a]∪[Ra,5Ra/4] has log recovery but an actual cubic scalar alias at the indicated clear/cross contact. This is a specific known support geometry result, not an arbitrary mask-bin theorem or global disconnected-set classifier. No external physical cross field is measured.
+
+4. The v182 finite central-jet summary obstruction uses any one fixed known bounded measurable h and any one fixed finite signed central native germ Taylor order (all directions): a positive finite-joint atomic pair agrees in that summary and changes at least one scalar. This is not a complete category-field alias or an infinite-order result.
+
+5. **Now accepted v185:** `SCIENCE_HARD_ANNULUS_FIXED_POSITIVE_POWER_MASK_DOUBLE_CROSS_CONTACT_ENDPOINT_SUPPRESSED_ALIAS.md`. For the specified fixed known h(s)=(s/S)^β, β>0, exact actual tag and residual HIT fields and true MISS can agree with differing incident log scalar at exact double-cross contact B=(u/ℓ)^2. Combine with v183 strict B>(u/ℓ)^2; the endpoint-suppressed equality construction is not a mere limit of a strict-band witness. This proves failure of that one fixed power family under the accepted double-cross guard, not failure of arbitrary freely redesigned masks. The proposed general strict single-cross-hull strengthening for arbitrary positive β has not been integrated; do not import it as an accepted threshold.
+
+The distinction is between sufficiency from known support geometry, actual full-category aliases for specified masks, and lower bounds on truncated summaries. None of these settles the wide-band simultaneous minimum over arbitrary freely chosen legal masks. All results concern exact ideal same-kernel routing, true incidence, fixed known pupil/calibration and pure raw incident scalars; no additional independent photons, hardware realization, finite noise, or covariance/shear interpretation.
+
+Parent-confirmed author stems: optics_fixed_hard_annulus_two_disconnected_narrow_spectral_islands_actual_log_recovery_despite_shift_contact_and_simultaneous_clear_cross_touch_cubic_scalar_positive_alias_20261224.md and optics_hard_annulus_fixed_positive_power_same_kernel_HIT_mask_exact_double_cross_hull_contact_log_alias_endpoint_suppressed_four_clear_stencil_two_cross_syzygy_20261224.md. Existing receipts, not freshly opened archive bytes.
+
+Copy guard confirmed by parent: the nonzero target contrast for the power-mask alias is E[log(s/s_ref)] for fixed known reference (the total true masses are both one). Cubic is directly identified for β=2 via the category E[sh] row or β=3 via E[h], so cubic contrast vanishes in those special cases. Do not claim cubic neutrality for arbitrary β>0 without separate proof.

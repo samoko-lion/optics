@@ -33,3 +33,4 @@ Zhou, Wetherley & Gader, Remote Sensing of Environment 246, 111857 (2020), [DOI]
 ## 6. Updated scientific scope
 
 Published uses of **both** a geometric spectral mean and an emitted-photon cubic spectral moment now support their conditional scientific relevance. Their probability conventions and auxiliary quantities are different. Do not collapse response-weighted, emission-selected, and intrinsic incident statistics into one. The new evidence is scholarly comparison only. The actual project results and unverified candidate remain subject to independent human proof reconstruction, scoped priority assessment, and application-specific validity. No new simulation, experiment, performance bound, or manuscript-readiness claim.
+

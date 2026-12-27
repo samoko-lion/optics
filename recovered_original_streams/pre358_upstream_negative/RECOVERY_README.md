@@ -1,0 +1,1 @@
+Stage319 original 36-byte upstream header-only HTTP200 response; exact historical digest matched, inert negative metadata, descriptive filename not known historical path. No physical absence inference, no authored pre358 source or raw science data authenticated. New chronology and audit are not historical file bodies.

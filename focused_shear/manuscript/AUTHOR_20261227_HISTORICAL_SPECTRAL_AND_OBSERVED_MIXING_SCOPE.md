@@ -31,3 +31,4 @@ Garner et al., ApJ 997, 185 (2026), [DOI](https://doi.org/10.3847/1538-4357/ae2f
 ## 7. Status
 
 The strongest advances here are the checked historical author source for log effective wavelength and the observed-data evidence of spectral complexity. Keep separate the original author version, original journal publication, search-index evidence and agent checks. These sources do not resolve independent human proof reproduction, same-law optical uniqueness, finite-photon performance or priority. No new optical theorem, simulation, experiment or manuscript readiness is claimed.
+

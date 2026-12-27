@@ -1,0 +1,6 @@
+verified archived centered right correction cap [0, 264402739] × 10^-13
+column 0 full pi J_y difference (lambda enclosure) [31433953480, 31437041022] × 10^-13 positive
+   direct enclosure [30734763918, 32136230502] × 10^-13 positive projected repair debit [0, 103] × 10^-13 lambda_inf 18.626180493595967
+column 1 full pi J_y difference (lambda enclosure) [-80567805774, -80560862760] × 10^-13 negative
+   direct enclosure [-80853391573, -80275276267] × 10^-13 negative projected repair debit [0, 230] × 10^-13 lambda_inf 46.456182502612116
+ENDPOINT DECISION NONZERO CONTRAST CERTIFIED

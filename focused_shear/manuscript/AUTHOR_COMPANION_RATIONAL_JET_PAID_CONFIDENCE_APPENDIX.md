@@ -1,0 +1,26 @@
+**New recovery-stage document; not an original historical byte stream.** Optional author-only conditional exact/finite-confidence appendix, not practice or core edit.
+
+# Optional companion appendix: finite rational jets and one paid pose ledger
+
+**Author-only; separate from the reviewed companion.** These independently audited statements concern known rational masks, common true calibrated clear-Airy optics, spectrum, throughput and shift, fixed registered square, and compact source conditionals of exact unit mass. No unknown selector or reference is estimated here. They apply to the normalized selected target within the reached span, not to arbitrary profile recovery.
+
+### A. Exact stopping and a quantitative guard
+
+Write \(s=1/\kappa\), \(w=t^2\), and \(h_i=p_i/Q\), where the common \(Q\) is known positive and the exact numerator space \(E\subset\Pi_D\) has \(n\) independent rows including ordinary \(1\) as a weight. The degree bound \(D\) is taken **after** using a common denominator. In the full numerator ambient coordinates let \(F(w)\) be the polynomial conversion matrix and let \(A=L F\), with constant full-row-rank \(L\) representing the submenu. The known ambient parity construction gives \(F^{-1}\) pole order at most \(D\), so \(R=F^{-1}L_{\rm right}\) is a right inverse with the same bound. Choose a nonzero maximal minor \(A_I\) of minimum vanishing order at zero. All entries of \(N=A_I^{-1}A\) are regular at zero by the minor-ratio test; its pivot columns are the identity. Consequently \(A_I^{-1}=NR\) has pole at most \(w^{-D}\), regardless of the determinant's own order. The limiting polynomial rows from \(N(0)\) are exact. Known square division near DC and the signed Airy difference divided by \(t\) leave a **sufficient** raw Taylor order \(2D+3\) for the selected first/raw-second moment extraction. This order is not a minimum number of samples, frequencies, or independent observations.
+
+For uniform quantitative use, pin coefficient budgets for the actual spectral rows and a genuine minimum-valuation pivot
+\[
+ \det A_I(w)=w^v d_I(w),\qquad |d_I(0)|\ge\Delta>0.
+\]
+This is an exact calibrated leading-coefficient margin, not a determinant evaluated at one nonzero frequency. Bound any known change of physical-row basis separately. The adjugate bound applied to the analytic matrix \(w^D A_I^{-1}\) controls extraction from the two actual signed jets. The required numerator rows \(Qa,Qad_1,Qad_2\) must reach the leading span, with a separate coefficient bound. Remove the known conditional unit-mass correction at quadratic order (it cancels across matched worlds), recover phase cross terms and center once. Only with the positive selected covariance floor and selected intrinsic isotropy does this give physical shear.
+
+### B. Deterministic raw-field error and finite confidence
+
+A protected actual Fourier discrepancy \(\varepsilon\) on both real half-rays in three directions yields signed Taylor coefficient control \(O(\varepsilon[1+\log(1/\varepsilon)]^{2r})\) with \(r=2D+3\), by analytic truncation and polynomial derivative bounds. The separate real interpolation and integrated Airy-tail proof turns a uniform absolute raw field discrepancy \(\delta\) on a fixed open fitting square into a sufficient modulus proportional to \((\log B_0)^{4D+7}/B_0\), \(B_0=\log(1/\delta)\), for small \(\delta\) and fixed guards. This compares admitted calibrated fields. It does not estimate jets directly from noisy pointwise samples, divide at square-factor zeros, or use a finite Airy spatial second moment.
+
+In the counted experiment, \(N\) iid **true incident** opportunities each retain their actual uniformly randomized registered pose in \(\mathcal U\) and one exhaustive category. Keep the MISS poses and charge every incident, including those outside the fixed interior fitting square \(B\). Write \(\alpha=|B|/|\mathcal U|>0\), \(s_B\) for its side, \(K\) for the number of predeclared spanning physical HIT rows used, and \(L_{\rm Lip}\) for a common raw-row pose Lipschitz bound. Partition \(B\) into \(b^2\) cells. For each row use the joint cell/category count divided by \(N\alpha/b^2\), then clip. With \(x=\log(2Kb^2/\gamma)\), a simultaneous \(1-\gamma\) radius is
+\[
+ r_N=\min\left\{1,\frac{\sqrt2L_{\rm Lip}s_B}{b}
+          +\sqrt{\frac{2b^2x}{N\alpha}}+\frac{2b^2x}{3N\alpha}\right\}.
+\]
+The counts share one categorical ledger; neither tag rows, signs, directions nor interpolation nodes give independent shots. \(\alpha\) is design-pose mass, not optical capture, routing efficiency, or a replacement for the pivot bound. A single admitted same-square fit within \(r_N\) of the best histogram residual gives raw error at most \(3r_N\) on that event. For any **already qualified** raw tolerance \(0<t_0\le1\), take \(b=\max\{1,\lceil9\sqrt2 L_{\rm Lip}s_B/t_0\rceil\}\) and \(N\ge\lceil 162b^2\log(2Kb^2/\gamma)/(\alpha t_0^2)\rceil\); each histogram term is at most \(t_0/9\). Apply the deterministic modulus to the fitted admitted field and the true field. This is conservative symbolic sufficiency, not a necessary, first, practical, or measured threshold. No execution, numerical dose, hardware realization or changes to the reviewed manuscripts.

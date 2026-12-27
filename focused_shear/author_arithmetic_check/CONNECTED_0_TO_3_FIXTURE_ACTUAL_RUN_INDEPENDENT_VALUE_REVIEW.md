@@ -1,0 +1,10 @@
+**New recovery-stage document; not an original historical byte stream.** Independent review of root-reported actual receipts against frozen values; no independent rerun/rehash.
+
+# Independent receipt-value readback: executed connected 0–3 Fraction fixture
+
+PASS comparing the **root-reported recorded** actual outcomes with the frozen spec and inert source's expected CLI receipts. No execution, compilation, source mutation or separate workspace byte verification by me. Root reports exact one-LF canonical JSON byte matches and empty stderr in all three cases.
+
+- Parent-reported source SHA-256: 14b9c727efecac40a1c34a68a010e7b428c194fb3018b7718b92f64fee72b6e2; pre-run commit ded4faac5d073f75cb6e5661b45fa825fe39a799. Actual isolated Python 3.12.16 with -I -B and one capped invocation per locked CLI, five seconds each. Tracked receipt `CONNECTED_0_TO_3_FIXTURE_ACTUAL_RUN_RECEIPT.md` at fceea25d41d5dddb6ef1d1a43c459a33c25816cb. These provenance pins are as reported by root, not rehashed independently here.
+- Normal exit 0, fixed chart [5,6,4], zero [2,2], one [2,3,4,4], selected quotient rank 3/L map 5/L normal 1/Q determinant −10/19/redesigned ranks [6,6,7], three quotient 3/L map 6/Q map 8/Q nullity 1/Q normal rank 2/design rank 8. Fixture name connected-0-3-fractions-v1, scope coefficient-algebra-only, PASS and intrinsic_negative_controls PASS. Every reported value matches the frozen arithmetic spec.
+- Sign mutation exit 41 with exact named guard fixed_confluent_numerator and confluence-sign EXPECTED_REJECTION; coordinate mutation exit 42 with exact named guard redesign_coordinate and redesign-coordinate EXPECTED_REJECTION. These are two intentional successful rejection checks, not failed normal results or optical observations.
+- Evidence remains a finite exact algebra fixture: no measured source, optical PSF propagation, physical positive pair validation, general analytic 0–3 classification, instrument realizability or photon/pose risk. It does not re-run or replace the separate Hankel checker. No additional run requested.

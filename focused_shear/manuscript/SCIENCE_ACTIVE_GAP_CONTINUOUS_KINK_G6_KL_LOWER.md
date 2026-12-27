@@ -1,0 +1,53 @@
+**New recovery-stage document, independently statically audited; not an original historical byte stream.** Fixed continuous known reciprocal efficiency kink, same spectrum and known whole exterior, independently variable active separated blocks each exactly identifiable yet g→0 physical fixed shear gap with raw difference O(g³), actual KL O(n g⁶) under common bounded causal poses. Conditional transformed-field upper not matched or usable dose.
+
+# Separated active Airy bands: fixed-spectrum closing-gap lower and conditional continuation upper
+
+**Scope.** Two active compact intervals of unknown conditional post-shear source profiles, fixed/known outside profiles, known actual normalized clear Airy, actual registered square and known true incident HIT/MISS. This is the two-block part of the separate piecewise reciprocal-affine exact-law donor. The main finite result below holds with **one fixed** continuous efficiency, spectrum and target as the open gap closes. Neither exponent is asserted sharp, matching, or operational. No data, optical runs, raster or hardware.
+
+## 1. Actual fixed-gap target lower as the known-band separation closes
+
+Use reciprocal cutoff \(s=1/\kappa\) on one fixed compact positive band, known continuous positive source spectrum \(q(s)\,ds\), and choose an interior \(s_0>0\). Let \(d=0,\ \tau=1\) (true incident target) and
+\[
+ a(s)=1/\eta(s)=a_0+\lambda |s-s_0|,\qquad a_0\ge1,\ \lambda>0.
+\]
+Thus efficiency is fixed continuous and strictly positive, and the true reciprocal weight is affine on each side of the known gap. Choose smooth compact spectral test b supported well inside a fixed neighborhood of \(s_0\), with
+\[
+ b(s_0)\ne0,\qquad b''(s_0)=0,\qquad b'(s_0)=-3b(s_0)/(5s_0).
+\]
+A polynomial with these jets times a unit local cutoff suffices. All these derivatives are in **s**, not \(\kappa\). The established clear-Airy adjoint in this coordinate is
+\[
+ L_w=(1-ws^2)\partial_s^2+ws\partial_s,\qquad L_w H_s(|k|)=0
+ \quad(w=|k|^2),\qquad
+ L_w^*b=A+wB,\quad A=b'',\quad B=-(s^2b)''-(sb)' .
+\]
+The identity is distributional through the transmitting edge. In particular \(B=-s^2b''-5sb'-3b\), so **both** \(A(s_0)\) and \(B(s_0)\) vanish. Take centered smooth compact inner unit bump \(\chi\), \(T=\partial_1^2-\partial_2^2\), and a fixed smooth radial baseline \(f_0\) with strict floor near all spatial derivative supports. For the touching/full block the mass-preserving conditional perturbation
+\[
+ \delta f_s=\{A(s)T\chi+B(s)(-\Delta)T\chi\}/[q(s)\eta(s)]
+\]
+gives two positive sources \(f_0\pm t_0\delta f_s\) for sufficiently small fixed \(t_0>0\). They share every conditional mass and centroid. Uniform physical positivity is available because \(q\eta\) has a lower bound on b's fixed compact interior support; choose \(t_0\) also to get \(f_\pm\ge f_0/2\). All supports and target tensor reserves are fixed. In the full block their entire ordinary fields coincide: \(q\eta\) cancels in the true weighted perturbation, and its Fourier change is \(\widehat{T\chi}(k)\int H_s(|k|) L_w^*b\,ds=0\). But \(\int a A\,ds=2\lambda b(s_0)\ne0\) by the kink's distributional second derivative. In the true incident covariance this is a fixed nonzero trace-free spin, converted to a fixed nonzero aligned shear gap on the compact positive bracket. Usual determinant-normalized pullback realizes aggregate intrinsic tensor isotropy separately in each world; no actual outside **intrinsic** template is asserted.
+
+For a positive gap, declare the only known-inside-optical contribution from the gap \(G_g=(s_0-g,s_0+g)\) to be the same exact post-shear/preoptical conditional profile \(f_0\) in both worlds. Keep \(f_0\) also as fixed outside the two original outer block limits, and allow variability on the two remaining active blocks. Restrict the two perturbations by setting them to zero in \(G_g\); all outside conditionals are exactly the supplied profiles. Equivalently use a smooth even deletion multiplier equal to one on \(|s-s_0|\le g\) and zero outside \(|s-s_0|\le2g\), if smooth transitions are desired. Either version is admissible in the broad conditional class. The actual cutoff gap is
+\[
+ \kappa_{\rm high}-\kappa_{\rm low}
+     =(s_0-g)^{-1}-(s_0+g)^{-1}\asymp g ,
+\]
+not an equal linear interval in \(\kappa\). Each active side meets the separate reciprocal-affine exact guard; the two profile witnesses are no longer exact aliases. Removing the gap perturbation changes the target by \(O(g^2)\) since \(A=O(|s-s_0|)\); the target shear separation is still at least a fixed positive \(\Delta_*\) for small g.
+
+**Actual finite mark law.** Because the full-block difference is exactly zero, the gap model's raw square-mean difference is minus the removed contribution. With \(K_{s,T}(z)\) the square integral of the Airy convolution with \(T\chi\), and \(K_{s,\Delta T}(z)\) defined with \((-\Delta)T\chi\), it is a constant times
+\[
+ \int_{s_0-g}^{s_0+g}
+ \{A(s)K_{s,T}(z)+B(s)K_{s,\Delta T}(z)\}\,ds .
+\]
+The integrand is uniformly \(C^2\) in s for poses z in the fixed bounded domain. Indeed at real \(\kappa=1/s\), change variables \(k=\kappa\xi\) in the actual Fourier square integral; the fixed unit disk carries \(H_1(|\xi|)\) times the entire transform of the derivative bump and actual square, with phase \(e^{i\kappa \xi\cdot z}\) and Jacobian \(\kappa^2\). Compact source, square, cutoff and pose bounds justify two real derivatives in s. This avoids differentiation through a moving optical edge. Because the integrand vanishes at \(s_0\), its first-order term integrates to zero on the **s-symmetric** gap (also against the even taper), leaving a uniform \(C g^3\) HIT-mean discrepancy. The explanatory cancellation does not require a derivative of the kinked \(\eta\): it already canceled in the true normalized perturbation. A nonsymmetric deletion does not automatically earn the cubic bound.
+
+The true MISS discrepancy is its negative. The *same fixed* baseline gives a uniform HIT and MISS floor over the compact cutoff/pose domain: positive Airy square and exterior masses on finite shifts, \(\eta\) bounded below, and the two physical conditional sources dominating \(f_0/2\); for MISS use the nonnegative kernel \(1-\eta K\). Therefore one true-incident categorical KL is \(O(g^6)\) uniformly on the actual domain; the same holds for its squared Hellinger. Conditional chaining under a common bounded causal pose policy gives total KL \(\le C n g^6\) at n true incidents, all misses paid. Separate matched point records at this same fixed \(\eta,d\) have identical laws across the pair and add no divergence. Testing implies worst shear RMSE at least \(c\Delta_*\) whenever \(n g^6\) is bounded by a sufficiently small constant. This is a necessity for this fixed-spectrum, fixed-continuous-efficiency family of narrowing known-support designs, not a claim that \(g^{-6}\) photons suffice or that every continuous target/efficiency shows such a loss. A single fixed block separation is a different question.
+
+## 2. A conservative conditional gap-to-DC estimate, not a matching rate
+
+Assume now a supplied sup discrepancy \(\delta_F\) on the needed **real Fourier radii after the actual square division** (or charge a verified positive sinc reserve separately), with exact known outside-field subtraction. For two active cutoff intervals \([\ell_1,u_1]\), \([\ell_2,u_2]\) use \(g_\kappa=\ell_2-u_1>0\), \(R=\ell_2\). On radii inside this gap the lower unknown block is absent and the upper block is entirely on its central signed Airy branch. Its complex germ difference is analytic and uniformly bounded by M on \(|t|<R\), independent of the gap: the Airy branch is bounded by integrating \(\sqrt{1-v^2}\) along the segment in the complex unit disk, and source shifts/positions are compact. This is a continuum-band germ, not a single monochromatic characteristic or a through-cutoff continuation.
+
+Take \(x_0=R-g_\kappa/2\), \(d_0=R-x_0\), and a real subinterval \([x_0-d_0/16,x_0+d_0/16]\) inside the gap. In the centered disk of radius \(d_0/2\), fixed-ratio real Lagrange interpolation of admissible analytic functions and the contour remainder give on the small disk of radius \(d_0/16\) an error \(C M(\delta_F/M)^{c_0}\), with \(c_0>0\) independent of the gap. Explicitly, equally spaced n nodes on the subinterval give interpolation amplification at most \(C_1^n\) there by the factorial denominator, and a remainder bounded by \(CM(2/7)^n\) using the contour of radius \(d_0/2\). Choose n proportional to \(\log(M/\delta_F)\).
+
+To walk toward DC let \(d=R-x\), and move a center left by \(d/8\), clipped at zero. The next disk of radius \(d'/16\), with \(d'\le9d/8\), is contained in the present disk of radius \(d/4\), within a legal outer disk of radius \(d/2\). Three-circle interpolation increases the small-disk error from exponent \(\alpha\) to \(\alpha/3\) at most, using radii \(d/16,d/4,d/2\). In \(O(1+\log(R/g_\kappa))\) steps the overlapping small disks cover the real interval towards zero and one more middle disk covers a fixed central disc, for example \(R/16\). This gives a conservative upper \(\le C M(\delta_F/M)^{c (g_\kappa/R)^A}\) there and on all intervening real points, with an absolute finite \(A\) (e.g. exponent scale \(\log 3/\log(9/8)\)). The bound is harmlessly capped by the global M; it is intended for small positive residuals.
+
+The lower component can then be isolated on its fixed below-cutoff near-DC interval, paying the propagated high-band error before its own fixed central continuation, not subtracting a noisy high band for free. Cauchy bounds the finitely many needed positive germs on fixed DC disks. For reciprocal-affine blockwise target and phase guards with **bounded known coefficients** this controls weighted moments and the globally centered target tensor. Known exterior-field uncertainty, if present, must be included in \(\delta_F\); knowing exterior flux alone cannot replace an exact outside profile. An independently validated bounded-patch mean-to-Fourier modulus can be substituted into this estimate in the same true-incident design; this note does not identify \(\delta_F\) with a finite sensor mean or per-pixel noise. For example a conditional input \(\delta_F=O(\log\log n/\log n)\) makes this conservative certificate shrink when \((g_\kappa/R)^A\log\log n\to\infty\), very far from the lower's \(n g^6\) scale. Calibration residuals must shrink on the **same actual** transformed row scale or this particular certificate can abstain. No uniform stable finite resource over closing gaps follows from exact continuation; no matching exponent or universal gap limit is claimed.

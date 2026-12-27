@@ -1,0 +1,60 @@
+**New recovery-stage document, independently statically audited; not an original historical byte stream.** Exact envelope residual norm, coefficient-weighted normalized row uncertainty and SPD margin; approximate smooth positivity vs exact row rank; specific known perturbed actual smooth weight with exact same-law linear shear gap. No general converse or full auxiliary image lower.
+
+# Robustness of a true-centroid spectral rescue
+
+**Analytic, fixed known clear Airy, not a hardware or photon-rate result.** Fix the registered geometry, admitted incident spectrum \(\nu\), continuous positive efficiency \(\eta\), known continuous shift \(d:I\to\mathbb R^2\), and normalized nonnegative target \(\tau\). Assume \(a=\tau/\eta\in\operatorname{span}\{1,s\}\) for inverse cutoff \(s\) on one compact positive band. The base science law identifies the required shifted raw jets and the true centroid rows in \(\mathscr B=\operatorname{span}\{\eta,s\eta\}\). The auxiliary inputs are true source centroid summaries; full side images and captured-only centroids are different experiments. The spectra below are actual calibrated prewindow weights. Set \(\operatorname{sym}A=A+A^T\).
+
+## 1. Exact approximation norm and observable correction
+
+Write \(m(s)\) for the true conditional centroid and assume the certified physical envelope \(|m(s)|\le R(s)\), with bounded \(R\). For a scalar weight \(v\), \(M(v)=\int vm\,d\nu\). To correct the shifted target raw second tensor, the one missing term is \(\operatorname{sym}\int m w^T d\nu\) with \(w(s)=\tau(s)d(s)\). More precisely,
+\[
+T_\tau=S_\tau^{\rm sh}-\operatorname{sym}\int m w^T\,d\nu-\int\tau dd^T\,d\nu - M(\tau)M(\tau)^T .
+\]
+The pure phase-square sign is negative since the centroid in the cross term is the *unshifted* one. \(M(\tau)\) is in the known base span. Choose \(v_0=\eta,v_1=s\eta\), and auxiliary weights \(\beta_j\) normalized to unit prewindow spectral mass if convenient. For fixed vectors \(b_\ell,c_j\) define
+\[
+r=w-\sum_{\ell=0}^1 b_\ell v_\ell-\sum_j c_j\beta_j,\qquad
+D_R(r)=\sup_{|m(s)|\le R(s)}
+ \left\|\operatorname{sym}\int m r^T\,d\nu\right\|_F
+ =2\sup_{K=K^T,\|K\|_F=1}\int R(s)|K r(s)|\,d\nu.
+\]
+The equality is Frobenius duality followed, for each K, by the measurable pointwise maximizing centroid direction \(K r/|K r|\) (zero where it vanishes). In particular \(\sqrt2\int R|r|\le D_R(r)\le2\int R|r|\): use \(K=I/\sqrt2\) and \(\|K\|_{\rm op}\le1\). For one linear tensor direction K, remove the supremum over K. Minimizing \(D_R\) over signed reconstruction coefficients gives the exact spectral approximation distance for this *declared entire centroid envelope*. This is a safe bound on the actual physical prior, not a claim that its worst function must be realizable in one exact optical-law fiber. Known tighter centroid constraints may improve it.
+
+## 2. Calibration, normalization, and a sufficient shear-margin rule
+
+Design with nominal normalized rows \(\beta_j^0\) and fix coefficients before seeing any target outcome. If the actual \(\beta_j\) obey \(e_j=\int R|\beta_j-\beta_j^0|\,d\nu\), then \(D_R(r_{\rm act})\le D_R(r_0)+2\sum_j|c_j|e_j\). If the reported actual centroid vectors have error at most \(z_j\), charge \(2\sum_j|c_j|z_j\) as well. Likewise charge \(2\sum_\ell |b_\ell|z_\ell^{\rm base}\) for inexact base centroids; they may be correlated with the aggregate centroid or shifted tensor, so simultaneous bounds, not independence, suffice. With shifted tensor error \(z_2\), aggregate centroid error \(z_m\), \(|M(\tau)|\le R_*\) (e.g. \(R_*=\sup R\)), and known exact pure phase-square subtraction, one deterministic covariance debit is
+\[
+ B=D_R(r_0)+2\sum_j |c_j|(e_j+z_j)+2\sum_\ell|b_\ell|z_\ell^{\rm base}
+    +z_2+(2R_*+z_m)z_m .
+\]
+If the science phase, spectral weights in the known moments, or normalization of \(\tau\) is independently inexact, those errors require separate terms; a nominal span claim does not cover them. Coefficients should minimize this **penalized** bound rather than exact nominal residual alone. Large signed cancellations can make an almost rank-deficient row bank useless. For example in \(L^2(\nu)/\mathscr B\), use projected nominal normalized rows; a design with smallest nonzero coefficient singular value \(\sigma\) and \(\ell^2\) norm of row perturbation bounds below \(\sigma\) preserves independence on the chosen independent coefficient frame, and the inverse bound is \(1/(\sigma-\text{perturbation bound})\). This is optional conditioning control, not a substitute for the actual target residual; the \(L^2\) statement requires \(L^2\) row errors.
+
+For unnormalized nonnegative rows \(u,\tilde u\) of positive masses \(\mu,\tilde\mu\),
+\[
+ \left\|u/\mu-\tilde u/\tilde\mu\right\|_{L^1(\nu)}
+ \le \frac{\|u-\tilde u\|_1+|\mu-\tilde\mu|}{\max(\mu,\tilde\mu)}
+ \le \frac{2\|u-\tilde u\|_1}{\max(\mu,\tilde\mu)}.
+\]
+Expand over the larger denominator to see the first bound; multiply by \(\sup R\) for the weighted debit. Require a certified positive lower mass for admitted rows, and charge actual prewindow routing attenuation separately for any finite-data measurement. If one must recover the **unnormalized** vector \(\mu M(\beta)\) by an estimated mass \(\hat\mu\) and estimated normalized centroid, a safe separate conversion debit is \(\mu|\widehat M(\beta)-M(\beta)|+|\hat\mu-\mu|\,|\widehat M(\beta)|\). An image divided by its count inside the square is not either of these prewindow measures. A scaled-down physical selector can have exactly the same normalized spectrum and exact span but fewer observed selected events; zero mass or unqualified response gives no paid centroid credit.
+
+On a certified physical covariance bracket \(T_\tau\succeq m_0I,\ m_0>0\), project the corrected tensor onto that closed convex SPD-floor set if necessary (Frobenius projection cannot increase error to the true tensor). Under the existing reduced-shear Lipschitz convention \(\|g(T)-g(T')\|\le\|T-T'\|_F/(2\sqrt2m_0)\) on this set, the explicit guide is \(B\le 2\sqrt2m_0\,\epsilon\) for required shear error \(\epsilon\). Subtract the non-spectral terms first to obtain the residual/row-calibration margin; if there is no margin, this certificate abstains. Random input error envelopes give the statement on their simultaneous event only. These are sufficient worst-case debits in the stated model, not necessary engineering specifications.
+
+## 3. Rough data, smooth controls and exact feasibility versus small error
+
+A corner in \(w\) outside smooth weights plus \(\mathscr B\) can prevent exact rescue. Nevertheless, if arbitrary smooth bounded nonnegative weights are admitted (or smooth selectors relative to the actual shared \(\eta\)), no fixed positive approximation floor follows from this corner alone. Choose r target quotient lifts \(f_i\) spanning both coordinates modulo \(\mathscr B\), where \(r\le2\). In actual-weight units \(\eta\) has a strictly positive minimum. Each continuous \(f_i+C_i\eta\) with a fixed sufficiently large \(C_i\) has a positive margin. Extend continuously beyond the compact interval and mollify by a positive unit integral smooth kernel at width h. Its sup error is bounded by its modulus of continuity \(\omega(h)\) with an extension constant if needed. This produces positive smooth **actual** rows arbitrarily close, subtracting the **exact base** \(C_i\eta\); even if \(\eta\) itself is rough the approximating row is smooth. Positively rescale with a fixed common known constant for a declared probability ceiling (sum ceiling if exclusive), with mass and coefficient bounds independent of h, and use the same fixed target-lift coefficients, up to the known rescaling/normalization. The sufficient residual is \(O(\max_i\omega_i(h))\). For smooth relative selectors do the same in divided-by-\(\eta\) coordinates with the constant anchor. This gives r approximate rows even in the r+1 exact-positivity cases. It assumes admissible smooth controls without an order, bandwidth, derivative or minimum-width cap; an actual restricted family must be checked in its actual calibrated weighted norm. Merely discontinuous functions need not have sup convergence; no such uniform claim is made.
+
+## 4. An exact optical-law lower where linear order is genuine
+
+This is **not** a converse for every \(D_R\) residual. The real Airy null controls positivity through derivatives of a test, unlike the unrestricted centroid envelope. On a compact spectral interior J with one common shifted-back positive spatial disk, take smooth spectral b supported in J. For \(z=|k|^2\), \(L_z=(1-zs^2)\partial_s^2+zs\partial_s\) kills the clear Airy transfer distributionally. Write
+\[
+ L_z^*b = A+z B_1,\qquad A=b'',\qquad B_1=-(s^2b)''-(s b)' .
+\]
+With incident density q, use the true dipole \(\left[A\partial_u\chi+B_1(-\Delta)\partial_u\chi\right]/(q\eta)\) centered at \(x_0-d(s)\), for fixed even smooth compact unit bump \(\chi\). Its canonical scale is limited by the baseline positivity margin and the sup norms of the two displayed terms, including \(1/(q\eta)\). It keeps all exact base and auxiliary centroids if \(\int (u_j/\eta)b''ds=0\) for each actual row. \(v_b=\int (w/\eta)b''ds\) gives the covariance increment \(\operatorname{sym}(u v_b^T)\) times this scale; choose unit \(u\perp v_b\) for trace-free change. The proof is the prior full-law adjoint null, not an assignment of an arbitrary unseen centroid function. A quantitative lower may take the supremum over such tests with the positivity control normalized to one; no uniform equivalence to \(D_R\) has been shown.
+
+**A fixed smooth example with a sharp linear order.** Use uniform incident \(s\in[1,2]\), \(\eta=\tau=1,\ d=s^2e_E\), and one actual true centroid weight \(u_\varepsilon=c(1+s^2-\varepsilon s^3)\) with \(c=1/6,\ 0\le\varepsilon\le1/4\). Its values are in \((0,1)\) and mass stays bounded below. At zero the row works exactly; for positive \(\varepsilon\) the coefficients subtract the base constant and leave residual \(\varepsilon s^3 e_E\), giving \(D_R=O(\varepsilon)\) as an achievable distance. Choose fixed compact smooth tests \(b_0,b_1\) in one sufficiently small interior J with
+\[
+ (\int s^2b_0'',\int s^3b_0'')=(0,1),\qquad
+ (\int s^2b_1'',\int s^3b_1'')=(1,0).
+\]
+They exist by two separated nonnegative bumps inside J with different first spectral means and the identities \(\int s^2 b''=2\int b,\ \int s^3 b''=6\int s b\). With \(b=b_0+\varepsilon b_1\), every allowed exact centroid input agrees between the two opposite dipoles, \(v_b=\varepsilon e_E\), and the positivity control is uniformly bounded. Start from one strict smooth centered isotropic baseline \(T_\tau=tI\). Using \(u=e_N\), sufficiently small fixed amplitude \(\lambda>0\) gives \(T_\pm=tI\pm\lambda\varepsilon\,\operatorname{sym}(e_N e_E^T)\) at identical aggregate centroid. The physical shear lift into the admitted broad aggregate-isotropic prior is the previous determinant-normalized pullback, with strict margins. The two reduced shears differ by \(2\lambda\varepsilon/[t+\sqrt{t^2-\lambda^2\varepsilon^2}]\ge\lambda\varepsilon/t\). Both worlds give the same full ordinary clear-Airy science law at every pose and the same true auxiliary summary, even when the actual weight is disclosed exactly. Independent fixed-optics point data add the same law. Thus every algorithm with these observations has worst-case absolute shear error or RMSE at least \(\lambda\varepsilon/(2t)\) on the pair. This proves linear order in a smooth well-conditioned near-span family (also in normalized-row calibration distance of order \(\varepsilon\)), not a necessary margin for all residuals. The lower applies to a noisy auxiliary channel only if its pooled or conditional law is also the same across the pair; it does not apply to an arbitrary full auxiliary optical image.
+
+Dependencies: previous exact known-clear-Airy true-centroid classifier and smooth positive quotient-count donor; the calibrated reduced-shear SPD-floor Lipschitz bound. No experiments, numerical integrations, repository actions, detector implementation, rates or doses.

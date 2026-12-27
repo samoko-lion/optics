@@ -1,0 +1,17 @@
+# Dimension lower bound for exact finite scalar data on normalized joint-atom measures
+
+Generic deterministic topology, 2026-12-24. Separate from the generic \(2d+1\) analytic point-evaluation sufficiency theorem. No optical realization or finite noisy count, covariance, optimum/minimum claim, or execution.
+
+Suppose the true parameter class contains all normalized positive joint measures with at most N atoms on \(J\times K\), where J is a nondegenerate interval of one real color coordinate, \(K\subset\mathbb R^2\) has nonempty interior, and N≥1 is fixed. Color positions, spatial positions and the atom weight vector are allowed to vary freely within this class. The total mass is one (or another fixed positive scalar). In particular this is not a model which additionally fixes a continuous spectral marginal or fixes the atom colors/locations; such constraints can change the dimension.
+
+Choose N pairwise disjoint open boxes \(B_1,\ldots,B_N\) with closures in \(\operatorname{int}J\times\operatorname{int}K\). This is possible for every finite N because the latter contains a nonempty open 3D region. Take a point \(z_i=(s_i,x_{i,1},x_{i,2})\in B_i\) for each i. Parametrize all strictly positive probability weights by \((w_1,\ldots,w_{N-1})\) in the open simplex \(\{w_i>0,\ \sum_{i<N}w_i<1\}\) and set \(w_N=1-\sum_{i<N}w_i>0\). For N=1 the weight factor has dimension zero. The parameter domain is a nonempty open subset \(\mathcal U\) of
+\[
+                        \mathbb R^{d},\qquad d=3N+(N-1)=4N-1 .
+\]
+On this chart the measure map \(z,w\mapsto\mu=\sum_{i=1}^N w_i\delta_{z_i}\) is continuous in the weak measure topology and injective **as a measure**: each disjoint box contains precisely one strictly weighted atom, so equality of the measures identifies both its location and its weight. Thus this chart has no permutation or collision redundancy, even if the full class allows such redundancies and fewer atoms.
+
+**Claim.** If a fixed deterministic collection of m real scalar data values, depending continuously on these chart parameters, determines every measure in the full class exactly, then \(m\ge 4N-1\).
+
+Indeed restrict its continuous reconstruction-determining data map to \(\mathcal U\). Because distinct chart parameters are distinct measures, it would be a continuous injection \(F:\mathcal U\to\mathbb R^m\). If m<d, compose F with the coordinate inclusion \(\mathbb R^m\to\mathbb R^d,\ v\mapsto(v,0,\ldots,0)\). Brouwer's classical invariance of domain says a continuous injective map from a nonempty open subset of \(\mathbb R^d\) into \(\mathbb R^d\) has open image. Here its image lies in a proper linear coordinate subspace with empty interior, contradiction.
+
+The bound is on the number of real scalar output coordinates available to the data map, not automatically the number of distinct evaluation poses (a pose might supply multiple scalar values, some redundant). If exactly one scalar continuous value is used per pose, m is the pose count. It applies to global exact determination on the stipulated class, not on a restricted known-location slice or at one true parameter. It does not claim m=d is achievable or that d is the exact minimum. In the separate jointly analytic continuum-injective setting, the Sontag-type generic sufficiency \(2d+1=8N-1\) scalar-response evaluation points is a different upper guarantee under its own analytic hypotheses; the two bounds do not establish an exact optimal sample count. No optical or statistical application inferred.

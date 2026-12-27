@@ -1,0 +1,41 @@
+**Scope update:** The analytical reduction below has passed an independent mathematical audit using the verified primary harmonic approximation premise. No optical consequence asserted in this standalone mathematical note.
+
+# Planar full-compact Helmholtz approximation: primary harmonic premise and a candidate dual reduction
+
+Status: bounded primary literature check plus a proposed self-contained deduction from classical ingredients. Independent review of the reduction is required. Not an optical theorem or a novelty claim.
+
+## Exact checked primary approximation premise
+
+È. M. Saak, *Approximation theorems for differential equations*, Doklady Akademii Nauk SSSR 165(6) (1965), 1249–1252, [official Math-Net record](https://www.mathnet.ru/eng/dan31960). The [original Russian PDF](https://www.mathnet.ru/php/getFT.phtml?jrnid=dan&option_lang=eng&paperid=31960&what=fullt), pp. 1249–1251, was checked: Eq. (1) is ∂_z-type D^a overline(D)^b u=0 with D=∂_x+i∂_y, overline(D)=∂_x−i∂_y, and a,b fixed natural numbers; a=b=1 reduces to Δu=0. Theorem 1 at the bottom of printed p. 1250 and top of p. 1251 explicitly admits an arbitrary planar compact E with connected complement. Every function continuous on E, infinitely differentiable and satisfying (1) in int E, has a uniformly convergent expansion on E in polynomials in z and conjugate z satisfying the same equation. Both original page images were read to confirm the statement, including the connected-complement hypothesis. For a=b=1 its partial sums are harmonic polynomials. Distributionally harmonic continuous functions are smooth on int E, by Weyl's lemma; hence the required interior regularity is automatic. No connectedness of E itself, positive-area interior, or neighborhood extension is assumed.
+
+The directly related Helmholtz result already checked is Kow–Salo–Shahgholian, *On Positivity Sets for Helmholtz Solutions*, Vietnam J Math. 51 (2023), 985–994, [DOI](https://doi.org/10.1007/s10013-023-00646-y), [author pp. 4–5](https://users.jyu.fi/~salomi/pub/KowSaloShahgholian2022.pdf#page=4), Proposition 2.2 and proof. Its bounded Lipschitz connected-exterior Sobolev density result is not itself the arbitrary-compact theorem. The same proof gives the outgoing fundamental solution, Fourier far-field relation (2.10c), and Rellich/unique continuation step (2.11a).
+
+No directly established nonhomogeneous Helmholtz Mergelyan theorem on arbitrary full planar compacts was located in the bounded queries. In particular Mazalov, *A criterion for uniform approximability on arbitrary compact sets for solutions of elliptic equations*, Sbornik Math. 199 (2008), 13–44, [DOI](https://doi.org/10.1070/SM2008v199n01ABEH003909), [Theorem 1, primary text](https://www.mathnet.ru/links/1107f309ee34456fc81d5efee31c11a2/sm3884_eng.pdf#page=1), studies homogeneous elliptic operators with locally bounded fundamental solutions. Neither the homogeneous-polynomial hypothesis nor the bounded-kernel premise is the planar Helmholtz operator Δ+k² with k>0 and logarithmic fundamental singularity. This source cannot be cited directly as proving the desired theorem. Absence here is not a proof of priority or failure.
+
+## Candidate Helmholtz deduction (for independent mathematical review)
+
+Claim under review. Let K⊂R² be compact with R²\K connected, k>0 fixed. The uniform closure on K of complex finite sums of plane waves exp(i k ω·x), ω∈S¹, consists of the functions v∈C(K) satisfying (Δ+k²)v=0 distributionally in int K. In particular every real such v admits uniform approximation by finite real sine/cosine sums at frequency magnitude k. No neighborhood extension, regular boundary, or non-eigenfrequency restriction appears.
+
+Necessity is immediate by distributional testing of uniform limits on compact interior subsets. For sufficiency use the finite-measure dual characterization of uniform closure in C(K).
+
+1. Suppose a finite complex Borel measure μ supported on K annihilates every exp(i k ω·x), equivalently μ̂(kω)=0 for all ω∈S¹ under Fourier convention exp(−i ξ·x). Set L=Δ+k². The outgoing fundamental solution for L G=δ in 2D is G(x)=−(i/4)H_0^(1)(k|x|) (the negative of the convention for −L in Kow et al. Eq. 2.6). Put W=G*μ. The local logarithmic singularity is integrable against plane Lebesgue measure, so W∈L¹_loc by the finite TV of μ and uniform local integrability of translates of G on bounded sets; L W=μ in distributions.
+
+2. At infinity the outgoing expansion is a nonzero k-dependent constant times r^(−1/2) exp(i k r) μ̂(kω) plus O(r^(−3/2)) uniformly in ω, by the compact support of μ and the Hankel asymptotic (compare Kow et al. Eq. 2.10c). Its far-field pattern thus vanishes. Rellich uniqueness makes W=0 outside a sufficiently large disk containing K; homogeneous elliptic unique continuation then gives W=0 throughout the connected open complement R²\K. Consequently W is represented by a compactly supported L¹ function with distribution support in K. This uses no smoothness of K and works for disconnected K as long as its complement is connected.
+
+3. Define the finite complex measure ν=ΔW=μ−k² W dx, supported on K. For every harmonic polynomial p, choose χ∈C_c^∞ equal to one on a neighborhood of K. Then <ν,p>=<ΔW,χp>=<W,Δ(χp)>=0 because W has support in K and Δ(χp) vanishes there. This shows ν annihilates harmonic polynomials, including their complex linear span.
+
+4. Let Γ(x)=(1/(2π))log|x| so ΔΓ=δ, and write f=v 1_K as a bounded compactly supported measurable function on the plane. The potential V=Γ*f is continuous: on any bounded spatial set, nearby x translates of the logarithmic kernel have arbitrarily small L¹ difference on a common bounded region; its convolution with bounded f inherits continuity. Distributionally ΔV=f. Thus h=(v+k² V)|_K is continuous on K and Δh=Δv+k²v=0 in int K, since there f=v. The preceding Saak harmonic approximation theorem implies <ν,h>=0.
+
+5. Fubini between |ν| and |f| dx is justified explicitly: if K lies in a disk of radius R, for x∈K the integral over y∈K of |Γ(x−y)|dy is at most (1/(2π))∫_{|z|≤2R}|log|z||dz, finite. Hence ∫V dν=∫ f(y)(Γ*ν)(y)dy, using the evenness of Γ. Because W is a compactly supported distribution, convolution and derivatives commute, and Γ*ν=Γ*ΔW=(ΔΓ)*W=W in distributions. Both sides are represented by locally integrable functions, so this identity holds a.e. for the Lebesgue integral against f. W vanishes outside K a.e. Hence ∫V dν=∫_K vW dx. We obtain
+
+0=<ν,h>=∫_K v dν+k²∫_K vW dx=∫_K v dμ.
+
+Every continuous linear functional annihilating the plane-wave restrictions therefore annihilates v. The Hahn–Banach theorem and the Riesz representation theorem give the candidate uniform closure claim. Taking the real part of finite complex approximants to a real v gives the finite real sine/cosine version.
+
+The harmonic polynomial approximation in step 4 is essential and genuinely two-dimensional in this cited form. This is a separate Newton-potential correction, not an assumption that the Helmholtz equation itself is homogeneous or that Mergelyan's holomorphic theorem applies directly. There is no control of number/SNR/size of approximant coefficients, or uniformity over frequency or geometry. When testing finite real measures, the uniform approximation suffices for dual convergence.
+
+## Conditional application boundary
+
+The filled hull of a compact planar support has connected unbounded exterior. A localized first Dirichlet eigenfunction, extended by zero on all other components of that hull, would be an admissible v only if it is continuous on the entire K and solves the same Helmholtz equation throughout int K. At an isolated tangency not interior to K, boundary continuity suffices for that point; a shared boundary, seam, or barrier lying in int K is an interior PDE obstruction, so extending by zero across it does not automatically satisfy the premise. No assumption that all holes are regular, all carry eigenfunctions of this kind, or lead to positive optical aliases is made.
+
+This deduction supplies a possible uniform dual approximation tool. Actual optical field annihilation, pupil calibration, support confinement, signed/positive marginal identities, and any physical conclusion require their own independently reviewed proofs. No optical calculation or external validation was performed.

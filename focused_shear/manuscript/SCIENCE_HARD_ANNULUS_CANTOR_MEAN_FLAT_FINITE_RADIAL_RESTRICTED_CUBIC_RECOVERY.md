@@ -1,0 +1,105 @@
+# Perfect clear-threshold accumulation: actual middle-field rational Mellin causal gluing, exact restricted mean-flat interface rescue and broad L1 frontier
+
+**Archive status v234: independent mathematical and physical scope PASS for the precise restricted theorem.** Original review-request wording retained.
+
+**New exact mathematical result, independent math and physical-scope review required.** The previously reviewed perfect Cantor accumulation example has no actual shifted interval overlap but one connected mixed clear-threshold block, defeating the finite gap-rank method alone. We derive the actual remaining full-field equation, NOT arbitrary assigned branch data, for an explicit finite radial-polynomial spatial difference class. If the ordinary spectral coefficients are locally mean-flat at every Cantor interface point (global continuous ambient coefficients suffice), perfect-set derivative gluing forces separately zero missing clear fields and recovers all componentwise cubic rows. Broad ordinary L1 and arbitrary compact morphologies remain open. No actual general alias, no blocked Green/PDE extension, no statistics, counts, covariance or optical execution.
+
+## 1. Actual perfect-accumulation fixture and known operator
+
+Use v232 reviewed example:
+ SCIENCE_HARD_ANNULUS_COUNTABLE_CLOSURE_CONTACT_COMPACT_SPECTRAL_FULL_SCALAR_CLASSIFIER.md
+ same stem independent math PASS (9019 B) and physical qualification. Let rho∈(0,1) be fixed calibrated known hard annulus D_1−D_rho, ell=(1−rho)/2, u=(1+rho)/2, R_X=u/ell, d=−log rho>0, b=log R_X>0. Registered native square, unit gain, zero displacement, fixed compact spatial support K in R². Spectral log coordinate log s (a common shift of log origin makes no difference). Fix 0<W<min(d,b). Let F⊂[0,W] be ordinary middle-third compact Cantor set. Partition its open removed gaps by odd or even deletion level, write closed gap unions O and E_2 respectively (each is countable union of pairwise disjoint full closed intervals, different gap endpoints distinct). The known admitted compact spectral set in log coordinate is
+    (F∪O) ∪ [d+(F∪E_2)].
+Use exponentiation to get E in positive reciprocal-cutoff coordinate s. The actual nondegenerate components are exactly odd gap closed intervals in low log block and translated even gap closed intervals in high log block (v232 proof). All individually strict cross narrow. Actual continuum union C is shift-disjoint C∩(C/rho)=empty, but closures meet at translated perfect set d+F, and the middle threshold block [d,d+W] is filled by their compact union, with no genuine internal gap cuts. This is a known admitted spectral geometry, not an imposed branch model.
+
+Broad unknown positive unit joint P^± on E×K, exact complete ordinary HIT field on open 2D pose patch, pooled MISS complement. Compare equal actual full laws with finite real signed difference D=P^+−P^−. v229 arbitrary compact theorem (dual reviewed prior):
+ SCIENCE_HARD_ANNULUS_ARBITRARY_COMPACT_SPECTRAL_COMPONENT_LOG_AND_RESIDUAL_JOINT_CLASSIFIER.md
+ implies entire D restriction on singleton-component spectral colors is zero, and for every nondegenerate actual component I, whole unweighted aggregate spatial difference G_I=0 and raw log integral zero. Restoring original source difference, delete ONLY the proven zero residual restriction from full comparison. D is concentrated on actual continuum components. No separate measured spectral subfield assumed.
+
+**Restricted theorem.** Assume in addition that D has an ordinary finite radial-polynomial spatial representation
+    D(ds,dx)= [Σ_(j=0)^J f_j(s)(−∆_x)^j χ(x)] ds dx,            (1)
+for fixed finite J≥0, one real smooth compact supported χ inside K of nonzero integral (unit integral conveniently), f_j real L1 on admitted positive compact bracket, zero outside actual continuum C a.e. E.g. both source worlds in a common finite known compact spatial derivative span with ordinary spectral coefficients and identical residual restriction give this difference; this is a restriction on the SIGNED effective difference, not arbitrary broad scene. No positivity of individual signed derivative components assumed; actual compared worlds are positive. Spatial derivative support unchanged, integrable finite D. Define the true middle threshold log-coefficient densities g_{L,j},g_{H,j} below (§3). Assume the exact interface condition: for every c∈d+F and each j, both coefficient families satisfy
+    lim_(h↓0) h^(−1) ∫_(c−h)^(c+h) |g_{*,j}(x)| dx =0.          (2)
+Continuous real ambient coefficient densities (extended zero outside their actual gap families) imply (2), because opposite-parity open gaps approach each interface point, so continuity implies g_{*,j}(c)=0 for ALL c∈d+F, including global block endpoints. The averaged condition (2) itself suffices; no differentiability, no spectral endpoint distribution, no higher-order flatness.
+
+Under (1),(2) and genuine equal laws, every actual nondegenerate component has raw mass, s, s³, and log pairing zero. Thus pure total cubic and every bounded continuous target f whose interval restrictions are local V4 are identified in this restricted class; residual restriction already fully identified. No necessity iff claimed for this possibly smaller radial coefficient class (local unrestricted weak-adjoint aliases may not lie in its fixed J). The actual kernel proof below uses no finite-noisy argument or general polynomial apodizer Green/PDE.
+
+## 2. Actual same-source S/G and isolate only the two outer blocks
+
+For clear normalized physical P_clip(y) (active clear P_nat for 0≤y<1, extinct y≥1), true same-annulus signed reconstruction gives actual summed-clear zero
+    ∫ [P_clip(st)+rho² P_clip(st/rho)] exp(−it e·x)dD=0        (3)
+all t≥0, all unit real e. This is inferred from one actual pupil by genuine signed native continuation and physical lip averaging, not observed extra fields. The actual cross component also zero per actual spectral group, aggregate/log as above. Under (1) take Fourier transform in spatial x: each response carries common factor χhat(t e) multiplying radial polynomial weighted spectral integrals. Since χhat(t e) entire in scalar t, nonzero at t=0 (χ integral nonzero), real zeros isolated along a fixed direction, any continuous radial identity times this factor implies the radial identity itself for all t≥0 by density. No divide through nonzero at arbitrary isolated zeros.
+
+In reciprocal threshold variable v (outer v=s, inner v=s/rho), there are three separated compact blocks in log coordinate: [0,W] low OUTER only, [d,d+W] mixed low INNER + high OUTER, [2d,2d+W] high INNER only. Strict gaps because W<d. At cuts in those gaps the actual active prefix of (3) gives true native clear sum zero by positive uniform optical margin and identity theorem. Difference of gap zero germs (and whole central zero) yields native pure low outer sum and pure high inner sum each zero. Average their genuine clear primitive upper/lower lips to recover their actual entire clipped fields zero on positive real axis. Same compact integral proof as v229, no new measurements. Subtract these proved actual zero parts from (3), yielding the full ACTUAL mixed block equation for original source pieces D_L,D_H:
+    ∫ P_clip((s/rho)t) rho² exp(−it e·x)dD_L
+      + ∫ P_clip(st) exp(−it e·x)dD_H =0       all t≥0.        (4)
+Neither term separately known yet. This is exact same-source linkage that previously simple clopen gap argument could not split because the middle threshold support compactly fills the block. The G_I identities remain true on all actual spectral intervals. We now use all t of (4), not just finite scalar moments.
+
+## 3. Genuine radial Mellin equation in the middle block
+
+Push low inner part into true threshold variable v=s/rho with rho² weight, so the middle coefficient densities in v are
+    F_{L,j}(v)=rho³ f_j^L(rho v),
+    F_{H,j}(v)=f_j^H(v).
+Here f^L=f restricted actual low components, f^H restricted actual high components. Factor rho³ accounts for literal rho² clear weight and ds=rho dv; spatial x not scaled. Both are ordinary L1 compact v densities. Introduce logarithmic threshold coordinate x=log v (in this section x scalar spectral coordinate, spatial coordinate denoted X if needed) and transformed densities
+    g_{*,j}(x)=exp((1−2j)x) F_{*,j}(exp x),
+    G_{*,j}(p)=∫_R exp(−p x) g_{*,j}(x) dx
+              =∫ v^(−p−2j) F_{*,j}(v)dv.                     (5)
+All compact L1, real. Low g support concentrated on odd gap closures translated into [d,d+W], high on even gap closures there. Ordinary densities are zero a.e. on opposite open gaps, exterior; on F-translated itself (measure zero for ordinary Cantor, endpoint masses absent in ordinary density), zero a.e. as well. In broader hypothesis (1) baseline proof requires concentration on C (already true), without atoms at actual endpoints. The regularity assumption (2) is specifically these effective log densities, not arbitrary q alone. Multiplication by smooth positive powers/Jacobian and scale map transport continuity (with zero extension) from f_j if desired.
+
+For Re p>0 actual clear Mellin is
+    P^*(p)=∫_0^1 y^(p−1)P_clip(y)dy,
+    R_j(p)=P^*(p+2j)/P^*(p),
+    R_0=1,
+    R_(j+1)/R_j=(p+2j)(p+2j+1)/[(p+2j+2)(p+2j+4)].
+The rational identities are the previously reviewed exact clear recurrence, e.g. in finite-island Mellin flow source SCIENCE_HARD_ANNULUS_CROSS_NARROW_ISLANDS_LINEAR_MOMENT_POSITIVE_OVERLAP_ALIAS.md. Literal physical Mellin Fubini: t compactly supported above, near zero bounded with each t^(2j), integrate using v>0 => true t-Mellin for corresponding radial field equals P^*(p) Σ_j R_j(p)G_{*,j}(p). Integrals hold on right Re p>0 (or sufficiently right), no undefined negative Mellin value invoked. Actual middle equation (4) gives
+    Σ_j R_j(p)[G_{L,j}(p)+G_{H,j}(p)]=0                      (6)
+as genuine analytic identity on a right half-plane after division where P^*≠0, then analytic continuation there (positive real p P^*>0, rational poles negative). This is exact full middle field condition within finite radial density class, not merely scalar jets.
+
+Every fixed rational R_j(p) tends to 1 at infinity. Write its proper part R_j−1 as real partial fractions with poles strictly negative (negative even integers, repeated allowed), hence causal inverse Laplace kernel k_j(t) for t≥0 is finite sum polynomials times exponentials e^{−λ t}, λ>0. k_0=0. The function on [0,∞) has a real analytic extension across 0 and finite derivatives of all orders there; the causal kernel is specified as zero for negative t, no independent physical branch. Explicit inverse of (p+λ)^(−r) is t^(r−1)e^(−λt)/(r−1)! for t≥0. Fix one nonzero common real polynomial Q(p) clearing all proper-part poles, so Q(D_t)k_j(t)=0 for t>0 for every j (zero kernels harmless). If no poles choose Q=1.
+
+Define causal effective scalar functions on R
+    h_*(x)=Σ_j g_{*,j}(x),
+    v_{*,n}(x)=Σ_j ∫_(−∞)^x k_j^(n)(x−y)g_{*,j}(y)dy,       n=0,1,...,
+    u_*(x)=h_*(x)+v_{*,0}(x).                                (7)
+Each v_{*,n} continuous globally: compact L1 input, analytic bounded kernel derivatives on each bounded argument range, dominated convergence for common interval and vanishing integral over changing tiny boundary interval. They vanish below source bracket; above upper endpoint they are finite exponential-polynomial tails. In particular u_* is exponentially weighted L1 on any positive right line. By unilateral causal convolution Fubini, bilateral Laplace of u_* on right is ΣR_j G_{*,j}; hence (6) and Fourier uniqueness on a fixed vertical right line are exactly
+    u_L+u_H=0 almost everywhere on R.                        (8)
+Conversely (8) gives (6) and physical middle field zero by actual Mellin uniqueness and continuity. This is the remaining exact scalar functional equation, with g_j the actual same-source spectra/spatial polynomial coefficients, not free branch functions. Each family's other original full clear/cross constraints still apply. We will use (8) with the genuine support and interface guard to split both sides.
+
+## 4. All-point perfect interface derivative gluing
+
+Put F'=d+F, compact perfect nowhere dense set, includes both middle block endpoints. On F', assumption (2) for all finitely many input densities, plus continuity of v_{L,0}+v_{H,0} and (8), gives
+    v_{L,0}(c)+v_{H,0}(c)=0  for EVERY c∈F'.                 (9)
+Indeed (8) implies v sum = −h_L−h_H a.e.; the mean absolute value of h sum on symmetric shrinking neighborhoods tends zero by (2), while continuous v sum averaged tends its value. No pointwise source representative assumed. If original ambient g continuous, this also follows directly.
+
+**Exact derivative claim at interface:** for every c∈F', every n≥0 and family *=L,H, v_{*,n} is differentiable as an ordinary function at c and
+    v_{*,n}'(c)=v_{*,n+1}(c).                                (10)
+To verify for h>0, difference v_n(c+h)−v_n(c) has common integration y≤c with kernel difference k^(n)(c+h−y)−k^(n)(c−y), plus newly entered interval c<y≤c+h. On common integral divide by h, dominated convergence via bounded next kernel derivative (compact support y finite and h small) gives v_(n+1)(c). New contribution bounded after division by h by constant times h^(−1)∫_(c,c+h)Σ|g|→0 under (2). For h<0 use common interval y≤c+h and removed small y∈(c+h,c], changing upper endpoint terms similarly bounded by (2); common derivative integral tends v_(n+1)(c) by dominated convergence and indicator convergence a.e. No need differentiate g, no endpoint trace or finite differentiability assumption. At ordinary real open gap where a family's input g=0 a.e. throughout a neighborhood, the same computation (no entered/removed integral) gives v_n'=v_(n+1) there and can iterate, so v analytic there via explicit exponential-polynomial convolution over all preceding support. Same on outside bracket. This also follows from exact formula v_n' =v_(n+1)+Σ k_j^(n)(0) g_j at points of continuous densities, but (10) justified directly for mean-flat guard.
+
+Perfectness upgrades (9) simultaneously through all orders. Suppose v_{L,n}+v_{H,n}=0 at every c∈F'. For any fixed c in F', since F' has no isolated points there is sequence c_k∈F'\{c}→c (one-sided sequence suffices at boundary). Difference quotient of this identically-zero-on-F' function along c_k gives zero. Its full derivative exists at c by (10), hence v_{L,n+1}(c)+v_{H,n+1}(c)=0. Induction from (9) proves
+    v_{L,n}+v_{H,n}=0 on F' for EVERY n≥0.                    (11)
+No assumption of analytic continuation through F', no uncountable extraction of physical measurements. Derivative equality deduced from actual full equality and all-point mean-flatness only.
+
+On each open odd gap (low input may be present), high g all zero a.e., so from (8) u_L=−v_{H,0} a.e. there. On every even gap, low input absent, u_L=v_{L,0} there. On exterior of [d,d+W], both inputs absent and continuous v_L+v_H=0 from (8), so either representation agrees (all derivatives agree there by differentiating on open exterior). Define on entire real line, for every n,
+    U_n(x)=−v_{H,n}(x) on odd gaps;
+           v_{L,n}(x) on even gaps;
+           v_{L,n}(x)=−v_{H,n}(x) on F' and exterior.
+The value on F' well defined by (11). Each U_n globally continuous: near any F' point, either branch function value tends the same value at that point by continuity of both global v's. On any open gap/exterior, derivative of chosen branch equals U_(n+1) since that chosen family's input is absent there. At an F' point c, difference quotient for U_n uses one of the two differentiable functions −v_H,n or v_L,n whose values agree at c and whose derivatives at c agree by (10),(11). Both approach the same derivative U_(n+1)(c), so unrestricted quotient tends it, including approaching sequences from alternating gaps or across both sides of endpoint. Thus U_n is C¹ globally with U_n'=U_(n+1). Inductively
+    U_0∈C^∞(R),      D^n U_0=U_n.                              (12)
+It is a representative of u_L a.e. on all real line (open gaps/exterior plus F' Lebesgue null for ordinary Cantor; input supports also zero a.e. there). This gluing uses the actual middle equation and causal support change, not a new smoothness requirement on u itself.
+
+On every open gap or exterior, selected branch v_{*,0} is built from causal convolution with input absent on a neighborhood, hence has ordinary analytic homogeneous Q(D) solution there. Explicitly all derivatives through deg Q equal v_{*,n}, so apply Q(D) under integral to k_j away from t=0, all Q(D_t)k_j=0; no upper-boundary term because neighborhood input absent. Therefore Q(D)U_0=0 on dense open complement of F'. By (12) this expression continuous everywhere, hence zero on whole R. Constant coefficient ODE Q(D)U_0=0 with a nonzero polynomial Q. As causal U_0=0 below compact lower spectral bracket, ordinary ODE uniqueness (or exponential polynomial general solution) gives U_0≡0 globally. If Q=1 then immediate. Thus u_L=0 a.e. and u_H=−u_L=0 a.e. separately. No unknown support theorem, Green operator, or PDE boundary assumption used.
+
+## 5. Actual optical consequence under the explicit restricted guard
+
+By actual Laplace/Mellin equivalence (6)-(8), u_L≡0 and u_H≡0 imply each MIDDLE term's radial clear field zero for all positive real t, by physical Mellin uniqueness on right and continuity in t (compact ordinary coefficient integrals; t=0 by continuity). Multiply common spatial χ Fourier factor to restore actual full Fourier fields. Thus the previously missing inner-low and outer-high actual clipped clear fields are each exactly zero, in addition to the pure extreme clear fields already inferred in §2. They are derived mathematical consequences from single actual annular field, not observations of separate components.
+
+Within each low or high family separately, spectral support compact parity gap union plus F (some F points no signed mass). Each nondegenerate actual interval is maximal connected component thereof, with complement cuts arbitrarily near both endpoints; true gap cuts exist regardless of accumulated other same-family gaps. Repeat actual clipped clear active-prefix germ and finite signed DCT approach to each component as in v229, now for the separately zero missing branch family (use correct scaling s/rho or s). This yields each I's own native clear A_I and B_I zero. Likewise original pure extreme family can be split to its individual components by true gap cuts. Known G_I=0 and log pairing already established v229. Therefore for each I,
+    ∫_(I×K) s dD=0,
+    ∫_(I×K) s³ dD=0
+by optical near-DC native expansion; first from A_I−G_I, cubic from A_I−rho B_I−(1−rho)G_I, whose constant and linear terms cancel and cubic coefficient (2/(3pi))(1−rho^−2) nonzero. This is exact full physical source equality consequence under (1),(2). For any continuous f with component restrictions V4, each component integral zero and singleton-component joint difference zero, absolutely summable by bounded f and finite signed |D|. Pure total cubic included. No full interval conditional/morphology law asserted; no exact local V4 necessity for fixed J assumed.
+
+## 6. Broad frontier and precise non-automatic guard
+
+Broad L1 ordinary density (even bounded) does NOT imply (2) from actual support geometry. For example the indicator of an actual odd open gap extended zero outside it is bounded ordinary density in its respective family, with one-sided mean absolute density 1 at that gap endpoint in F'. This only illustrates absence of regularity from support, NOT an actual full-law null or a violation known consistent with all other optical constraints. Without (2), actual equation (8) yields v sum tied to h sum a.e. on gaps, but may not give v sum zero at all F' points by continuity, and derivative difference quotients in §4 can have nonvanishing entered/removed terms. Perfect interfaces alone do not remove those terms. Thus (11)-(12) and homogeneous ODE continuation across F' do not follow from this argument for arbitrary L1. It remains open whether additional actual same-source local extreme and cross constraints force sufficient interface regularity, or whether a genuinely positive actual full-law counterpair with nonzero cubic exists. For arbitrary compact morphology not in finite radial polynomial density class, exact scalar rational causal equation itself need not hold in this form. Neither rank failure, this regularity limitation, nor artificial auxiliary distributions imply any physical alias or recovery.
+
+This restricted result is only pure spectral deterministic exact law; no generalized polynomial-pupil compact Green/PDE claim, numerical simulation, finite/noisy statistics, centered covariance, or hardware. Independent audits needed on exact true middle pushforward coefficients and Mellin, causal derivative all-point guard, perfect derivative induction and smooth gluing at block endpoints, actual missing-branch reconstruction and true componentwise cubic.

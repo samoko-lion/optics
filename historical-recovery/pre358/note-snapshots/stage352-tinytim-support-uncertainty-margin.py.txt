@@ -1,0 +1,40 @@
+from fractions import Fraction as F
+
+L=(703410,248052,81470,21604)
+U=(712148,253868,83624,23448)
+target=(F(17,50),F(-1,10))
+def screen(e):
+    assert 0 <= e < 1
+    bounds=[]
+    for i,m in ((1,2),(2,2),(3,3)):
+        lo=max(F(0),F(L[i],U[0])-m*e)/(1+e)
+        hi=(F(U[i],L[0])+m*e)/(1-e)
+        bounds.append((lo,hi))
+    (a1l,a1u),(a2l,a2u),(cl,cu)=bounds
+    x,y=target
+    B=a1u-2*cl
+    r=x-B
+    J=2*cu*(a2u+y)
+    delta=r*r-J
+    marginals=a1l>abs(x) and a2l>abs(y)
+    return marginals,r,J,delta,(a1l,a2l,B)
+
+eps=F(1,4000)
+marg,r,J,delta,(a1l,a2l,B)=screen(eps)
+assert (r,J)==(F(377273872282092911,10018639867434969150),
+               F(174571343944301,131876870989347135))
+assert delta==F(9467129686462490398863682828350421,
+                100373144793357376223399404261451722500)>0
+assert marg and r>0 and J>0
+cap=F(339,1000)
+assert cap>B and (cap-B)**2>J
+print("bound at epsilon=1/4000")
+for name,t in (("a1 lower",a1l),("a2 lower",a2l),("B upper",B),
+               ("target-B upper",r),("J",J),("squared margin",delta),
+               ("gap check at cap .339",(cap-B)**2-J)):
+    print(name,str(t),float(t))
+for k in (355933219,355933220):
+    e=F(k,10**12)
+    marg,r,J,d,_=screen(e)
+    assert marg and r>0 and J>0 and (d>0)==(k==355933219) and d!=0
+    print("bracket epsilon",str(e), "squared margin sign", (d>0)-(d<0))

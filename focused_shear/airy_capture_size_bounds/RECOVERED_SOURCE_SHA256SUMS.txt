@@ -1,0 +1,2 @@
+db89b6f01fd67bc7b75b05f852369e4acb0e547de3af4fa9f62325d0c2a48d35  verify_compact_alias.py
+8ba3ce4405b9dabc0f241bfaf5816cf014c3a705048860820272ab098b2ea8d4  verify_larger_stamp_upper.py

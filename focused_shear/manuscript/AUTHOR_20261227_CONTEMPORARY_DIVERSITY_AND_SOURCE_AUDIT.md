@@ -33,3 +33,4 @@ Oh et al., PRL 126, 120502 (2021), [DOI](https://doi.org/10.1103/PhysRevLett.126
 ## 7. Claim ledger
 
 The 2024 example and access to the 2004 theorem working paper are new directly checked evidence since v244; the remaining comparisons have the explicitly limited access status indicated above. Neither negative literature search nor an AI-agent review certifies priority or independently verifies O1–O3. The original 1962 article, independent human proof checks, and exact scientific-estimand relevance remain open. The existing joint-observation candidate is unverified. No new technical derivation, simulation, measured data, finite-dose result, or submission readiness claim is made here.
+

@@ -1,0 +1,26 @@
+**New recovery-stage document, independently statically audited; not an original historical byte stream.** Equal absolute route mass and conditional floors, normalized near-base spectral weight still exact coefficient 2/ε; actual distinct-source same ordinary law and separate paid centroid min(1,1/(ε√n)) scale with exact ordinary means for upper. No general full-image lower.
+
+# Fixed auxiliary mass does not control centroid reconstruction noise
+
+**Analytic example with one actual categorical auxiliary mark per paid incidence.** The ordinary science optics are fixed known clear Airy on a registered square, unit efficiency, uniform incident inverse cutoff \(s\in[1,2]\) in fixed units, a true-incident target, and known \(d(s)=d_*s^2 e_E\) with fixed \(d_*>0\). The auxiliary below is a stipulated positive response to the bounded true source coordinates, not a physical receiver implementation. No runs or data.
+
+## Same normalized masses, arbitrarily poor coefficient
+
+Set
+\[
+ w(s)=\tfrac12(s^2-7/3),\quad \beta_\varepsilon=1+\varepsilon w,\quad
+ h_\varepsilon=\beta_\varepsilon/2,\qquad 0\le\varepsilon\le1/2.
+\]
+All \(\beta_\varepsilon\) have unit spectral mass, all physical route probabilities have the same mean \(1/2\) and are bounded away from 0 and 1, and \(\|\beta_\varepsilon-1\|_1\) is of order \(\varepsilon\). The ordinary clear-Airy centroid bases are \(1,s\). Since \([s^2]=2[w]\ne0\) modulo their span, an exact reconstruction of the missing \(s^2\) centroid from the one normalized row necessarily uses coefficient \(2/\varepsilon\) for every \(\varepsilon>0\), regardless of the base coefficients. At \(\varepsilon=0\) it fails exactly. Thus neither total mass nor a near match of normalized spectra guarantees good differential leverage.
+
+For a true bounded source position \(X\), choose fixed \(\gamma>0\) small so \(\gamma |X|\le1/2\) on the admitted support. The auxiliary categories \((i,\pm)\), \(i\in\{E,N\}\), have conditional probabilities \(h_\varepsilon(s)(1\pm\gamma X_i)/4\), and pooled true MISS has probability \(1-h_\varepsilon(s)\). This is one exclusive category per paid trial, no per-axis duplicate. If \(M_i(\beta)=\int\beta(s)E[X_i\mid s]d\nu\), then \(p_{i,+}-p_{i,-}=(\gamma/4)M_i(\beta_\varepsilon)\). Each category has a fixed positive floor on this admitted support and setup. The same-data score \((4/\gamma)(1_{\{i,+\}}-1_{\{i,-\}})\) is unbiased for this vector component with variance at most \(4/\gamma^2\). If the ordinary shifted raw tensor and ordinary centroid rows are exact, subtract the known base \(M(1)\) and divide by \(\varepsilon\) to reconstruct \(M(w)\). Thus the auxiliary contribution alone is uniformly \(O((\varepsilon\sqrt n)^{-1})\) in RMS before the bounded physical shear conversion; clip for a constant fallback. This statement assumes exact ordinary means, not that a finite ordinary science budget or real electronics supplies them.
+
+## Equal-ordinary Airy source family forces the same effective scale
+
+Choose a fixed nonzero \(b\ge0\) smooth compactly supported near an interior \(s_*\). Take the accepted positive-source Airy adjoint dipole along \(e_N\), with bump center \(d(s_*)-d(s)\), spatial terms \(b''\partial_N\chi\) and \([-(s^2b)''-(s b)'](-\Delta)\partial_N\chi\), and a fixed centered radial positive baseline \(f_0\) over their common compact supports. Set true source \(f_s^{(t)}=f_0+t\psi_s\) for both signs of sufficiently small \(t\), where \(\psi_s\) is the displayed signed dipole (divided by spectral density if not uniform). The normalized Airy transfer annihilates the spectral adjoint for every spatial frequency, so the entire ordinary science law, including true MISS and all poses, is exactly independent of \(t\). The target aggregate centroid stays zero since \(\int b''=0\). The true centroid in the paid side row is
+\[
+ M(\beta_\varepsilon)=-t\varepsilon \left(\int b\right)e_N
+\]
+by the zero base pairing and \(\int w b''=\int b\). The true target tensor is its fixed isotropic baseline plus \(2t d_* (\int b)(e_Ee_N^\top+e_Ne_E^\top)\). Thus the two worlds \(t,-t\) have a genuine shear gap bounded below by a constant times \(|t|\), using the fixed positive covariance bracket and each world's determinant-normalized pullback. All support/positivity reserves are fixed independent of \(\varepsilon\).
+
+Only the actual side categories differ, by \(O(\varepsilon|t|)\); their positive probability floors give per-incidence KL at most \(C\varepsilon^2t^2\). The ordinary record and any fixed source-independent matched point contribute zero. For \(n\) independent side incidents choose \(|t|=c_0\min\{1,1/(\varepsilon\sqrt n)\}\) with the fixed \(c_0\) small enough for positivity and total KL bounded below the testing threshold. The usual two-point testing bound gives minimax shear RMSE at least \(c_1\min\{1,1/(\varepsilon\sqrt n)\}\), with exact ambiguity at \(\varepsilon=0\). This matches the **auxiliary-only scale with exact ordinary means** and does not prescribe a full science/side allocation. Additional source-sensitive records might break the witness. The penalty here is spectral contrast conditioning despite constant routing mass, not rare-port throughput, approximate optical phase, or a lower for arbitrary stronger channels. No physical recommendation.

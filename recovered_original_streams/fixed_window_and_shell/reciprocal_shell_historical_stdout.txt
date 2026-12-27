@@ -1,0 +1,9 @@
+Minimum all-tensor phase counts by strict active shells: (1, 2, 4, 5)
+All equal-dose minimum five-node permutations after phase origin: 10
+Three diagonal thirds kill both axial harmonics, not (1,-1).
+Real-only centrally symmetric example counts: (1, 2, 3)
+Ledger K, dose each, raw values, ideal photon phasor noise, finite raw phasor electronics noise:
+1 60000 225 1/60000 81/64000000
+2 30000 450 1/60000 81/32000000
+4 15000 900 1/60000 81/16000000
+5 12000 1125 1/60000 81/12800000

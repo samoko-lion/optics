@@ -1,0 +1,46 @@
+**New recovery-stage document, independently statically audited; not an original historical byte stream.** Actual selected sign/count finite-mode law. Known nonzero excitation calibrated slope with matched finite max terms and exact leading deterministic split; unknown excitation interval attained target floor; multiple independent Cartesian box refs worst floor best single, true joint constraint can remove. Separate paid science/reference counts and variance-proxy objective; no arbitrary optical, adaptive or physical split claim.
+
+# Multiple independently paid reference excitations: interval intersection and resource choice
+
+**Same calibrated finite-mode sign/count model.** Let \(\alpha\in[a,A]\), \(0<a\le A\), be the shared unknown selector slope, \(\theta\in[-\Theta,\Theta]\) the true science target, and \(c_j\in I_j\) the actual excitation of paid reference j. There is a common true incident normalization and a known coordinate convention relating each reference to precisely the same \(\alpha\). Stream j, under its own known \(p_j,R_j\), has per-incident probabilities \((p_j\pm y_j/R_j)/2\) and \(1-p_j\) for the two signed HITs and true MISS, where \(y_j=\alpha c_j\). Science gives \(x=\alpha\theta\) the same way. All stream counts are fixed true incidents, and reference trials are independent conditional on their actual shared state and excitations. This **statistical independence** does not imply that the physical nuisance set for the \(c_j\)'s is rectangular. All allowed worlds obey the admitted selector and sign-probability guards; unknown reference-specific slopes are not included.
+
+## 1. Exact identified set from any admitted reference subset J
+
+Given exact products, the feasible slope and target sets are
+\[
+ \mathcal A_J(x,y)=[a,A]\cap[|x|/\Theta,\infty)\cap
+             \bigcap_{j\in J}\{v>0:y_j/v\in I_j\},\qquad
+ \mathcal T_J(x,y)=\{x/v:v\in\mathcal A_J(x,y)\}.
+\]
+For excitation boxes these are intervals. Check feasibility by intersecting the actual per-reference absolute-value intervals with sign: any \(y_j=0\) requires \(0\in I_j\), and adds no constraint if true; otherwise restrict \(I_j\) to the sign of \(y_j\), and if \(\ell_j,h_j\) are the lower/upper absolute endpoints on that sign, intersect \([|y_j|/h_j, |y_j|/\ell_j]\) with \(+\infty\) if \(\ell_j=0\). A sign-incompatible or empty intersection rejects the assumed exact model. For \(x\ne0\), the interval endpoints are the two extreme quotients, ordered by the sign of x. The midpoint minimizes worst conditional squared loss. For \(x=0\) the target is exactly zero even if the slope is not identified. A stream with no observation does not supply an exact product.
+
+Pointwise the intersection can strictly improve **every** individual reference. In abstract compatible units take \(a=1,A=4,\Theta=1,\ I_1=I_2=[1,2]\), \(x=1\), and \((y_1,y_2)=(2,4)\). The single slope ranges are \([1,2]\) and \([2,4]\), while both references yield \(\alpha=2,\theta=1/2\) exactly. This illustrates intersection geometry only, not an experiment or a uniformly attainable improvement.
+
+## 2. The exact worst ambiguity of a box equals the best single worst ambiguity
+
+Take the admitted excitation set to be exactly the product of the intervals, with no extra metadata that distinguishes nuisance points inside it. Define \(r_0=A/a\); for each proper one-signed interval away from zero set \(r_j=h_j/\ell_j\) using the absolute endpoints of the **whole** interval; set \(r_j=+\infty\) when \(0\in I_j\). Then
+\[
+ r_J=\min\{r_0,\min_{j\in J}r_j\},\qquad
+ \sup_{x,y}\operatorname{diam}\mathcal T_J(x,y)=\Theta(1-1/r_J).
+\]
+The empty-subset convention is \(r_J=r_0\). For the upper, any two feasible slopes with the same products have ratio at most every proper nonzero reference ratio and at most \(r_0\); the two true source targets share sign and have the reciprocal ratio. For the matching lower choose \(\alpha_1=a,\alpha_2=ar_J\), \(\theta_1=\Theta,\theta_2=\Theta/r_J\). In every proper one-signed reference choose excitations with magnitudes \(r_J\ell_j,\ell_j\) of the common permitted sign; in intervals containing zero choose both excitations zero. Rectangular freedom makes these choices simultaneous. Both worlds give the exact same **joint** science and reference law including all true misses, at every fixed count allocation, while realizing the stated gap. Thus the global irreducible minimax RMSE is its half, equal to the minimum of the global single-reference floors (and the no-reference floor). Multiple references can improve pointwise fibers and finite statistical constants, not this worst floor for the box. Choosing the available nonzero interval with smallest relative width is sufficient to attain the best possible **noiseless** worst floor; this is not a general finite-count optimal reference ranking.
+
+If the known excitation set is instead a compact joint set \(\mathcal C\), replace the intersection by \(\{v:y/v\in\mathcal C\}\) with the same slope and science constraints. It is still an interval if \(\mathcal C\) is convex (use the inverse variable \(1/v\)); otherwise its interval hull, not its full interior, determines worst loss around the midpoint. For this product model the largest feasible slope ratio in an equal-law pair is exactly
+\[
+ r(\mathcal C)=\max\{\,r\in[1,r_0]:\exists c\in\mathcal C,\ rc\in\mathcal C\,\}.
+\]
+Necessity is equality of the full reference vector. Sufficiency uses slopes a, ar and the pair of excitation vectors \(rc,c\); the same source endpoints realize width \(\Theta(1-1/r)\). Compactness ensures attainment when \(\mathcal C\) is nonempty. For example independent paid streams can have a common known *constraint* \(c_1+c_2=C_0>0\), though each interval separately is broad. The exact relation \(y_1+y_2=\alpha C_0\) identifies \(\alpha\); no positive radial scaling pair exists. A box approximation to such a constraint would give a conservative upper but an unjustified box-pair lower. Likewise a quoted confidence interval does not itself prove identical calibration metadata at its endpoint worlds.
+
+## 3. A finite, costed certificate, not a universal allocation law
+
+For a chosen one-signed subset with \(\ell_j>0\), orient each reference so \(c_j>0\). Rows containing zero can be omitted without changing the box worst floor; their pointwise constraints can still be used in exact or confidence-set fitting. Take the empirical raw signed products with true MISS score zero. Write \(v_j=R_j\sqrt{p_j}\), so their per-stream root mean-square errors are at most \(v_j/\sqrt{n_j}\), with \(v_s/\sqrt{n_s}\) for science. Form \(L=\max(a,\max_j y_j/h_j)\) and \(U=\min(A,\min_j y_j/\ell_j)\). Clip each noisy y_j to its own feasible product interval before replacement in L,U. At exact products the average of the two clipped quotients \(x/L,x/U\), clipped to \([-\Theta,\Theta]\) separately, is precisely the target-fiber midpoint. With noisy products the two apparent limits can cross; using the same average defines an estimator, **not** an asserted feasible confidence interval. The previous clipped quotient Lipschitz bound and the 1-Lipschitz scalar max/min in sup norm give a uniform RMSE certificate
+\[
+ F_J+\frac{v_s}{a\sqrt{n_s}}+
+       \frac{\Theta}{a}\left(\sum_{j\in J}\frac{v_j^2}{\ell_j^2 n_j}\right)^{1/2},
+ \qquad F_J=\frac{\Theta}{2}(1-1/r_J).
+\]
+For more precision replace the last term by the half-sum of the two corresponding square roots using \(h_j,\ell_j\), respectively. This is a conservative bound on sup-coordinate errors because \(\max e_j^2\le\sum e_j^2\), not an assumption of independent errors after intersection. A one-signed subset with no reference sector improving the floor can be dropped from this worst-case certificate. If constants and costs favor it, explicitly compare the single-reference finite upper and the science-only upper; exact pointwise intersection does not prove a better uniform finite ranking.
+
+For a **mandatory** paid subset J and linear reference cost \(\sum_j k_j n_j\le B\) with \(k_j>0\), the continuous minimizer of the displayed conservative reference term has \(n_j\propto(v_j/\ell_j)/\sqrt{k_j}\). Its squared inner value is \((\sum_j v_j\sqrt{k_j}/\ell_j)^2/B\) by Cauchy–Schwarz; positive integer constraints can be checked nearby. This optimizes only that fixed-subset upper certificate. It is not an exact optimal experiment over arbitrary interval calibrations, nodes or shared latent uncertainties.
+
+A different, mathematically grounded cost design is available in the stipulated **known joint linear constraint** \(\sum_j d_j c_j=C_0\ne0\). The raw \(\sum_j d_j\hat y_j/C_0\) is an unbiased estimator of \(\alpha\); in independent paid streams its variance is at most \(C_0^{-2}\sum_j d_j^2 v_j^2/n_j\). This coefficient-weighted reference bound is minimized under the same cost by \(n_j\propto |d_j|v_j/\sqrt{k_j}\) on active rows. Clipping its slope estimate and using the independent science product gives the ordinary stable quotient bound with zero unavoidable box floor. If the linear excitation total is only interval-calibrated, its uncertainty needs separate accounting (or solve the actual joint-fiber problem); do not pretend known sharing gives exact excitation. No new experiment, data, hardware or runs.

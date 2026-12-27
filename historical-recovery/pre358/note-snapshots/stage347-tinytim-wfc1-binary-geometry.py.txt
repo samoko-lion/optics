@@ -1,0 +1,39 @@
+# Pinned Tiny Tim 7.5 acswfc1.pup (not default pupil.tab).
+# Binary point sample of continuum geometry, not a reimplementation of C AA.
+from collections import Counter
+from hashlib import sha256
+
+N = 256
+CENTER = N//2
+R = N//4
+S = 10000
+D = S*R
+PADS = ((8921,0,650),(-4615,7555,650),(-4564,-7606,650))
+def category(i,j):
+    u = (i-CENTER)*S
+    v = (j-CENTER)*S
+    rr = u*u+v*v
+    if rr>D*D:
+        return 'outside'
+    if rr<=(3300*R)**2:
+        return 'secondary'
+    if abs(u)<=110*R or abs(v)<=110*R:
+        return 'OTA spider cross'
+    for k,(x,y,r) in enumerate(PADS,1):
+        if (u-x*R)**2+(v-y*R)**2<=(r*R)**2:
+            return f'pad{k}'
+    return 'clear'
+ota=bytes(category(i,j)=='clear' for j in range(N) for i in range(N))
+counts=Counter(category(i,j) for j in range(N) for i in range(N))
+def pixels(i,j):
+    return ota[j*N+i] if 0<=i<N and 0<=j<N else 0
+# Rotate_image's backward map at theta=-90: (x_old,y_old)=(y,2*C-x).
+# This is exact geometric index rotation, not C floating-point/bilinear AA.
+camera=bytes(pixels(j,2*CENTER-i) for j in range(N) for i in range(N))
+assert sum(ota)==sum(camera)==counts['clear']
+assert all(counts[k]>0 for k in ('OTA spider cross','pad1','pad2','pad3','secondary'))
+# Exact nonconvexity along the row V2/R = +1/4, endpoints V3/R = ±1/2.
+assert [category(CENTER+i,CENTER+R//4) for i in (-R//2,0,R//2)]==['clear','secondary','clear']
+print(N,R,dict(counts))
+print('OTA binary row-major SHA256',sha256(ota).hexdigest())
+print('nominal camera-oriented binary row-major SHA256',sha256(camera).hexdigest())

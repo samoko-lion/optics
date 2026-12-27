@@ -1,0 +1,196 @@
+{
+  "archive": {
+    "bytes": 142848,
+    "etag": "\"22e00-4f34943e3b000\"",
+    "sha256": "237c1c25d507e6e1bd900f75b8ab77a769ec06934730f831f8f96c5e31bfc8bb",
+    "url": "https://archive.stsci.edu/missions/hlsp/3d-hst/RELEASE_V4.0/Photometry/AEGIS/PSF/aegis_3dhst_v4.0_acs_psf.tar"
+  },
+  "matched": {
+    "L1": 0.008360167152853629,
+    "L1_over_2_not_TV": 0.0041800835764268145,
+    "L2": 0.0002168572488090411,
+    "apertures": {
+      "10": {
+        "F606W": 0.8895491780425696,
+        "F606W_minus_F814W": -0.00037907769609423506,
+        "F814W": 0.8899282557386639
+      },
+      "3": {
+        "F606W": 0.5830619136641934,
+        "F606W_minus_F814W": -0.0002791909178212898,
+        "F814W": 0.5833411045820146
+      },
+      "6": {
+        "F606W": 0.8381704896899113,
+        "F606W_minus_F814W": -0.00034430277217054473,
+        "F814W": 0.8385147924620818
+      }
+    },
+    "centroids_xy": {
+      "F606W": [
+        -0.012776875615587187,
+        -0.10076954104694363
+      ],
+      "F814W": [
+        -0.006214301506995354,
+        -0.10592949034060917
+      ]
+    },
+    "peak_abs": 3.649678460405231e-05
+  },
+  "numpy": "2.3.5",
+  "per_band": {
+    "F606W": {
+      "DC_FFT": 1.00000170222602,
+      "DC_FP_error": -2.220446049250313e-16,
+      "DC_direct": 1.0000017022260204,
+      "DC_expected": 1.0000017022260201,
+      "FFT_direct_L1": 9.073933902667498e-15,
+      "FFT_direct_max_abs": 2.1510571102112408e-16,
+      "centroid_shift_xy": [
+        -0.025418216035652794,
+        -0.08605501632066742
+      ],
+      "kernel": {
+        "bscale_applied": 1.0,
+        "bytes": 23040,
+        "bzero_applied": 0.0,
+        "fits_cards": {
+          "BITPIX": "-32",
+          "DATE": "'2013-07-01'",
+          "EXTEND": "T",
+          "NAXIS": "2",
+          "NAXIS1": "69",
+          "NAXIS2": "69",
+          "SIMPLE": "T"
+        },
+        "max": 0.1432132124900818,
+        "member_sha256": "9fcb4b5bb1081f1a70260cfe3faa9536c8c1fe041d7af990a46a2943ffb7dc52",
+        "min": -0.012063879519701004,
+        "n_negative": 1880,
+        "name": "aegis_3dhst_v4.0_acs_psf/aegis_3dhst.v4.0.F606W_kernel.fits",
+        "nonfinite_count": 0,
+        "sum_negative": -0.10608829403637379,
+        "sum_signed": 1.0000005043039522
+      },
+      "kernel_centroid_xy": [
+        -0.025418216035647274,
+        -0.08605501632065464
+      ],
+      "psf": {
+        "bscale_applied": 1.0,
+        "bytes": 23040,
+        "bzero_applied": 0.0,
+        "fits_cards": {
+          "BITPIX": "-32",
+          "EXTEND": "T",
+          "NAXIS": "2",
+          "NAXIS1": "69",
+          "NAXIS2": "69",
+          "SIMPLE": "T"
+        },
+        "max": 0.11974091082811356,
+        "member_sha256": "a2920e92bcf6f60bb42fd69794285dc5822c91005eccf800c6af5b8acb40334a",
+        "min": -2.2383337636711076e-06,
+        "n_negative": 31,
+        "name": "aegis_3dhst_v4.0_acs_psf/aegis_3dhst.v4.0.F606W_psf.fits",
+        "nonfinite_count": 0,
+        "sum_negative": -1.807974158296588e-05,
+        "sum_signed": 1.0000011979214638
+      }
+    },
+    "F814W": {
+      "DC_FFT": 0.999999862246216,
+      "DC_FP_error": -4.440892098500626e-16,
+      "DC_direct": 0.9999998622462166,
+      "DC_expected": 0.9999998622462164,
+      "FFT_direct_L1": 9.051256627748551e-15,
+      "FFT_direct_max_abs": 1.9081958235744878e-16,
+      "centroid_shift_xy": [
+        -0.03533473876674878,
+        -0.10066066107429694
+      ],
+      "kernel": {
+        "bscale_applied": 1.0,
+        "bytes": 23040,
+        "bzero_applied": 0.0,
+        "fits_cards": {
+          "BITPIX": "-32",
+          "DATE": "'2013-07-01'",
+          "EXTEND": "T",
+          "NAXIS": "2",
+          "NAXIS1": "69",
+          "NAXIS2": "69",
+          "SIMPLE": "T"
+        },
+        "max": 0.13896432518959045,
+        "member_sha256": "4cd3b924a082a32b727e8cb0b5938127b4f3507435a3c4a094f8c886537de2c8",
+        "min": -0.007129115518182516,
+        "n_negative": 1195,
+        "name": "aegis_3dhst_v4.0_acs_psf/aegis_3dhst.v4.0.F814W_kernel.fits",
+        "nonfinite_count": 0,
+        "sum_negative": -0.08011291461695108,
+        "sum_signed": 0.9999995246800404
+      },
+      "kernel_centroid_xy": [
+        -0.03533473876673634,
+        -0.10066066107428139
+      ],
+      "psf": {
+        "bscale_applied": 1.0,
+        "bytes": 23040,
+        "bzero_applied": 0.0,
+        "fits_cards": {
+          "BITPIX": "-32",
+          "EXTEND": "T",
+          "NAXIS": "2",
+          "NAXIS1": "69",
+          "NAXIS2": "69",
+          "SIMPLE": "T"
+        },
+        "max": 0.13394489884376526,
+        "member_sha256": "98569b35802ce17aa75001cbfc73b39a5752a4028ad01ce0bbb8f7ada07e83f3",
+        "min": -2.6270079160894966e-06,
+        "n_negative": 93,
+        "name": "aegis_3dhst_v4.0_acs_psf/aegis_3dhst.v4.0.F814W_psf.fits",
+        "nonfinite_count": 0,
+        "sum_negative": -6.023549162503805e-05,
+        "sum_signed": 1.0000003375663364
+      }
+    }
+  },
+  "raw": {
+    "L1": 0.11572061222728852,
+    "L1_over_2_not_TV": 0.05786030611364426,
+    "L2": 0.017624602278269154,
+    "apertures": {
+      "10": {
+        "F606W": 0.9301812139526553,
+        "F606W_minus_F814W": -0.012360213215618886,
+        "F814W": 0.9425414271682743
+      },
+      "3": {
+        "F606W": 0.782702928634175,
+        "F606W_minus_F814W": -0.014951157515143846,
+        "F814W": 0.7976540861493189
+      },
+      "6": {
+        "F606W": 0.8920181452789695,
+        "F606W_minus_F814W": -0.007983825718437757,
+        "F814W": 0.9000019709974072
+      }
+    },
+    "centroids_xy": {
+      "F606W": [
+        0.012641340420065605,
+        -0.014714524726276206
+      ],
+      "F814W": [
+        0.029120437259753426,
+        -0.00526882926631223
+      ]
+    },
+    "peak_abs": 0.014204086240413527
+  },
+  "support_px": 137
+}

@@ -1,0 +1,7 @@
+# Independent audit: finite N shrinking binomial Hölder exponent ceiling
+
+PASS, 2026-12-24. Exact donor `SCIENCE_FINITE_SPECTRAL_ATOMS_COMMON_POINT_WASSERSTEIN1_HOLDER_EXPONENT_CEILING.md`, 6,228 B, 65 lines.
+
+m=2N−1 odd, m+1=2N nodes s*+j h in fixed strict interior bracket for small h. Positive normalized parity binomial spectra each exactly N atoms, same fixed common spatial point, distinct for h>0, both weak collision limit δ_s*. Alternating cumulative 2^−(m−1)(−1)^k binom(m−1,k) gives true spectral and joint Euclidean W1=h exactly by 1D monotone transport. Fixed m actual square kernel s-derivative uniform on real compact bracket/pose closure by known spatial PSF holomorphic scaling; no derivative of unknown measure assumed. Actual mean signed difference =2^−(m−1)(−1)^m Δ_h^m K; iterated fundamental theorem gives exact cube integral of mth derivative, bound C_N h^m uniformly (true MISS opposite). Fixed finite vector has same max norm or sqrt dimension factor in Euclidean output.
+
+Hence any global pairwise Hölder W1 inverse on this fixed at-most-N spectral common-point class at these fixed bounded poses must have (2N−1)α≤1, otherwise h≤C h^((2N−1)α) impossible as h↓0. Nonidentifying sample map already no inverse; no assumption actual equality for identifying map. N=1 only trivial α≤1. No achieved/sharp exponent, pointwise fixed-baseline comparison, growing N, covariance, finite counted/noisy inference or execution.

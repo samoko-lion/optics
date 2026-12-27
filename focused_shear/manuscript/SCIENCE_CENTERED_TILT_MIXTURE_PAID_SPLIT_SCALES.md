@@ -1,0 +1,51 @@
+**New analytic recovery-stage document, independently audited; not an original historical byte stream.** Centered common-dilated incoherent tilt law, broad d=0 ordinary or fixed η=1/κ,h=κ−1 true science marks. Qualified point edge n_p leading quarter, science matched subpower, sharp functional log-count allocation condition, separate tied X_s=sX₀ both quarter. No finite optimal ratio or arbitrary phase/law.
+
+# Separate paid point and science counts: same-model split scales and precise exceptions
+
+**Analytic decision, no optimal finite ratio or hardware claim.** In the fixed centered incoherent tilt-mixture model with known clear baseline, keep one actual registered bounded square-pose experiment per stream, true independently paid incident sciences and points, known prewindow spectra/phase and actual records. Which split is justified depends on the *science* law and morphology prior. The matching same-model answer below uses the independently audited actual continuum science lower, not its distinct factorial proof-method barrier.
+
+## 1. Common centered-tilt decomposition and the two independent bottlenecks
+
+Let \(U\sim Q\) be the common compact centered tilt and \(X_s\) the true conditional source. The actual science field is exactly the known-baseline Airy field of the compact effective source \(\widetilde X_s=X_s+sU\) at the same cutoff, followed by the same supplied phase and actual spectral label rules. The true target covariance satisfies
+\[
+ T_{\rm true}=T_{\rm eff}-c_\tau \operatorname{Cov}Q,
+ \qquad c_\tau=\int s^2\tau(s)\,d\nu(s)>0
+\]
+with normalized selected target weight \(\tau\). Centered Q means the target means agree; the cross terms vanish conditionally without a morphology tie. Science estimators recover the effective **moments**, not a fictitious effective galaxy required to have the true source's intrinsic tensor. Fit the actual fields in a compact effective position class, or fit the joint true class, and project the corrected tensor to the declared positive bracket before taking true shear. Separate true incident denominators and either independent reference observations or the stated common conditional laws must remain unchanged.
+
+For the common-known-achromatic point phase, qualified edge spectrum and full-support square-sinc guard of the sealed Mellin theorem, the upper for the paid point covariance is \(n_p^{-1/4+o(1)}\). Its accepted lower on the same tilt-mixture class is \(n_p^{-1/4-o(1)}\) in true shear, because a pair swaps compact blurs between source and effective optics and all science labels are exactly equal per cutoff. It therefore constrains point counts regardless of n_s. Conversely a known-pupil science lower embeds by fixing \(Q=\delta_0\) (or a separately validated identical optical subclass); both actual paid point laws are then equal at every pose/count and add no information. Point precision does not fix science nonidentifiability.
+
+For a general compact independently varying continuum source prior, even if no stronger same-law lower is given, a genuine near-quarter science lower embeds with fixed \(Q=\delta_0\): use the already checked pre-aperture Riesz perturbation \(f_M\) and dilate it by s in each conditional source (uniform small amplitude \(t_M\)). Since \(P_{0,s}*(D_s f_M)=D_s(P_0*f_M)\), the same fixed enlarged bounded spatial guard makes every per-color HIT discrepancy \(O(e^{-2M\log M})\); every actual finite tag and even the cutoff-oracle mark obeys the corresponding conditional small KL using its common positive hit/miss floors. Points are identical, and the selected trace-free spin gap is \(c_\tau t_M\). This is a valid but possibly weaker \(n_s^{-1/4-o(1)}\) lower; it does not license an equally fast science upper on arbitrary continuum source morphologies.
+
+## 2. Two genuinely matched broad-continuum models: sharp logarithmic split scale
+
+Here require the exact shared phase \(d=0\), positive compact known continuum cutoff law on \([1,2]\) with the admitted density reserve, broad independent smooth compact conditional morphology containing the audited source witness, and one of these actual science records:
+1. unit-gain ordinary HIT/MISS **only**, or
+2. \(\eta=1/\kappa,\ h=\kappa-1\), recorded tagged HIT, residual HIT and true MISS, targeting the true incident weighting. No stronger auxiliary spectral marks are silently included.
+
+The independently audited adaptive actual-science lower is \(e^{-C_s\mathcal L(n_s)}\), with \(\mathcal L(n)=\log(e^e+n)/\log\log(e^e+n)\), in each such experiment. It embeds exactly in the current class at \(Q=\delta_0\), since paid points are then identical between the two tested sources. The audited actual iid science upper also transfers to \(\widetilde X\). In case 2 the *one realized mark* \(1_{\rm HIT}+1_{\rm tagged\,HIT}\in\{0,1,2\}\) has expectation equal to the virtual unit-gain effective field, because \(\eta(1+h)=1\), with strictly no new photons or independent observation. In case 1 use the ordinary mark directly. The known Airy d=0 signed-germ upper estimates the effective tensor from these fields with \(e^{-c_s\mathcal L(n_s)}\) error. Centered-Q covariance subtraction adds only the separate paid point allowance. The reference can use its own authorized known positive qualified-edge spectrum, but remains in the *same actual optical state* as the science.
+
+Thus over the same model, for suitable fixed positive constants and with small counts capped,
+\[
+ c\max\!\left\{e^{-C_s\mathcal L(n_s)}, (1+n_p)^{-1/4}e^{-C_p\mathcal L(n_p)}\right\}
+ \ \le R(n_s,n_p)\ \le\
+ C\left\{e^{-c_s\mathcal L(n_s)}+(1+n_p)^{-1/4}e^{C'_p\mathcal L(n_p)}\right\}.
+\]
+Bounded failure terms are absorbed; the lower holds for the allowed causal policies and upper uses the authorized iid policy on a fixed fitting square. Each lower uses a separate admitted two-world subclass with the other stream identical. The upper uses separately paid real records and Lipschitz shear conversion, not oracle shifted-field moments.
+
+For a total of N true incidents chosen in advance, the best established **functional scale** is exactly \(e^{-\Theta(\log N/\log\log N)}\). The science lower with \(n_s\le N\) forbids faster general recovery; equal split or various unequal allocations attain this scale. A schedule attains it iff
+\[
+ \log(1+n_s)=\Omega(\log N),\qquad
+ \log(1+n_p)=\Omega(\log N/\log\log N).
+\]
+Here “iff” is attainment of some fixed positive constant in the scale, not of an optimal leading constant. Monotonicity of \(u/\log u\) for large u proves the equivalence of the science condition with \(\mathcal L(n_s)=\Omega(\mathcal L(N))\); the point exponent is \((1/4+o(1))\log(1+n_p)\). In particular science \(n_s\sim N\) and point \(n_p=\lceil\exp(K\log N/\log\log N)\rceil\) for any fixed K>0 attain the functional scale. To preserve a *specific* science proof exponent \(c_s\) instead of just its scale, \(K>4c_s\) suffices; to demand \(R\le e^{-a\mathcal L(N)}\), the point lower requires \(\liminf\log(1+n_p)/\mathcal L(N)\ge4a\). These are not exact finite allocations or leading constants. For an unqualified point edge but the same full-support square guard, the weaker positive algebraic point upper changes the sufficient constant K, not these two functional-scale conditions.
+
+This comparison is **not** automatically valid for science with additional marks (lower may then fail), unknown optical throughput, or the non-even \(d=(s^2,s^4)\) chart and a point that shares that non-achromatic phase. A separately accepted actual science subpower result exists for the latter chart, but the present paid point quarter upper assumed achromatic reference phase. If ordinary or a finite even-real-response rational science bank is used with the non-affine \(d=(s^2,s^4)\) and broad independent morphology, its previously audited exact full-law source alias already embeds at \(Q=\delta_0\); no allocation or exact same-state point can make that science experiment identify shear.
+
+## 3. A different, solved leading power for a tied common-dilation science prior
+
+If instead the true science morphology is restricted to \(X_s=s X_0\), centered prototype \(X_0\) in a fixed compact positive class, then \(\widetilde X_s=s(X_0+U)\). A supplied science \(d(s)=d_0+s d_1\) with known values is absorbed as a registered translation \(d_0\) and a fixed prototype translation \(d_1\); the point spectral phase still needs the actual achromatic guard unless separately calibrated to yield that law. With known ordinary science weights and a qualified spectral edge plus the same full-support square guard, the Mellin-polynomial **point** upper now applies to the actual science raw field with compact prototype \(X_0+U+d_1\). Its leading covariance error and the reference error both have quarter exponent in their own sample counts. Conditional source centroid handling is elementary here because the prototype center is known (or separately recovered and propagated with the known s moments).
+
+The two lower constructions also stay in this tied prior: for the point swap use \(Z_s=D_s Z_0\), hence both swapped true sources remain single dilated prototypes; for the science lower fix Q and dilute the same compact pre-aperture spin perturbation in the prototype only. Both have the same fixed budgets and exactly the other stream's law. This gives a genuinely matched leading total exponent \(-1/4\), attained iff both \(n_p,n_s=N^{1-o(1)}\) in the usual exponent sense. Every fixed positive-fraction split suffices; no best fraction, endpoint constant, or practical shot schedule follows. This tied morphology theorem is not a shortcut for the independent continuum class of section 2.
+
+Dependencies: optics_common_dilated_tilt_mixture_point_mellin_quarter_upper_edge_and_arbitrary_spectrum_fallback_20261223.md; optics_incoherent_tilt_mixture_common_dilated_pupil_paid_point_near_quarter_lower_20261223.md and independent audit; optics_airy_continuum_calibrated_tag_adaptive_subpower_minimax_lower_independent_audit_20261223.md; optics_airy_complex_rational_chart_adaptive_attenuation_subpower_lower_independent_audit_20261223.md; optics_airy_rational_splitter_full_law_even_alias_non_even_confluence_20261223.md. No computation, data or hardware action was performed.

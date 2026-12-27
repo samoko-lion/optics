@@ -1,0 +1,25 @@
+# Independent mathematical PASS: automatic first-odd scalar and extremal true spectra rescue
+
+Reviewed Lower donor `SCIENCE_INTEGER_M_POLYNOMIAL_APODIZER_ACTUAL_ODD_SCALAR_EXTREMAL_SPECTRUM_SINGULAR_TRUTH_UNIQUENESS.md` (9731 B). **PASS on the corollary under its stated all-m forward/exterior and singular-variation antecedents**. This audit is of the new scalar-envelope inference, not a new independent proof of the full all-m exterior theorem. One purely monochromatic or known-admitted-endpoint-spectrum positive truth spatially concentrated on a Borel planar null N, with any unknown spatial/spectral dependence, is identified against arbitrary broad positive compact competitor. The competitor is not required to satisfy the true spectrum guard. No assumption of extra measured moment.
+
+For fixed m≥1 let d=2m+1. The two actual signed native zero germs on distinct small positive/negative rays, with *same* source Fourier factor, are legitimate exact-law consequences. Subtract and divide by 2c_m t^d where the independently reviewed forward theorem gives first nonzero odd coefficient c_m≠0; compact s and x make the integrated remainder uniform, and t→0 gives exactly \(\int s^d d(P^+-P^-)=0\). Equivalently the exact actual law supplies the true incident scalar moment M=P[s^d]; no normalization by captured HIT and no external spectral measurement. This is the n=0 first-odd fact, not inference of subsequent mixed odd moments.
+
+Under the stated accepted all-m antecedents, the even parity's highest nonzero weight µ_{2m} and native exterior's highest nonzero weight µ_{4m+2} have uniform all-direction Fourier O(|k|^{-2}) and hence AC planar densities independently of signed variation singularity. (For exterior step retain exact log-t cancellation and remaining terms ≤O(t^{4m}); no presumed vanishing of lower weights.) Put β=d−1 or 2d. AC signed µ_β implies equality of the positive s^β weighted marginal restrictions on the actual true Borel area-null N. Positivity and P⁺ concentrated N imply outside N signed restriction equals negative of true competitor weighted measure; hence, with ε=P^-([L,S]×(K\N)), exact nonnegative drift
+\[
+ M_\beta(P^-)-M_\beta(P^+)=\int_{x\notin N}s^\beta dP^-
+               \in[L^\beta\epsilon,S^\beta\epsilon].
+\]
+Correct sign and lower bound; L>0 and true unit mass are stipulated. Compact closed N is not needed for this weighted restriction argument, just Borel area-null full truth support.
+
+Let Y=s^d∈[a,b] where a=L^d,b=S^d, both positive. Unit mass and actually equal M=E[Y] justify shared scalar probability moment envelopes. For γ=(d−1)/d∈(0,1), strict concavity of Y^γ gives \(M_{d-1}(P)\le M^\gamma\). A true single arbitrary unknown cutoff s_* gives equality, since Y constant. The broad positive P^- necessarily has \(M_{d-1}(P^-)\le M_{d-1}(P^+)\) by actual shared M; drift then forces ε=0. No monochromatic competitor assumption. For endpoint-only true spectrum, \((Y-a)(b-Y)\ge0\) gives \(E[Y^2]\le(a+b)M-ab\), attained exactly by distribution on known admitted endpoints (including only one endpoint). Since P⁺ thus attains it, arbitrary competitor has \(M_{2d}(P^-)\le M_{2d}(P^+)\); the corresponding drift also forces ε=0. This does NOT follow for two arbitrary interior colors, whose strict chord deficit is generally positive. If L=S the sole admitted spectrum makes the monochrome assertion immediate (also exact full-law spatial uniqueness by nonzero known H near DC and compact source Fourier analyticity, should an antecedent require L<S).
+
+In either case both entire actual positive joint laws then concentrated on [L,S]×N, hence |P⁺−P⁻| spatial marginal singular by domination by their sum. The invoked all-m singular-variation theorem yields complete joint equality, including recovered previously unknown spectra and dependence. This is a direct exact argument for one arbitrary Borel-null spatial truth at these spectral guards; not an arbitrary spectral truth result.
+
+For general truth spectra, the same drift lower bound plus each envelope upper bound gives exactly the stated deterministic competitor off-N mass upper
+\[
+ \epsilon\le\min\left(1,\frac{M^\gamma-M_{d-1}(P^+)}{L^{d-1}},
+ \frac{(a+b)M-ab-M_{2d}(P^+)}{L^{2d}}\right).
+\]
+The deficits nonnegative; if a<b first deficit zero iff Y constant by strict concavity, second iff support on endpoints by strict interior positivity of (Y−a)(b−Y). These are sharp scalar probability bounds, not claimed optical attainable or a practically observable certificate: only M automatically shared here, other true spectral totals in deficits may be unknown. No finite noisy/approximate parity or approximate equal-law inference from exact inequalities.
+
+PASS with fixed known integer polynomial pupil, calibrated positive bracket, true positive unit joint incident probability, same actual full ordinary open real 2D pose law, exact all-m antecedents as cited. No arbitrary other pupil, arbitrary two interior colors, new measured moment/label, unknown calibration, optical execution, finite count/noisy or covariance bridge.

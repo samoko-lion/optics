@@ -1,0 +1,10 @@
+# Independent mathematical audit: finite-reference residual minimax Hausdorff continuity
+
+PASS, 2026-12-24. Exact donor `SCIENCE_GENERIC_FIXED_REFERENCE_HAUSDORFF_RESIDUAL_MINIMAX_CONTINUITY.md`, 5,178 B, 46 lines. Static generic decision theory only.
+
+1. Fixed m, common measurable m-record space, common fixed compact action interval I containing all targets; clipping into I lowers squared loss. For sup-event TV, integration of a measurable loss in [0,D²] differs by at most D² TV (layer-cake, no erroneous factor 2). Randomized rules' conditional losses obey same range. For d,a,b∈I, |(d-a)²-(d-b)²|=|a-b||2d-a-b|≤2D|a-b|. Uniform over all bounded measurable rules, even discontinuous. Thus risk is 1-Lipschitz in declared weighted metric on actual product law/target pairs (D>0; D=0 trivial).
+2. For every same rule, directed image approximation error e(C'→C) gives sup_C' risk≤sup_C risk+e. Infimum over shared decision class preserves this direction, no optimizer existence needed; reverse gives symmetric Hausdorff bound. Enlarging restrictions may alter best rule but not allowed common class. m=0 common singleton record fine.
+3. Finite product TV≤m one-record TV by telescoping/coupling; fixed m and continuous g yield uniform continuity of image map on compact state class. Finite image nets of fixed compact restriction approximate risk with error in this metric; subset nets have values ≤ full restriction (not necessarily monotone unless nested). Two-sided Hausdorff convergence of compact restrictions in state metric suffices.
+4. Science-label convergence alone gives only upper-directed fiber approximation, assuming accepted continuous science map and ambient compactness (subsequence contradiction). New states in limiting fiber need not be approximated. No full continuity of W_m(p), no uniform finite support cap, no extension replacing TV by merely weak convergence for arbitrary measurable decisions.
+
+No optical result, calibration transfer, noisy rate, allocation claim, experiment or code.

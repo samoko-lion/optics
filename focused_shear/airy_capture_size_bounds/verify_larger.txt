@@ -1,0 +1,2 @@
+x and y normalized second-moment adjoint error 3.275179624140467e-07 analytic truncation 4.877217707392715e-11
+all equal-native-law shear gaps bounded by 6.86636097606187e-07

@@ -10,6 +10,7 @@
 |---|---|
 | [研究总览](focused_shear/README.md) | 两份理论候选稿、主问题、研究导航 |
 | [当前计划](PLAN.md) | 下一阶段研究任务、完成标准 |
+| [完整主题目录](focused_shear/catalog/README.md) | 全部现存工作树文件及早期原档内容，按主题分页 |
 | [证明资料](focused_shear/proofs/README.md) | O1–O3 及配套证明源的阅读索引 |
 | [候选稿](focused_shear/manuscript/README.md) | 实际可直接阅读的候选文本与源记录 |
 | [文献与优先权](focused_shear/literature/README.md) | 一手文献、科学用途、范围边界 |
@@ -21,6 +22,6 @@
 - 正常研究工作使用私有 `main`，研究文件按主题更新，不把新增结果仅放进 ZIP。
 - 区分已核结论、未证候选、代理复审、独立人工验证和真实实验。
 - 复现只检查已有的有界算术材料；不把它等同完整理论证明或实测结论。
-- 完整历史恢复资料独立保存在 [backups/](backups/README.md)；主线工作入口不再按版本堆叠。当前完整恢复 checkpoint v247 includes 2,491 ZIP entries；早期缺失原件仍有明确标记。
+- 完整研究文件均可通过 [完整主题目录](focused_shear/catalog/README.md) 直接浏览；原文件路径保留。二级备份独立保存在 [backups/](backups/README.md)。最新已验证完整恢复包为 v247；早期缺失原件仍明确标记。
 
 [目录规范与完整备份](docs/PROJECT_LAYOUT.md) · [此前 README/PLAN](docs/history/README.md)

@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="660" viewBox="0 0 1180 660" role="img" aria-labelledby="title description">
+  <title id="title">Exact cubic-target boundary for a known annular pupil</title>
+  <desc id="description">Three rows compare the effective reciprocal cutoff intervals of the outer and inner clear terms in a normalized annular optical transfer. The outer interval is one to three. Inner interval four to twelve is strictly separated at obstruction ratio one quarter and gives exact cubic target identification. Inner interval three to nine touches at ratio one third and admits an exact alias by a boundary flux. Inner interval two to six overlaps at ratio one half and admits an exact two-interval alias. These are symbolic effective transfer parameters, not separate detector channels or performance data.</desc>
+  <defs>
+    <pattern id="inner-pattern" patternUnits="userSpaceOnUse" width="9" height="9">
+      <rect width="9" height="9" fill="#f4f6f7"/>
+      <path d="M-2 2 L2 -2 M0 9 L9 0 M7 11 L11 7" fill="none" stroke="#8495a6" stroke-width="1.5"/>
+    </pattern>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 L9 4.5 L0 9 Z" fill="#344b63"/>
+    </marker>
+    <style>
+      text { font-family: "DejaVu Sans", Arial, sans-serif; fill: #182735; }
+      .title { font-size: 31px; font-weight: 700; }
+      .subtitle { font-size: 20px; }
+      .heading { font-size: 23px; font-weight: 700; }
+      .body { font-size: 20px; }
+      .result { font-size: 20px; font-weight: 700; }
+      .detail { font-size: 18px; }
+      .muted { fill: #3d5266; }
+      .row { fill: #ffffff; stroke: #cbd3da; stroke-width: 1.4; }
+      .outer { fill: #b3c9df; stroke: #415d77; stroke-width: 1.6; }
+      .inner { fill: url(#inner-pattern); stroke: #536a7c; stroke-width: 1.6; }
+      .guide { fill: none; stroke: #82714f; stroke-width: 1.5; stroke-dasharray: 4 4; }
+      .axis { fill: none; stroke: #344b63; stroke-width: 1.5; }
+    </style>
+  </defs>
+
+  <rect width="1180" height="660" fill="#ffffff"/>
+  <text class="title" x="30" y="40">Cubic-target boundary for a known annular pupil</text>
+  <text class="subtitle" x="31" y="72">Fixed uniform s in [1, 3]; η = 1, d = 0, τ = s³/10. Each row uses its own known pupil.</text>
+  <text class="subtitle" x="31" y="100">One true incident gives square HIT or MISS in every case.</text>
+
+  <rect class="outer" x="34" y="116" width="64" height="19" rx="2"/>
+  <text class="detail" x="111" y="132">Outer clear term</text>
+  <rect class="inner" x="337" y="116" width="64" height="19" rx="2"/>
+  <text class="detail" x="414" y="132">Inner clear term</text>
+  <text class="detail muted" x="741" y="132">Effective intervals, not color tags</text>
+
+  <g id="separation" aria-label="Strict separation: rho one quarter">
+    <rect class="row" x="23" y="151" width="1134" height="125" rx="8"/>
+    <text class="heading" x="41" y="183">ρ = 1/4; ρU &lt; L</text>
+    <text class="body" x="41" y="213">Strict separation</text>
+    <text class="result" x="41" y="245">Exact cubic target identified</text>
+
+    <rect x="540" y="157" width="62" height="82" fill="#f8f2e3"/>
+    <path class="guide" d="M540 157 V239 M602 157 V239"/>
+
+    <rect class="outer" x="416" y="164" width="124" height="25" rx="2"/>
+    <text class="detail" x="478" y="183" text-anchor="middle">[1, 3]</text>
+    <rect class="inner" x="602" y="208" width="496" height="25" rx="2"/>
+    <text class="detail" x="850" y="227" text-anchor="middle">[4, 12]</text>
+    <text class="detail muted" x="571" y="260" text-anchor="middle">gap</text>
+  </g>
+
+  <g id="touching" aria-label="Touching: rho one third">
+    <rect class="row" x="23" y="284" width="1134" height="125" rx="8"/>
+    <text class="heading" x="41" y="316">ρ = 1/3; ρU = L</text>
+    <text class="body" x="41" y="344">Touching</text>
+    <text class="result" x="41" y="371">Exact same-law alias</text>
+    <text class="detail muted" x="41" y="394">Endpoint flux</text>
+
+    <path class="guide" d="M540 290 V374"/>
+    <rect class="outer" x="416" y="299" width="124" height="25" rx="2"/>
+    <text class="detail" x="478" y="318" text-anchor="middle">[1, 3]</text>
+    <rect class="inner" x="540" y="343" width="372" height="25" rx="2"/>
+    <text class="detail" x="726" y="362" text-anchor="middle">[3, 9]</text>
+    <text class="detail muted" x="550" y="390">touch at 3</text>
+  </g>
+
+  <g id="overlap" aria-label="Strict overlap: rho one half">
+    <rect class="row" x="23" y="417" width="1134" height="125" rx="8"/>
+    <text class="heading" x="41" y="449">ρ = 1/2; ρU &gt; L</text>
+    <text class="body" x="41" y="477">Strict overlap</text>
+    <text class="result" x="41" y="504">Exact same-law alias</text>
+    <text class="detail muted" x="41" y="527">Two-interval null</text>
+
+    <rect x="478" y="423" width="62" height="82" fill="#eee5d3"/>
+    <path class="guide" d="M478 423 V505 M540 423 V505"/>
+    <rect class="outer" x="416" y="431" width="124" height="25" rx="2"/>
+    <text class="detail" x="478" y="450" text-anchor="middle">[1, 3]</text>
+    <rect class="inner" x="478" y="475" width="248" height="25" rx="2"/>
+    <text class="detail" x="602" y="494" text-anchor="middle">[2, 6]</text>
+    <path class="axis" d="M478 510 V515 H540 V510"/>
+    <text class="detail muted" x="552" y="523">overlap</text>
+  </g>
+
+  <g id="axis" aria-label="Effective reciprocal clear cutoff in units of the lower reciprocal cutoff">
+    <path class="axis" d="M416 561 H1124" marker-end="url(#arrow)"/>
+    <path class="axis" d="M416 555 V569 M478 555 V569 M540 555 V569 M602 555 V569 M726 555 V569 M912 555 V569 M1098 555 V569"/>
+    <text class="body" x="416" y="591" text-anchor="middle">1</text>
+    <text class="body" x="478" y="591" text-anchor="middle">2</text>
+    <text class="body" x="540" y="591" text-anchor="middle">3</text>
+    <text class="body" x="602" y="591" text-anchor="middle">4</text>
+    <text class="body" x="726" y="591" text-anchor="middle">6</text>
+    <text class="body" x="912" y="591" text-anchor="middle">9</text>
+    <text class="body" x="1098" y="591" text-anchor="middle">12</text>
+    <text class="detail muted" x="758" y="620" text-anchor="middle">Effective reciprocal clear cutoff, in units of L</text>
+  </g>
+  <text class="detail muted" x="31" y="647">Exact-law results for the stated compact source class, not an instrument or precision ranking.</text>
+</svg>

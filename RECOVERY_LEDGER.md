@@ -1,0 +1,57 @@
+# Missing-artifact recovery ledger / 遗失材料恢复清单
+Updated 2026-12-23. One recovery ledger for the ongoing project; not a complete historical inventory. Prior archive counts overlap and cannot be added or subtracted to infer a lost-file count.
+
+## Recovery rules / 恢复规则
+
+- **A — original bytes recovered:** compare SHA-256 with an authentic recorded historical digest where available; otherwise label the intact older saved item and its newly measured hash, not historic byte identity. Preserve original relative names and bytes. A fresh rerun is a distinct receipt.
+- **B — result reconstructable, original bytes unavailable:** reconstruct from the complete mathematical model, exact inputs and proof; give any new code/figures/output a new provenance, then test with predeclared gates and independent review. Do not fabricate an old run.
+- **C — missing or insufficient evidence:** mark unavailable/unverified, recover authentic inputs if permitted or rerun/research with an explicitly declared model. Withdraw or narrow the conclusion if it cannot be supported. Preserve negative results rather than optimize to a desired result.
+- Do not overwrite or recreate historical Git SHAs. Original history can only be restored from a demonstrably authentic checkout or bundle. Keep the isolated recovery history clearly separate.
+- One persistent recovery ZIP, updated in place, is not the missing full historical archive. Every member has a checksum; retain current source/receipt parity before uploading. No private records, credentials, raw chats, or unpublished held-out data in public material. Nothing below conflates prior AI cross-review with independent human verification.
+
+## High-priority original archive blocks
+
+| Item / prior evidence | Current state | Concrete recovery action |
+|---|---|---|
+| Stage358 original 4,051,715-byte ZIP, 636 entries plus manifest; historical SHA-256 8cfa926e81add58881ef3b4dcb2efe0631df5ca41f465bea2e8d2e9593ea784f | C: original bytes and complete member list not currently located. No known owner copy. | Locate legitimate surviving independently authenticated artifact references only. A line in a log is not its file. Until the original manifest is recovered, no exact all-member completion ratio is knowable. Reconstruct high-value stages under new provenance, not an invented Stage358 zip. |
+| Original focused checkout HEAD 1c8fa5a24e6eaa65c5b8f38be97b49a950889c6c and full-history bundle | C: original full checkout and bundle missing in current view. | Preserve verified source recoveries and new recovery commits; compare a future authentic original only against historical hash; do not force push. |
+| Early milestone bundle and ZIP (7b42a33 ref, 7 ZIP members), Dec 21 progress ZIP (31 members; historical SHA 0dd456f2fe52dda20c9f78deae8dcac8c34fa92aea01b432c96ad4f48f3c24cf) | A: intact older saved files, verified bundle/CRC and progress ZIP digest. | Retain in original-preserved; use as early historical input, not full/latest backup. |
+| Post-358 staging inventory: 92 files incl. manifest c919b447a04c58555fe7ee21925d5fdc43a0405ba352393ffadb2dcd7870d81e; optics373, tess374–375, gaia379–382, slitless386–390, JWST-F444W and MUSE-XDF replays | Mixed A/C: the 31-member older progress ZIP preserves some original replays and notes; complete 92-file staging not authenticated now. | Reconcile exact paths/hash and scopes; recover public inputs by documented accession only if independently allowed and necessary, preserve missing outputs as C rather than inventing a result. No reanalysis of withheld arrays by default. |
+| Curated proof snapshot 16873def0f756f9926a04e530182ae2b54269c98 (153 tracked files at that prior pin) | Mixed A/B/C; cannot infer how many remain from counts. | Use the group ledger below to search authentic historical text/code/manifest. Mark new reconstructions explicitly. |
+
+## Focused research and prior proof modules
+
+| Group | Recovery status / next action |
+|---|---|
+| P0 nominal 9/225, airy_capture_size_bounds | A: PROOF.md, both Python checkers and both expected outputs all hash-identical to the five historical manifest entries. Fresh bounded rerun: both exit 0, empty stderr, matching historical output. Five manifest lines reconstructed, own manifest blob not authenticated. This core module is usable now. |
+| P1 robust crop, airy_registered_crop_robustness and paid 9/41, airy_eventual_minimax_crop | B/C: hand proofs and exact frozen score row recoverable; original module file/manifest identities, interval intermediates, floor serialization and full standalone paid replay not yet authenticated. Reconstruct mathematical/algebraic fences first; regenerate expensive intermediary evidence only with a bounded predeclared implementation and independent review. A historical risk claim remains distinct from a recovered numerical proof. |
+| Bounded radial two-dimensional theorem and broad known-phase finite-band exact observability, finite menu, adaptive lower, Hölder upper, near-quarter lower | B for newly reconstructed older proof text; new later analytic documents preserved and separately audited as noted. Original historic code and files remain unverified unless separately recovered. Review reconstructions, then build new falsifiable small tests where useful; no pretend equivalence of radial vs broad aggregate prior. |
+| Frame-shared optics and latent marker, routing/coding, fixed-window capture, terminal score and finite count comparisons: 8421614, 442694d, 6c14952/fda4568, 7ae42fa/90a9e19/8baa904 | C/B: prior receipts and names not full files. Recover original manifest/code by hash first. Reconstruct only real admitted law and positive resource boundaries; preserve prior negative results and distinct read/shot ledgers. |
+| Airy full-field, quincunx, phase, radial, shell, two-color and finite-dose comparisons: 04fd8ef, e8f2c8e, bedd1a3, 2406c80, 0048631, a07abc4, dfc6c8b | C/B: prior manifests and proofs not all located. Inventory by group, search for original code and exact coefficients; rebuild strongest missing evidence separately, not from approximated remembered numbers. |
+| COSMOS e04d6c9 metadata; 225 whole-band conditional checks c2942e9/1db121d/16873de; finite_native_window_otf_certification; roman_openuniverse_production_gate, model_stress, numerical_diagnosis; public_2d_empirical_vs_mono_psf_stop | C/B: metadata/negative receipts are not actual instrument validation. Preserve the pinned calibration gate and failed/no-admission findings. Authenticate original code and manifest if obtainable; do not replace missing external inputs by assumed values, nor open a new group as part of recovery. |
+
+## Recovery order
+
+1. Authenticate and back up the highest-value original exact certificates and named bytes; preserve newly recovered files with hashes.
+2. Rebuild missing reproducible mathematics and code (pay particular attention to the paid 9/41 exact risk ledger and all interval bounds); independent audit and bounded check before reporting verification.
+3. Inventory older exploratory milestones and original public-data replay inputs. Where exact historical raw data/output cannot be reobtained, explicitly record the lost provenance and a justified new rerun or a decision not to retain the original claim.
+4. Keep the single recovery checkpoint current, plus a per-file manifest, explanatory README, PLAN and this ledger. Continue focusing the main theoretical work without conflating restoration with new research.
+
+## Newly authenticated original streams
+Fifteen beyond the nominal five: eight 5×5 streams (endpoint proposer/checker/three fixed JSONs; all-means source/input/stdout), seven separate optical certificate streams (wrong-ellipse, paid 42 producer/verifier/receipt, B2 source/stdout, vertical source). Hash manifests in the recovered_original_streams directory establish byte identity, not historical member filenames or execution permission. Original optical wrapper payloads and remaining history still missing.
+
+- **B reconstruction progress:** the newly written exact radial arithmetic and conditional paid 32B rational checks each passed one independently statically admitted bounded run, with expected outputs and fresh pinned receipts. This does not recover original bytes or authenticate the absent interval envelopes.
+
+## Reconciled original byte inventory, 2026-12-23 18:08 SGT
+The current five manifests verify 30 placements and 29 unique original byte streams (5 nominal, 10 fixed-template/precursor, 7 optical certificates, 6 pilot, 2 J80; one duplicate cache). [Full per-stream reconciliation](AUTHENTIC_ORIGINAL_INVENTORY.md). Three older intact archives are separate. This number is not the total original project or a recovered percentage. Stage358 and the complete original focused history are still absent; new robust-crop reconstruction is underway, not yet independently verified.
+
+## New reviewed proof reconstruction, Dec 23 18:14 SGT
+Five robust registered-crop proof documents and a separate review are reconstructed under `focused_shear/airy_registered_crop_robustness/`. The historic 1284612 five-leaf manifest is known only by digest; the new body hashes and filenames do not imply historic leaf recovery. The symbolic small-crop proof uses even angular pairing, an annulus with both density and derivative reserves, and lower-minus-upper residual. The quantitative five-disc bound is independent of that derivative floor. All require the stated exact actual matched-point and mean-identifying conditions; no numerical replay or finite-dose claim. Three older analytic recovery notes were independently reviewed with explicit scope and copy corrections; the new radial arithmetic regression checks only its formal coefficient identities. None of this is human certification.
+
+## Further authentic bytes, Dec 23 18:17 SGT
+Fifteen additional original streams found and matched: twelve pre-focus public replay STIS/TESS/Gaia/NIRISS source files (historical exact lengths and digests independently reviewed; no original data/result bodies or old member names assumed), two reciprocal-shell finite arithmetic original source/stdout, one fixed-window v2 original HOLD producer (not its 100208-byte output or raw bank). All preserved inert. 44 distinct original streams and 45 placements now independently root-verified, plus three intact earlier archives, not a global recovery percentage. The original Stage358 and latest historical branch still absent.
+Additional two full-square source/prelock byte matches bring the latest current check to 46 unique original streams and 47 placements. The original bank output is still missing. The historical source whitespace and terminal LF patterns (including absence of a final LF in some originals) are retained exactly; the only whitespace check exceptions in the 12 historical scripts are authenticated original bytes.
+
+Dec 23 18:26: pre358 chronology newly reconstructed and reviewed; exact 36B CSIM header-only upstream negative (one additional original upstream response only). Current inventory 47 distinct including 46 project streams and 1 negative metadata response, 48 placements, three separate intact archives. No project-authored pre358 code bytes matched.
+
+- Seven newly fingerprinted **note-body snapshots**, not historical archive original members, plus independent allowlist and Chinese claim matrix. See historical-recovery/pre358/NOTE_SNAPSHOT_INDEX.md. Original count unchanged; no arrays or replay.
