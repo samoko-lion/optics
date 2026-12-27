@@ -1,6 +1,6 @@
 # Optics research
 
-Research checkpoint, 2026-12-26. This private repository records a theoretical and computational investigation of information limits in broadband astronomical imaging, motivated by chromatic uncertainty in weak gravitational lensing.
+Research checkpoint, 2026-12-27. This private repository records a theoretical and computational investigation of information limits in broadband astronomical imaging, motivated by chromatic uncertainty in weak gravitational lensing.
 
 ## Current research directions
 
@@ -9,13 +9,13 @@ Research checkpoint, 2026-12-26. This private repository records a theoretical a
 - Comparison of ideal measurement categories under an explicitly fixed incident-opportunity budget.
 - Transparent provenance, mathematical audit, and a bounded primary-literature review.
 
-Current results are preliminary AI-assisted research, not independently human-verified findings. They are conditional on the stated models; no real-instrument validation, universal performance guarantee, priority claim, or manuscript readiness is asserted. The documented recovery checkpoint v243 includes 2,487 ZIP entries, including its checksum manifest; some historical original artifacts are still missing. The repository contains the complete currently preserved recovery checkpoint in addition to research documentation; this does not reconstruct missing original historical Git history.
+Current results are preliminary AI-assisted research, not independently human-verified findings. They are conditional on the stated models; no real-instrument validation, universal performance guarantee, priority claim, or manuscript readiness is asserted. The documented recovery checkpoint v244 includes 2,488 ZIP entries, including its checksum manifest; some historical original artifacts are still missing. The repository contains the complete currently preserved recovery checkpoint in addition to research documentation; this does not reconstruct missing original historical Git history.
 
 See [PLAN.md](PLAN.md) and [historical source scope](docs/primary-source-scope.md).
 
 ## Private full recovery backup
 
-The repository was changed to private on 2026-12-26. The default `main` branch is the authoritative destination for subsequent research updates and verified backups. The complete currently preserved v243 recovery ZIP is stored as ordered, checksummed binary parts at [backups/v243](backups/v243/README.md), including the available Git history bundle. The original ZIP can be reconstructed byte-for-byte. Previously missing historical originals remain explicitly identified.
+The repository was changed to private on 2026-12-26. The default `main` branch is the authoritative destination for subsequent research updates and verified backups. The complete currently preserved v244 recovery ZIP is stored as ordered, checksummed binary parts at [backups/v244](backups/v244/README.md), including the available Git history bundle. The original ZIP can be reconstructed byte-for-byte. Previously missing historical originals remain explicitly identified.
 
 ## Research update (v241)
 
@@ -28,3 +28,7 @@ The repository was changed to private on 2026-12-26. The default `main` branch i
 ## Research update (v243)
 
 [Cold-reader proof source navigation](focused_shear/manuscript/AUTHOR_20261226_COLD_READER_O1_O3_NESTED_NAVIGATION.md). A bounded 35-leaf archive-only review resolved ten additional historical names, and all 17 linked staged documents were checked in v242. This is navigation, not proof or historical byte identity. Links to archived frozen source files work after archive restoration. [Previous v242 backup](backups/v242/README.md) is intact.
+
+## Research update (v244)
+
+[Bounded literature comparison](focused_shear/manuscript/AUTHOR_20261227_DIVERSITY_PRECEDENTS_AND_SPECTRAL_VALUE.md) records historical broadband-diversity gaps and a conditional scientific use of a cubic photon spectral statistic. Not a new theorem, priority decision, science measurement, or instrument validation. [Previous v243 backup](backups/v243/README.md) remains intact.

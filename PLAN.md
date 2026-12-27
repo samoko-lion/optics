@@ -1,6 +1,6 @@
 # Research plan
 
-## Current checkpoint (2026-12-26)
+## Current checkpoint (2026-12-27)
 
 1. Preserve the distinction between exact-law mathematical results, statistical claims, and physical validation.
 2. Independently reconstruct the key mathematical arguments, record hypotheses and limitations, and retain unresolved cases explicitly.
@@ -28,3 +28,8 @@ Preserve each substantial verified recovery checkpoint in this private repositor
 ## v243 next gates
 
 - Use the [O1–O3 navigation crosswalk](focused_shear/manuscript/AUTHOR_20261226_COLD_READER_O1_O3_NESTED_NAVIGATION.md) with existing review-status and human checklists. Independent human verdict remains pending; navigation and agent receipts cannot substitute for it.
+
+## v244 next gates
+
+- [Literature comparison](focused_shear/manuscript/AUTHOR_20261227_DIVERSITY_PRECEDENTS_AND_SPECTRAL_VALUE.md): place the candidate in the historical context of restricted spectral-spatial source models and conditional physical relevance, without claiming a new proof.
+- Independently verify the already archived O1–O3 proofs and separate candidate; assess scope-specific primary sources, no generic novelty or practical performance claims.
