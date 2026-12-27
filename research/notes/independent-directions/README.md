@@ -11,7 +11,7 @@
 - Ahmed 等，[*Universal photonic artificial intelligence acceleration*, Nature 640（2025）](https://doi.org/10.1038/s41586-025-08854-x)，Fig.4、Table 1 与[公开材料](https://github.com/lightmatter-ai/upaia-paper-2025)提供任务质量及处理器指标的另一类证据；不等同于相同任务质量和运行场景下的配对整机能耗。
 - Tschand 等，[*MLPerf Power*, HPCA 2025](https://arxiv.org/pdf/2410.12032)，及[公开测量规范（Inference v2.0，2022）](https://github.com/mlcommons/inference_policies/blob/master/power_measurement.adoc)已建立系统级比较与可重复性规则。新稿不应把这些规则包装为新发明。
 
-**首轮产出：** [单项性能主张证据表与新颖性核查](optical-computing/CLAIM_EVIDENCE_PILOT.md)。目前已有强直接先例，最接近的 Nature Photonics 补表未核，成文新颖性暂列 HOLD。
+**首轮产出：** [单项性能主张证据表与新颖性核查](optical-computing/CLAIM_EVIDENCE_PILOT.md)。目前已有强直接先例，最接近的 Nature Photonics 补表未核，成文新颖性暂列 HOLD。另核查 [既有计算成本与准确度理论](optical-computing/THERMODYNAMIC_PRIOR_SCOPE.md)，其通用资源—精度界已有直接原始研究，泛化极限主题为 NO-GO。
 
 **下一步及验收。** 先开展范围明确、可重复的公开文献证据集，以单条性能主张为记录单位，不混用互不相同的任务或证据。每项注明原文图表、任务和质量对照、输入边界、能耗口径、实测/模型/投影、可比较条件，以及缺项。纳排标准先列出，并同时保留支持光计算优势与不支持的证据；若不同读者不能从同一出处得到一致分类，则列为未决。只有当证据覆盖足够、对读者产生独立新认识时才评估成文；不将文献审计视为理论复杂度下界或硬件性能创新。
 
@@ -37,7 +37,7 @@
 
 **判断。** 先保留为有明确出处的档案复现/解释范围案例。目前不能支持独立新天体发现，也不外推到巡天形状或校准。[ESO MUSE DR2 官方目录](https://www.eso.org/qi/catalog/show/409) 的编号结构已定位，但未独立取回仓库所用两条目录行；具体跨目录匹配仍待复核。必要时继续查证目录识别和文献出处。
 
-**另行初筛：** [三个公开天文科学问题及直接先例](public-astronomy/SCIENCE_QUESTION_TRIAGE.md)。矮星系停止形成恒星、局部星团破坏、极富锂红巨星均为真实科学问题，但相关直接研究已很丰富，公开目录及因果证据尚不足以独立成文；更偏天文学，保持 HOLD。
+**另行初筛：** [三个公开天文科学问题及直接先例](public-astronomy/SCIENCE_QUESTION_TRIAGE.md)。矮星系停止形成恒星、局部星团破坏、极富锂红巨星均为真实科学问题，但相关直接研究已很丰富，公开目录及因果证据尚不足以独立成文；更偏天文学，保持 HOLD。最强星团候选的[公开资料门槛](public-astronomy/PHANGS_DATA_AVAILABILITY.md)已核：当前官方 MUSE 产品未核到完整逐区时间分辨形成史，既有十波段年龄与 HST 部分共享，团队已预告独立形成史工作。
 
 ## 继续工作的边界
 
