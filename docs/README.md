@@ -4,3 +4,7 @@
 - [物理目录规范](PROJECT_LAYOUT.md)
 - [上一布局首页](previous-layout/README.md) 与 [计划](previous-layout/PLAN.md)
 - [研究总览](../research/README.md)
+
+- [历史出处与材料身份](provenance/README.md)
+- [归档工具（非研究代码）](tools/)
+- [冻结的历史快照](../backups/README.md)

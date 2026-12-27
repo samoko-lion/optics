@@ -1,6 +1,8 @@
-# Complete backup and recovery
+# Frozen legacy snapshots｜历史快照（已封存）
 
-This directory is independent of the research workflow; it contains complete currently preserved checkpoint ZIPs as ordered checksum-verified raw chunks. Use the latest complete [v248](v248/README.md). Earlier versions are retained in Git history and under their original paths. The entire previously recovered research record, including all expanded source leaves, original preserved ZIPs, and available Git bundle, is preserved in the ZIP.
+此目录仅保留截至 2026-12-27 已存在的旧版完整快照，之后不再新增任何研究材料或新的 checkpoint。所有正式资料、代码、图件、文献及研究记录均以 [research/](../research/README.md) 和私有 Git main 的历史为准。
 
-The documented recovery checkpoint v248 includes 2,576 ZIP entries. Follow its restore instructions to reconstruct and verify the bytes. Missing historic original artifacts are not silently replaced or described as recovered. [Historical provenance and earlier navigation](provenance/) · [Go back to the research homepage](../README.md).
+- [历史快照 v240–v248](snapshots/)
+- [最后一个已验证的旧版完整快照 v248](snapshots/v248/README.md)
 
+所有历史版本的原始分块和校验清单保持字节不变。历史身份、恢复记录和工具已移至 [docs/provenance/](../docs/provenance/README.md) 与 [docs/tools/](../docs/tools/)；不存在于已保存材料中的旧历史原件仍明确缺失。

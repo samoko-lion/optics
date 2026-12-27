@@ -31,7 +31,7 @@ status=f"""# Optics research recovery checkpoint — NOT complete historical arc
 This owner-private checkpoint contains authenticated earlier archives and a
 separately maintained, currently clean recovery staging project at {head}.
 It is not a recovery of the original latest Git commit, the full original
-history, or the original Stage358 archive. See recovery-project/backups/provenance/RECOVERY_LEDGER.md
+history, or the original Stage358 archive. See recovery-project/docs/provenance/RECOVERY_LEDGER.md
 for recovered/missing groups, evidence thresholds and priorities.
 
 - original-preserved/: three intact earlier saved files, independently hashed.

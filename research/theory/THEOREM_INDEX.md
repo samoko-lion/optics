@@ -120,9 +120,9 @@
 - [HST/WFC3 名义几何量级可行性](../notes/annular-pupil/foundations/AUTHOR_ANNULAR_HST_WFC3_NOMINAL_GEOMETRY_PLAUSIBILITY.md)：名义 33% 直径遮挡与单通道名义滤光范围，仅为量级动机；实际共索引化传递/注册、原生方形真计数、光谱存活率、场依赖校准仍 HOLD。非理想阈值的真实望远镜验证。
 
 
-- [恢复账本](../../backups/provenance/RECOVERY_LEDGER.md) 与 [原始字节清单](../../backups/provenance/AUTHENTIC_ORIGINAL_INVENTORY.md)：47 个真实恢复字节流（含 36 B 元数据），三份完好嵌套原档；当前档案完整性不等于最早历史完整性。Stage358 原 ZIP 与 bundle、paid 9/41 旧原始表/程序仍缺失；轴向光学锚点 HOLD。
+- [恢复账本](../../docs/provenance/RECOVERY_LEDGER.md) 与 [原始字节清单](../../docs/provenance/AUTHENTIC_ORIGINAL_INVENTORY.md)：47 个真实恢复字节流（含 36 B 元数据），三份完好嵌套原档；当前档案完整性不等于最早历史完整性。Stage358 原 ZIP 与 bundle、paid 9/41 旧原始表/程序仍缺失；轴向光学锚点 HOLD。
 - 5 个实际执行的精确代数 Fraction/算术夹具在 focused_shear/author_arithmetic_check/；仅为其受控有限夹具，不是一般证明重新从头计算或实测。旧 9/225 两原始程序有校验及旧重跑回执。新独立复审数学文档都是新证据，绝非历史丢失原件的原字节。
-- 未决：一般连续非多项式和混合空间–谱测试、未达 C² 闭域条件的一般弱 PDE 解、高阶光瞳 Green 分解（HOLD）、真实有限光子稳定性、更广光瞳和实仪器校准。未证明完整现实世界共识或优先权，无发表保证。版本日志 [README](../../README.md)、[PLAN](../../PLAN.md)、[中文阅读导航](../../backups/provenance/START_HERE.zh.md)。
+- 未决：一般连续非多项式和混合空间–谱测试、未达 C² 闭域条件的一般弱 PDE 解、高阶光瞳 Green 分解（HOLD）、真实有限光子稳定性、更广光瞳和实仪器校准。未证明完整现实世界共识或优先权，无发表保证。版本日志 [README](../../README.md)、[PLAN](../../PLAN.md)、[中文阅读导航](../../docs/provenance/START_HERE.zh.md)。
 
 - v192 [Fixed affine-log tag, exact clear-contact cubic alias](annular-pupil/labels-and-masks/SCIENCE_HARD_ANNULUS_DIRECT_AFFINE_LOG_MASK_EXACT_CLEAR_CONTACT_ACTUAL_CUBIC_ALIAS.md) ([math](../reviews/annular-pupil/mathematical/labels-and-masks/SCIENCE_HARD_ANNULUS_DIRECT_AFFINE_LOG_MASK_EXACT_CLEAR_CONTACT_ACTUAL_CUBIC_ALIAS_MATH_REVIEW.md), [physical](../reviews/annular-pupil/physical/labels-and-masks/SCIENCE_HARD_ANNULUS_DIRECT_AFFINE_LOG_MASK_EXACT_CLEAR_CONTACT_ACTUAL_CUBIC_ALIAS_PHYSICAL_REVIEW.md)): complete fixed-tag cubic iff ρS<L; exact positive full-category alias at equality. Pure raw deterministic scalar only.
 

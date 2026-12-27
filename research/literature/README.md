@@ -11,3 +11,5 @@
 - [measurement-labels/](measurement-labels/) · 8 份
 - [polarization/](polarization/) · 3 份
 - [source-targets/](source-targets/) · 3 份
+
+- [有限 Logistic 混合和非多项式泛函先例](AUTHOR_20261227_LOGISTIC_FINITE_AND_NONPOLYNOMIAL_FUNCTIONAL_PRIOR_ART.md)
