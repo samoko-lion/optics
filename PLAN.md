@@ -1,21 +1,15 @@
-# Research plan｜当前任务与验收标准
+# Research plan｜当前任务
 
-## 研究主线
+当前主线：理论和公开证据支持下，分析已校准宽带成像的信息边界，严谨区分模型内精确辨识、有限样本稳定性与真实科学目标适用条件。
 
-确定校准宽带成像的目标特异性信息边界，区分精确可辨识性、有限样本稳定性及真实科学目标的适用条件。研究以数学理论、公开文献和现存可复现证据为基础。
+| 优先级 | 工作 | 验收 |
+| --- | --- | --- |
+| P0 | O1–O3 独立人工复核 | 逐项核对原证明、假设、边界，形成独立明确判决 |
+| P0 | 优先权与邻近理论 | 一手来源及精确适用范围；检索阴性不等于首创 |
+| P1 | 科学意义 | 对应明确物理统计量，区分测光、荧光和剪切目标 |
+| P1 | 复现与出处 | 保留既有核查、收据与原始成员，不把代理复核当人工验证 |
+| P2 | 写作与审稿准备 | 人类负责正式文本；检查期刊规范，不承诺刊发 |
 
-## 当前关口
+[人审清单](research/reviews/general/editorial/foundations/AUTHOR_HUMAN_LED_REPRODUCIBILITY_SIGNOFF_CHECKLIST.md) · [文献](research/literature/AUTHOR_20261227_FINITE_SCALE_MIXING_AND_EARLY_PHOTOMETRY.md) · [研究总览](research/README.md)
 
-| 优先级 | 任务 | 验收 |
-|---|---|---|
-| P0 | O1–O3 独立人工复核 | 逐条检查假设、推理与边界，依据原证明源给出明确判决；代理复审不代替人工验收。 |
-| P0 | 严格优先权与近邻先例 | 精确列出一手文献定理适用范围，限定主张，不以检索未发现当作首创证明。 |
-| P1 | 科学意义与目标范围 | 阐明所讨论统计量对应的真实分布、观测与辅助条件；不要把测光/荧光先例直接当作剪切验证。 |
-| P1 | 复现和出处 | 保持现有检查代码、收据、历史源的对应，有缺失则标明。 |
-| P2 | 写作准备 | 人工负责原文，审慎核验稿件内容及期刊要求，不声称已满足投稿标准。 |
-
-## 协作
-
-新文献工作放在 `focused_shear/literature/`，证明清单索引放在 `focused_shear/proofs/`，审计入口放在 `focused_shear/reviews/`。已冻结的源文件和相对引用保留原路径。里程碑通过后更新研究入口与完整备份，保留版本历史；不能以备份次数计作科研突破。
-
-[人审清单](focused_shear/manuscript/AUTHOR_HUMAN_LED_REPRODUCIBILITY_SIGNOFF_CHECKLIST.md) · [文献索引](focused_shear/literature/README.md) · [归档与目录规范](docs/PROJECT_LAYOUT.md)
+新普通文件按研究用途直接提交私有 main，阶段里程碑更新具体目录及独立完整备份。历史出处、旧版目录和恢复记录单独放在 backups/provenance。

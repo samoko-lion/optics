@@ -1,27 +1,25 @@
-# Broadband imaging information limits｜光学信息极限
+# Optics｜宽带成像的信息极限
 
-这是理论光学研究项目，关注已知校准的宽带成像中哪些源统计量原则上可辨识，哪些即使观测无噪声仍有歧义。弱引力透镜是研究动机之一；结论只适用于各自明示的模型。
+目标：研究宽带成像的理论信息边界，明确何种科学目标可辨识、何种目标不可辨识，以及结论的模型适用范围。弱引力透镜是主要研究动机之一。
 
-**当前阶段：** 候选理论结果与代理复审已形成；正在进行独立人工证明复核、优先权核查及科学适用性评估。没有真实仪器验证，不声称已发表或达到 Nature Photonics / Optica 投稿标准。
+**当前阶段：** 候选理论、文献对照与代理复审已形成；独立人工证明、严格优先权与科学适用性仍待验收。未宣称投稿成功、真实仪器验证或新的无条件定理。
 
-## 从这里开始
+## 研究目录
 
-| 入口 | 内容 |
-|---|---|
-| [研究总览](focused_shear/README.md) | 两份理论候选稿、主问题、研究导航 |
-| [当前计划](PLAN.md) | 下一阶段研究任务、完成标准 |
-| [完整主题目录](focused_shear/catalog/README.md) | 全部现存工作树文件及早期原档内容，按主题分页 |
-| [证明资料](focused_shear/proofs/README.md) | O1–O3 及配套证明源的阅读索引 |
-| [候选稿](focused_shear/manuscript/README.md) | 实际可直接阅读的候选文本与源记录 |
-| [文献与优先权](focused_shear/literature/README.md) | 一手文献、科学用途、范围边界 |
-| [独立复核](focused_shear/reviews/README.md) | 人工核查入口与已有代理审计记录 |
-| [复现材料](focused_shear/author_arithmetic_check/README.md) | 已有精确算术检查及其原始运行收据 |
+| 目录 | 内容 |
+| --- | --- |
+| [研究总览](research/README.md) | 研究路线、各类成果的入口 |
+| [候选稿](research/manuscripts/) | 13 份候选稿与证明稿 |
+| [数学理论](research/theory/) | 833 份按光瞳、统计、模型和目标分类的理论材料 |
+| [审查与复核](research/reviews/) | 1120 份按主题和审核类型归档的记录 |
+| [文献](research/literature/) | 55 份相关文献与优先权研究 |
+| [作者研究记录](research/notes/) | 287 份作者侧论证、问题、进度材料 |
+| [复现材料](research/reproducibility/) | 152 份已有代码、输入、输出、复核记录 |
+| [图件](research/figures/) | 9 份既有图件 |
+| [早期课题](research/early-projects/) | 36 份早期研究快照和说明 |
 
-## 工作约定
+[中文研究概述](research/notes/general/foundations/AUTHOR_TWO_MANUSCRIPTS_EXECUTIVE_SUMMARY_ZH.md) · [当前计划](PLAN.md) · [人工复核清单](research/reviews/general/editorial/foundations/AUTHOR_HUMAN_LED_REPRODUCIBILITY_SIGNOFF_CHECKLIST.md) · [最新文献对照](research/literature/AUTHOR_20261227_FINITE_SCALE_MIXING_AND_EARLY_PHOTOMETRY.md)
 
-- 正常研究工作使用私有 `main`，研究文件按主题更新，不把新增结果仅放进 ZIP。
-- 区分已核结论、未证候选、代理复审、独立人工验证和真实实验。
-- 复现只检查已有的有界算术材料；不把它等同完整理论证明或实测结论。
-- 完整研究文件均可通过 [完整主题目录](focused_shear/catalog/README.md) 直接浏览；原文件路径保留。二级备份独立保存在 [backups/](backups/README.md)。最新已验证完整恢复包为 v248；早期缺失原件仍明确标记。
+## 保存与出处
 
-[目录规范与完整备份](docs/PROJECT_LAYOUT.md) · [此前 README/PLAN](docs/history/README.md)
+研究文件直接按主题存放，不再从压缩包或恢复目录中查找。旧路径搬迁记录见 [文件映射表](docs/FILE_MAP.tsv)。原始历史身份记录与完整 ZIP 均在 [backups](backups/README.md)，旧版本保持可恢复。早期缺失的原件仍明确标记，不作虚假恢复。
