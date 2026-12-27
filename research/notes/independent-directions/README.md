@@ -11,6 +11,8 @@
 - Ahmed 等，[*Universal photonic artificial intelligence acceleration*, Nature 640（2025）](https://doi.org/10.1038/s41586-025-08854-x)，Fig.4、Table 1 与[公开材料](https://github.com/lightmatter-ai/upaia-paper-2025)提供任务质量及处理器指标的另一类证据；不等同于相同任务质量和运行场景下的配对整机能耗。
 - Tschand 等，[*MLPerf Power*, HPCA 2025](https://arxiv.org/pdf/2410.12032)，及[公开测量规范（Inference v2.0，2022）](https://github.com/mlcommons/inference_policies/blob/master/power_measurement.adoc)已建立系统级比较与可重复性规则。新稿不应把这些规则包装为新发明。
 
+**首轮产出：** [单项性能主张证据表与新颖性核查](optical-computing/CLAIM_EVIDENCE_PILOT.md)。目前已有强直接先例，最接近的 Nature Photonics 补表未核，成文新颖性暂列 HOLD。
+
 **下一步及验收。** 先开展范围明确、可重复的公开文献证据集，以单条性能主张为记录单位，不混用互不相同的任务或证据。每项注明原文图表、任务和质量对照、输入边界、能耗口径、实测/模型/投影、可比较条件，以及缺项。纳排标准先列出，并同时保留支持光计算优势与不支持的证据；若不同读者不能从同一出处得到一致分类，则列为未决。只有当证据覆盖足够、对读者产生独立新认识时才评估成文；不将文献审计视为理论复杂度下界或硬件性能创新。
 
 ## P1：公开光子学数值保证的证据边界
