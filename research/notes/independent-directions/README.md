@@ -1,0 +1,38 @@
+# 独立研究方向：初筛与推进计划
+
+2026-12-28，依据现有 [六条工作线结果及边界](../../early-projects/2026-12-21/RESULTS.md) 进行成文价值初筛。本目录与协作者正在打磨的光谱信息极限、本征形状可辨识性、测量标签复杂度三篇分开；不改变其论文或审查状态。以下是文献比较及研究决策，不是新定理、实验报告或投稿稿件。
+
+## P0：光计算的任务级能耗证据
+
+**问题。** 哪些已发表的光子与电子推理性能比较具有可复核的共同任务、质量及能耗边界？哪些只是器件指标、模型或投影？不预设任何技术胜出。
+
+- Chen 等，[*All-analog photoelectronic chip for high-speed vision tasks*, Nature 623（2023）](https://doi.org/10.1038/s41586-023-06558-8)，Fig. 6d,e 与 Methods，已报告三类 ImageNet 串行推理、相同测试准确率的实测比较。此为对“没有同任务、同质量比较”的直接反例；不同网络可以构成任务级对照，但不能把其分项能耗直接视为两台完整服务节点的统一墙插测量。
+- Zhong 等，[*Lightning*, SIGCOMM 2023](https://people.csail.mit.edu/ghobadi/papers/lightning_sigcomm_2023.pdf)，§6 Fig.16 的原型准确率及 §8 Table 3 的能耗投影属于不同证据等级；§9 为规模模拟。不能将后者当作前者原型的实测推理能耗。
+- Ahmed 等，[*Universal photonic artificial intelligence acceleration*, Nature 640（2025）](https://doi.org/10.1038/s41586-025-08854-x)，Fig.4、Table 1 与[公开材料](https://github.com/lightmatter-ai/upaia-paper-2025)提供任务质量及处理器指标的另一类证据；不等同于相同任务质量和运行场景下的配对整机能耗。
+- Tschand 等，[*MLPerf Power*, HPCA 2025](https://arxiv.org/pdf/2410.12032)，及[公开测量规范（Inference v2.0，2022）](https://github.com/mlcommons/inference_policies/blob/master/power_measurement.adoc)已建立系统级比较与可重复性规则。新稿不应把这些规则包装为新发明。
+
+**下一步及验收。** 先开展范围明确、可重复的公开文献证据集，以单条性能主张为记录单位，不混用互不相同的任务或证据。每项注明原文图表、任务和质量对照、输入边界、能耗口径、实测/模型/投影、可比较条件，以及缺项。纳排标准先列出，并同时保留支持光计算优势与不支持的证据；若不同读者不能从同一出处得到一致分类，则列为未决。只有当证据覆盖足够、对读者产生独立新认识时才评估成文；不将文献审计视为理论复杂度下界或硬件性能创新。
+
+## P1：公开光子学数值保证的证据边界
+
+现有 PRISM 五层案例是特定离散谱点和扰动范围上的既有数值结果，不是连续全带或实物容差结论。十个公开硅光采样点与跨求解器比对属于观察证据，不等同于证明。
+
+- Willey，[*Design of Optical Coatings Taking Consideration of Probable Production Errors*, SVC Proceedings 2000, pp.230–233](https://www.svc.org/clientuploads/directory/resource_library/00_230.pdf)，Procedures 含端点组合评估；这不同于对连续扰动区域的完整最坏情形证明。
+- Azunre 等，[*Guaranteed global optimization of thin-film optical systems*, NJP 21, 073050（2019）](https://doi.org/10.1088/1367-2630/ab2e19)，§3.2.1、Appendix A.2，已有严格的目标函数区间界与离散宽带示例；参数域优化证书不等同于所有连续波长的性能保证。
+- Botten 等，[*The finitely conducting lamellar diffraction grating*, Optica Acta 28（1981）](https://doi.org/10.1080/713820680)，[§2.7 p.1095](https://mcgrating.com/references/ref06.pdf#page=9)明确指出其无损模态形式的总能量平衡不能判别截断误差。Granet，JOSA A 15（1998），[p.1128](https://mcgrating.com/references/ref20.pdf#page=8)亦区别能量平衡与计算精度。故既有棋盘格例不能作为这一原理的首创。
+- Civiletti、Lakhtakia、Monk（2021），[作者版 §§6、8](https://arxiv.org/pdf/2001.09866)，已有受限问题类的收敛理论；不直接等同于任意三维器件特定性能的证书。
+
+**判断。** 保留现有基准为限定范围的证据案例，结合既有出版研究梳理不同“保证”的目标、参数域、波段范围、证据等级；尚不足以形成新的通用逆向设计结论。不新增器件、设计、计算或测试。
+
+## P2：公开天文档案中的跨目录解释边界
+
+[既有 MUSE/XDF 结果](../../early-projects/2026-12-21/RESULTS.md#3-最新公共数据)只报告 UDF3492 的积分孔径观测差异。
+
+- Straughn 等，[PEARS HUDF 研究（2008），Fig.4、Table 1 与多结点讨论](https://arxiv.org/pdf/0802.2912)，已经明确研究同一复合体的多个发射结点，以及红移未定的疑似叠加源。原表的低分辨率 [O III] 特征与当前档案中的分线孔径结果不具有相同的定义或采集条件，不能据此声称物理趋势反转或独立复现了同方向差异。原表 75753-3 和 75753-1 的名义等效宽度排序与仓库报告的北/西南比例方向不同；仓库比例范围来自提取条件变化，不是置信区间。更不应把空间发射差异包装为首次发现。
+- Martínez-García 等，[*Colour jumps across the spiral arms of Hubble Ultra Deep Field galaxies*, MNRAS 524（2023）](https://doi.org/10.1093/mnras/stad1805)，Table 2 明列 UDF3492 / UVUDF51705 及红移，Fig.4 与 Table 6 是不同的科学目标，不是既有的双孔径线等效宽度分析。
+
+**判断。** 先保留为有明确出处的档案复现/解释范围案例。目前不能支持独立新天体发现，也不外推到巡天形状或校准。[ESO MUSE DR2 官方目录](https://www.eso.org/qi/catalog/show/409) 的编号结构已定位，但未独立取回仓库所用两条目录行；具体跨目录匹配仍待复核。必要时继续查证目录识别和文献出处。
+
+## 继续工作的边界
+
+优先完成 P0 的文献事实表和可审阅的纳排规则，P1 作为第二条证据线，P2 仅在有独立科学问题和可靠既有证据时继续。每个阶段保存原文定位、正反对照、未决问题与清晰的否定结果。三条线的成文潜力须重新根据证据判断；理论创新、独立复核和实际投稿分别验收。新材料直接放入相应普通研究目录，不覆盖协作者内容或新增历史备份。
