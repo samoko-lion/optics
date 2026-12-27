@@ -22,6 +22,6 @@
 - 正常研究工作使用私有 `main`，研究文件按主题更新，不把新增结果仅放进 ZIP。
 - 区分已核结论、未证候选、代理复审、独立人工验证和真实实验。
 - 复现只检查已有的有界算术材料；不把它等同完整理论证明或实测结论。
-- 完整研究文件均可通过 [完整主题目录](focused_shear/catalog/README.md) 直接浏览；原文件路径保留。二级备份独立保存在 [backups/](backups/README.md)。最新已验证完整恢复包为 v247；早期缺失原件仍明确标记。
+- 完整研究文件均可通过 [完整主题目录](focused_shear/catalog/README.md) 直接浏览；原文件路径保留。二级备份独立保存在 [backups/](backups/README.md)。最新已验证完整恢复包为 v248；早期缺失原件仍明确标记。
 
 [目录规范与完整备份](docs/PROJECT_LAYOUT.md) · [此前 README/PLAN](docs/history/README.md)
