@@ -35,3 +35,15 @@ C1 是同任务质量比较确实存在的正例。L1–L3 说明一篇文章的
 | [MLPerf Power, HPCA 2025](https://arxiv.org/pdf/2410.12032), [官方功耗规则](https://github.com/mlcommons/inference_policies/blob/master/power_measurement.adoc), [MLPerf Inference](https://mlcommons.org/benchmarks/inference-datacenter/) | 已有统一任务门槛、整系统电能边界、场景与可重复性规则，以及公开提交数据 | 统一比较不是新创意；其基准不等同当前光计算论文逐主张溯源。不能将该试点称为 MLPerf 合规结果 |
 
 **决策（HOLD）**：本方向已形成一个有用的事实表和可复用的记录规则，但强先例显著压缩原创空间；现阶段不是 Optica/Nature Photonics 论文级突破。先判断最接近 Nature Photonics 补表是否已履行同一研究，再决定是否继续扩展证据集。不可取得的原文部分必须保留未核标记。没有独立、新且有价值的科学结论，就不为了扩大资料数量而铺陈。
+
+## 2026-12-28：独立公开基准的署名登记范围
+
+只核查 MLCommons 官方三轮 MLPerf Inference 发布公告的提交者名单，不核查技术实现或比较指标：
+
+| 轮次 | 官方公告列出的提交者数量 | 指定五家光计算企业的名称匹配 |
+|---|---:|---|
+| [v5.1（2025-09）](https://mlcommons.org/2025/09/mlperf-inference-v5-1-results/) | 27 | 未列名 |
+| [v6.0（2026-04）](https://mlcommons.org/2026/04/mlperf-inference-v6-0-results/) | 24 | 未列名 |
+| [v6.1（2026-09）](https://mlcommons.org/2026/09/mlperf-inference-v6-1-results/) | 30 | 未列名 |
+
+限定查询对象为 Lightmatter、LightOn、Lightelligence、Lumai、Q.ANT 的直接署名，并非所有光计算设备或研究团队。名单中未核实这五家直接提交；不排除其他名称、合作方、其他轮次、其他基准或大学团队的参与。成员身份、新闻宣传及厂商自己的论文不是该三轮公开结果提交的替代证据。该阴性结果不构成性能评价、工程结论或新理论；P0 原有新颖性判断保持 HOLD。
