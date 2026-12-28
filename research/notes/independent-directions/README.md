@@ -39,6 +39,8 @@
 
 **另行初筛：** [三个公开天文科学问题及直接先例](public-astronomy/SCIENCE_QUESTION_TRIAGE.md)。矮星系停止形成恒星、局部星团破坏、极富锂红巨星均为真实科学问题，但相关直接研究已很丰富，公开目录及因果证据尚不足以独立成文；更偏天文学，保持 HOLD。最强星团候选的[公开资料门槛](public-astronomy/PHANGS_DATA_AVAILABILITY.md)已核：当前官方 MUSE 产品未核到完整逐区时间分辨形成史，既有十波段年龄与 HST 部分共享，团队已预告独立形成史工作。
 
+**长期未决的星际吸收谱候选：** [DIB 载体证据与公共目录门槛](public-astronomy/INTERSTELLAR_BAND_SCOPE.md)。已确认 C₆₀⁺ 强带实验正对照、弱带归属的不同观测证据及直接相关性先例；公共目录不构成独立分子身份参照，暂 HOLD。
+
 ## P3：光子生成模型的科学范围
 
 最初选题中的 2026 年报道已核实，[原始出处与主张边界](generative-optics/PHOTONIC_FLOW_MATCHING_SCOPE.md)。约千倍为特定比较的采样数量，不是整机实测提速；约十倍为 FID 比较。既有 Nature 2025 快照生成、ICML 2025 流匹配误差分析，故宽泛主张 NO-GO，独立科学贡献 HOLD。
