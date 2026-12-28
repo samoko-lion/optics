@@ -35,7 +35,7 @@
 - Straughn 等，[PEARS HUDF 研究（2008），Fig.4、Table 1 与多结点讨论](https://arxiv.org/pdf/0802.2912)，已经明确研究同一复合体的多个发射结点，以及红移未定的疑似叠加源。原表的低分辨率 [O III] 特征与当前档案中的分线孔径结果不具有相同的定义或采集条件，不能据此声称物理趋势反转或独立复现了同方向差异。原表 75753-3 和 75753-1 的名义等效宽度排序与仓库报告的北/西南比例方向不同；仓库比例范围来自提取条件变化，不是置信区间。更不应把空间发射差异包装为首次发现。
 - Martínez-García 等，[*Colour jumps across the spiral arms of Hubble Ultra Deep Field galaxies*, MNRAS 524（2023）](https://doi.org/10.1093/mnras/stad1805)，Table 2 明列 UDF3492 / UVUDF51705 及红移，Fig.4 与 Table 6 是不同的科学目标，不是既有的双孔径线等效宽度分析。
 
-**判断。** 先保留为有明确出处的档案复现/解释范围案例。目前不能支持独立新天体发现，也不外推到巡天形状或校准。[ESO MUSE DR2 官方目录](https://www.eso.org/qi/catalog/show/409) 的编号结构已定位，但未独立取回仓库所用两条目录行；具体跨目录匹配仍待复核。必要时继续查证目录识别和文献出处。
+**判断。** 先保留为有明确出处的档案复现/解释范围案例。目前不能支持独立新天体发现，也不外推到巡天形状或校准。[ESO MUSE DR2 官方目录](https://www.eso.org/qi/catalog/show/409) 的两条原始目录行现已通过 CDS 正式目录 Harvard 镜像取得，见 [DR2 身份复核与原始返回](public-astronomy/MUSE_DR2_IDENTITY_SCOPE.md)。863 的 RAF-ID 51705 与 UDF3492 文献别名一致；8538 为另一红移的登记源，具体 PEARS 结点身份及原局部孔径结果仍未独立复核。
 
 **另行初筛：** [三个公开天文科学问题及直接先例](public-astronomy/SCIENCE_QUESTION_TRIAGE.md)。矮星系停止形成恒星、局部星团破坏、极富锂红巨星均为真实科学问题，但相关直接研究已很丰富，公开目录及因果证据尚不足以独立成文；更偏天文学，保持 HOLD。最强星团候选的[公开资料门槛](public-astronomy/PHANGS_DATA_AVAILABILITY.md)已核：当前官方 MUSE 产品未核到完整逐区时间分辨形成史，既有十波段年龄与 HST 部分共享，团队已预告独立形成史工作。
 

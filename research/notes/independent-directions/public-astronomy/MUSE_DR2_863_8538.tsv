@@ -1,0 +1,53 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-28T02:15:13 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-28T02:15:13	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2fA%2bA%2f670%2fA4%2fdr2-main&ID=863%2c8538&-out=ID%2cDataSet%2czconf%2cMconf%2cr_z%2cz%2ce_z%2cRAJ2000%2cDEJ2000%2cIN-HST%2cRAF-ID%2cRAF-MIDS%2cCANDELS-ID%2c3DHST-ID%2cLineSNRMax%2cOIII4959EmiFlux%2cOIII5007EmiFlux&-out.max=5	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+
+#RESOURCE=yCat_36700004
+#Name: J/A+A/670/A4
+#Title: MUSE Hubble Ultra Deep Field surveys. DR2 (Bacon+, 2023)
+#INFO	ivoid=ivo://cds.vizier/j/a+a/670/a4	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/a+a/670/a4	    IVOID of underlying data collection
+#INFO	creator=Bacon R.	    First author or institution
+#INFO	cites=bibcode:2023A&A...670A...4B	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=2023	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/A+A/670/A4	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.36700004	    Dataset identifier that can be used for citation
+#INFO	publication_date=2024-11-07	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_A_A_670_A4_dr2-main:
+#Name: J/A+A/670/A4/dr2-main
+#Title: Main source catalog (dr2_main_10.fits)
+#Column	ID	(I4)	MUSE source identifier (ID)	[ucd=meta.id;meta.main]
+#Column	DataSet	(A6)	MUSE data set (DATASET) (1)	[ucd=meta.id;meta.dataset]
+#Column	zconf	(I1)	[1/3]? Redshift confidence: 1 (low) - 3 (high) (ZCONF)	[ucd=meta.code.qual]
+#Column	Mconf	(I1)	[0/3]? Matching confidence 0-3 (MCONF)	[ucd=meta.code.qual]
+#Column	r_z	(A9)	Reference redshift line set (REFZ) (4)	[ucd=meta.ref;pos.frame]
+#Column	z	(F11.8)	Reference redshift value in vacuum (Z)	[ucd=src.redshift]
+#Column	e_z	(F12.9)	Error in reference redshift (Z_ERR)	[ucd=stat.error;src.redshift]
+#Column	RAJ2000	(F8.4)	Right ascension (J2000) (RA)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F8.4)	Declination (J2000) (DEC)	[ucd=pos.eq.dec;meta.main]
+#Column	IN-HST	(A9)	HST matching flag (IN_HST) (6)	[ucd=meta.code]
+#Column	RAF-ID	(I5)	? R15 catalog unique matched ID (RAF_ID)	[ucd=meta.id]
+#Column	RAF-MIDS	(a14)	R15 catalog multiple matched IDs (RAF_MIDS) (7)	[ucd=meta.number]
+#Column	CANDELS-ID	(I6)	? CANDELS v2 catalog unique matched ID (CANDELS_ID)	[ucd=meta.id]
+#Column	3DHST-ID	(I5)	? 3D-HST catalog unique matched ID (3DHST_ID)	[ucd=meta.id]
+#Column	LineSNRMax	(a10)	Name of emission or absorption line with max S/ N (LINE_SNR_MAX) (2)	[ucd=meta.id;spect.line]
+#Column	OIII4959EmiFlux	(F11.5)	? Flux of the OIII4959 emission line (OIII4959_EMI_FLUX)	[ucd=phot.flux]
+#Column	OIII5007EmiFlux	(F12.5)	? Flux of the OIII5007 emission line (OIII5007_EMI_FLUX)	[ucd=phot.flux]
+ID	DataSet	zconf	Mconf	r_z	z	e_z	RAJ2000	DEJ2000	IN-HST	RAF-ID	RAF-MIDS	CANDELS-ID	3DHST-ID	LineSNRMax	OIII4959EmiFlux	OIII5007EmiFlux
+ 	 	 	 	 	 	 	deg	deg	 	 	 	 	 	 	10-23W/m2	10-23W/m2
+----	------	-	-	---------	-----------	------------	--------	--------	---------	-----	--------------	------	-----	----------	-----------	------------
+ 863	MOSAIC	3	3	FORBIDDEN	 0.34580145	 0.000000251	053.1878	-27.7941	Detected 	51705	              	101692	25142	OIII5007  	36121.21094	107733.49219
+8538	MOSAIC	2	2	FORBIDDEN	 0.57343251	 0.000002635	053.1877	-27.7942	Detected 	     	              	101798	25030	OIII5007  	 1294.91687	  3859.70947
+
