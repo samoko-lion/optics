@@ -28,3 +28,9 @@ MPDAF 是 CRAL 维护的公共天文数据研究软件。[Piqueras et al., ASP C
 - Molina et al., ApJ 944, 30 (2023), [DOI 10.3847/1538-4357/acaa9b](https://doi.org/10.3847/1538-4357/acaa9b)，[作者稿 §II.2](https://arxiv.org/html/2212.05295) 报告实际使用，还披露一个未能得到结果的案例。此处依据作者稿，未独立获取正式版全文。
 
 两组研究作者与已查软件论文、ASCL 及官方贡献者名单无姓名重合；该事实不排除其他合作关联。两处相关段落未明确运行版本，不能用后来的 3.7 发布代替当时版本。两篇证实外部科研采用，不代表相同版本独立复现、全场景性能、生产部署或本项目理论得到验证。此正对照说明软件科学使用证据可以与期刊成果和版本身份分别查证。
+
+## 本仓库的公开发行身份（2026-12-28 元数据核查）
+
+以 [固定工作提交 e186011](https://github.com/samoko-lion/optics/tree/e1860113246297d4dec3ae33ac85c8ce2394cb6d2d82bbfb579075c44e2865b1) 为目录核查基准。当天 [仓库 API](https://api.github.com/repos/samoko-lion/optics) 返回公开且 `license=null`；[Releases 列表](https://github.com/samoko-lion/optics/releases) 与 [Git 标签引用 API](https://api.github.com/repos/samoko-lion/optics/git/matching-refs/tags/) 的 API 查询均成功返回空列表。固定版本根目录及早期 MUSE/XDF `repro`、`data`（分别 9、6 项）、本 `public-astronomy` 目录（7 项）未单列以许可命名的文件。仅核对文件名，未读取归档软件或其他内容。
+
+现有 Git 提交可引用固定工作快照，但此次未建立单独软件发行版或明确软件授权的证据。可参照 GitHub 的[发行说明](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases)与[许可识别说明](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository)。仓库公开、目录数据许可、软件许可及独立软件发行须分开；不是全仓库许可不存在的判定，也没有核查文件内声明或外部发行渠道。本次不变更任何许可或可见性。
