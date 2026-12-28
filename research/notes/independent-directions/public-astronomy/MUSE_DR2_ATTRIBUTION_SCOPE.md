@@ -20,3 +20,7 @@
 - 2026-12-28 补存的 CDS 两行 TSV、身份记录和本文是后来取得的出处材料，不冒充旧分析的原始证据。
 
 本次目录核查不构成校验清单重算、独立复现或任意完整性担保。原历史缺失记录不变。
+
+## CDS 权属区分的历史佐证（2026-12-28 补查）
+
+[CDS 提交的 CoreTrustSeal 申请文档](https://www.coretrustseal.org/wp-content/uploads/2019/02/Strasbourg-Astronomical-Data-Centre.pdf#page=9)（2019-02-05 认证版本，§II Licenses, R2 Response，PDF 第 9 页）自述其增添的元数据和增值内容由 CDS 持有并开放使用、保留数据生产者的原许可；部分科研机构来源的许可列于数据 ReadMe。该历史表述没有为 CDS 增值内容指定 CC BY 许可，早于 MUSE DR2 发布，也不适用于本地软件。此次仍未获得当前目录 rights_uri 的完整条款及 DOI 注册记录中的可判读权利声明；具体再分发范围继续 HOLD。未取得声明不表示不存在声明。本记录仅说明官方历史权属区分，不是现行许可确认或法律合规结论。
