@@ -1,6 +1,8 @@
 # 候选理论稿
 
-以下为直接物理目录与现有材料。未改变理论内容或执行研究代码。
+[Optica 研究稿 R4](optica-r4/) · [英文导读与三篇正文](optica-r4/Optics-R4-Reader.pdf) · [附录与数值复算](../reproducibility/optica-r4/)
+
+以下保留早期归档材料的入口。
 
 - [COMPANION_ANALYTIC_MASKS_CANDIDATE_MANUSCRIPT_REVISED.md](COMPANION_ANALYTIC_MASKS_CANDIDATE_MANUSCRIPT_REVISED.md)
 - [COMPANION_CONNECTED_MINIMUM_FULL_PROOF_CANDIDATE.md](COMPANION_CONNECTED_MINIMUM_FULL_PROOF_CANDIDATE.md)

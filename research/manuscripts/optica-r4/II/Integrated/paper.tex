@@ -1,0 +1,1188 @@
+\documentclass{optica-article}
+\journal{opticajournal}
+\articletype{Research Article}
+\usepackage{amsmath}
+\usepackage{lineno}
+\ifdefined\XeTeXversion
+\renewcommand{\sfdefault}{lmss}
+\renewcommand{\ttdefault}{lmtt}
+\DeclareFontShape{TU}{lmss}{bx}{sc}{<->ssub*lmss/bx/n}{}
+\fi
+\setlength{\emergencystretch}{1.8em}
+\linenumbers
+\usepackage{placeins}
+\begin{document}
+\pagestyle{plain}
+\hypersetup{pdftitle={Which source covariances survive broadband Airy imaging?},pdfauthor={Internal research draft},pdfsubject={Mathematical review}}
+\title{Which source covariances survive broadband Airy imaging?}
+\author{Internal research draft, revision 4}
+\address{For mathematical review only. Authorship and affiliations pending.}
+\begin{abstract*}
+A broadband image can determine the covariance of incident photon positions while leaving the sign of the throughput-weighted cross covariance unknown. We allow arbitrary spatial variation with wavelength and assume a clear circular pupil, known spectrum, throughput and chromatic displacement. The Airy cusp supplies two spectral weights for source moments. We characterize exactly which covariances these weights recover from continuous probability scans and bound the largest hidden cross-covariance difference for one instrument. With dispersion along one axis, an additional port can supply the missing correlation and recover the throughput-weighted covariance.
+\end{abstract*}
+
+\section{Introduction}\label{sec-1}
+
+Suppose an optical system moves red light farther to the right than blue light. A calibration tells us how far each color moves, and an integrated spectrum tells us how much of each color is present. To correct the apparent tilt of an extended source we also need to know whether the red light came from higher or lower in the object. Can diffraction reveal that correlation in a single broadband image?
+
+Let $X=(X_1,X_2)$ be position in the source and let $Z=(X_1+d_1,X_2)$ be position after the color-dependent shift, before diffraction. For any one choice of photon population,
+\[
+ \operatorname{Cov}(X_1,X_2)=\operatorname{Cov}(Z_1,Z_2)
+                         -\operatorname{Cov}(d_1,Z_2).
+\]
+The vertical variance survives the shift unchanged. The second term in this equation is the extra information needed to infer the cross covariance. The choice of photon population matters. In our example a single image fixes the source covariance when every incident photon counts equally. Weighting the same photons by their probability of transmission leaves even the sign of the cross covariance uncertain.
+
+Galaxy shapes give a concrete motivation. Voigt et al.\ \cite{voi} considered color gradients in fitted profiles. Semboloni et al.\ \cite{sem} studied quadrupole corrections and the effect of spatial weighting. Kamath et al.\ \cite{kam} quantified shear biases from spatially varying spectra. Atmospheric dispersion affects centroids and sizes \cite{mey}, and observations at different dispersions can help recover sub-band images \cite{lee}. We allow every conditional spatial profile on a common compact support. Our weights select photons by color alone.
+
+We first assume that the hit probability of a square detector is known exactly at every translation in an open patch, in one calibrated configuration. A hard circular pupil poses a further difficulty. The Airy transfer function has a cusp at zero, which rules out even a finite first absolute moment of its point-spread law. We therefore cannot subtract a finite blur covariance. The same cusp gives two independent ways to weight the source moments. We use them to characterize uniqueness, construct indistinguishable sources and specify an extra measurement when uniqueness fails. We treat photon noise separately \cite{ts}.
+
+\section{Source, measurement and target}\label{sec-2}
+
+Let $s=1/\kappa$ be the reciprocal of the angular spatial-frequency cutoff, with $0<l\le s\le u$ and $l<u$. The known incident probability density is $q(s)$. If the spectrum is tabulated in cutoff units, then $q(s)=q_\kappa(1/s)/s^2$. Write $\eta(s)\in[0,1]$ for the throughput and $d(s)\in\mathbb R^2$ for the chromatic displacement. Assume $q,\eta,d$ continuous, $\gamma=q\eta>0$ in the interior. Let $X$ be a source position after any physical deformation and before the instrument, with conditional probability $f_s$ given $s$. This measurable family is supported in a fixed compact set $K$ containing an open disk. The displaced position is $Z=X+d(s)$.
+
+Each incident photon either produces a hit in the translated square or a miss, including throughput losses. The square has fixed positive side length. We know its hit probability at every translation in a nonempty open patch. The hit field is this probability as a function of position. No optical phase is measured. A target is identifiable when equal fields imply equal target values for every pair of admissible sources. In the Fourier convention $\exp(-ik\cdot x)$ the image before the square is applied has transform
+\begin{equation}
+ F(k)=\int_l^u \gamma(s)P(s|k|)\mathbb E[e^{-ik\cdot Z}\mid s]\,ds,\qquad
+ P(y)=\frac2\pi(\arccos y-y\sqrt{1-y^2})
+ \label{image}
+\end{equation}
+for $0\le y\le1$, with $P(y)=0$ above cutoff. This is the normalized autocorrelation of the clear disk. Polychromatic averaging acts on the monochromatic transfer \cite{sub}, here with the color-dependent source retained inside the integral. Because $F$ is continuous with compact frequency support, the translated hit field is real analytic. Continuation from the patch and division by the known window multiplier near zero determine $F$ there. The multiplier is a product of sinc functions with dense nonzero set, so equality also determines $F$ globally. For a point at the origin, Fig.~\ref{mechanism} separates attenuation, displacement and diffraction in the example of Eq.~(\ref{example}).
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=.98\linewidth]{mechanism.png}
+\caption{One clear pupil viewed at two spectral scales. The point responses $I_s$ include throughput $\eta(s)$ and displacement $d_1(s)$. Their contours are scaled to the individual peaks. The arrows show displacement on a separate magnified scale. The broadband field integrates $q(s)I_s$ over the full interval $[1/2,1]$. Only the final square is sampled.}
+\label{mechanism}
+\end{figure}
+
+Let $\tau\ge0$ define the target photon population, with $\int q\tau\,ds=1$. Put $a=\tau/\eta$ on the interior, assuming $a$ and $ad$ extend continuously to the band. We identify weights that agree $q$-almost everywhere. Write $\langle h\rangle=\int\gamma h\,ds$ and $m_s=\mathbb E[X\mid s]$, $M_s=\mathbb E[XX^T\mid s]$. Our target is
+\begin{equation}
+ m=\langle am_s\rangle,\qquad \Sigma_\tau=\langle aM_s\rangle-mm^T .
+ \label{target}
+\end{equation}
+We center after mixing. Centering each color separately would discard changes in the color centroids. For instance, $\tau=1$ describes incident photons and $\tau=\eta/\langle1\rangle$ describes transmitted photons, both evaluated at their source positions.
+
+An affine function of $s$ has the form $\alpha+\beta s$. The image supplies the first and raw second moments of $Z$ with weights $1$ and $s$. Converting to the desired population requires $a$. Undoing the shift introduces the two products $ad_i$.
+
+\noindent\phantomsection\label{st-M-Theorem-1}\textbf{Theorem 1 (covariance criterion).} Over all such families the covariance in Eq.~(\ref{target}) is identifiable if and only if
+\begin{equation}
+ \boxed{\quad a,\quad a d_1,\quad a d_2\quad\in{\rm span}\{1,s\}.\quad}
+ \label{criterion}
+\end{equation}
+The comparison holds $q,\eta,d,\tau$ fixed. On failure we can preserve the centroid and the trace and change the trace-free part. The examples use a positive density on a common interior disk. Restricting the morphology to a parametric family may exclude them.
+
+
+\noindent\phantomsection\label{st-M-Corollary-1}\textbf{Corollary 1 (all admissible weights).}
+If $d$ is constant, every nonzero nonnegative affine function $D$ gives a recoverable target after normalization, and these are all the possibilities. For nonconstant $d$, a recoverable target exists exactly when both components have a common strictly positive affine denominator on $[l,u]$,
+\begin{equation}
+ d_i=N_i/D,\qquad N_i,D\in{\rm span}\{1,s\},\qquad
+ \tau=\frac{\eta D}{\langle D\rangle}.
+ \label{mobius}
+\end{equation}
+In that case the normalized target is unique.
+
+Indeed, put $D=a$ and $N_i=ad_i$. A nonzero nonnegative affine $D$ can vanish only at an endpoint. Continuity there would force both numerators to have the same zero, making $d$ constant. For a nonconstant component with nonconstant denominator, numerator and denominator are coprime. Cross multiplication forces any second affine denominator to be proportional to the first. If the first denominator is constant, a nonconstant second one would produce a quadratic numerator. Normalization fixes the scale, and substitution proves the converse. For constant $d$ the only restriction is on $a$ itself, including possible endpoint zeros.
+
+For example, $d=d_0+c/s^2$ with a nonzero vector $c$ admits no such target. For $c_i\ne0$, multiplying $c_i/s^2$ by $\alpha+\beta s$ leaves negative powers unless both coefficients vanish. This conclusion concerns the stated displacement law in the coordinate $s$ and the full class of conditional sources.
+
+\section{Reading two moment weights from the Airy cusp}\label{sec-3}
+
+Fix a unit direction $e$. Put $\Phi_s(t)=\mathbb E[\exp(-it e\cdot Z)\mid s]$, $C=4/\pi$ and $V_w(s)=\int_0^s\sqrt{1-wv^2}\,dv$. The transfer has $P'(y)=-C\sqrt{1-y^2}$ below cutoff. The analytic germs of $F(te)$ determined by the data at positive and negative $t$ are
+\begin{equation}
+ F_\pm(t)=\langle (1\mp Ct V_{t^2})\Phi_s(t)\rangle,\qquad
+ U_e=\frac{F_++F_-}{2},\qquad J_e=\frac{F_--F_+}{2Ct}.
+ \label{branches}
+\end{equation}
+Both continuations evaluate the spatial phase at the same signed $t$. Only the optical term switches sign. The average $U_e$ therefore removes that term, while $J_e$ retains its leading factor $s$. Its apparent pole is removable. Bounded $Z$ permits differentiation under the integral.
+
+Write $\widetilde m_s$ and $\widetilde M_s$ for the first and raw second moments of $Z$. Expanding $V_{t^2}=s-t^2s^3/6+O(t^4)$ gives
+\begin{align}
+ iU_e'(0)&=e^T\langle\widetilde m_s\rangle,&
+ iJ_e'(0)&=e^T\langle s\widetilde m_s\rangle,\nonumber\\
+ -U_e''(0)&=e^T\langle\widetilde M_s\rangle e,&
+ -J_e''(0)-\tfrac13\langle s^3\rangle&=e^T\langle s\widetilde M_s\rangle e .
+ \label{four}
+\end{align}
+The correction uses only the calibrated spectrum and throughput. The two coordinate axes and their unit diagonal determine the symmetric tensors by polarization. Undo the displacement with
+\begin{align}
+ m&=\langle a\widetilde m_s\rangle-\langle ad\rangle,\nonumber\\
+ \langle aM_s\rangle&=\langle a\widetilde M_s\rangle
+ -\langle\widetilde m_s(ad)^T+(ad)\widetilde m_s^T\rangle+\langle add^T\rangle .
+ \label{undo}
+\end{align}
+All unknown terms now use weights from Eq.~(\ref{criterion}). The last term involves only the calibration. This proves sufficiency without integrating $|x|^2$ against a diffracted intensity. The known spectrum supplies the cubic correction in Eq.~(\ref{four}) whenever the $s$-weighted second moment is needed.
+
+\section{Indistinguishable sources when a weight fails}\label{sec-4}
+
+\subsection{An identity that includes the cutoff}\label{sec-4.1}
+
+If a continuous scalar $g$ is nonaffine, its distributional second derivative is nonzero on some arbitrarily short interior interval. Otherwise local affine representations would agree on overlaps. Choose a smooth real test $b$ supported there with $\int g b''\,ds\ne0$. Set $w=|k|^2$ and define
+\begin{equation}
+ L_w=(1-ws^2)\partial_s^2+ws\partial_s,\quad
+ L_w^* b=A+wB,\qquad A=b'',\quad B=-(s^2b)''-(sb)' .
+ \label{operator}
+\end{equation}
+Direct differentiation shows $L_wP(s\sqrt w)=0$ below cutoff. Both $P$ and its first derivative tend to zero there and the second derivative has an integrable inverse square-root singularity. Zero extension adds no boundary atom. Consequently
+\begin{equation}
+ \int P(s|k|)[A(s)+|k|^2B(s)]\,ds=0\qquad\text{for every } k .
+ \label{weak}
+\end{equation}
+The use of an adjoint identity is related to differential obstructions for infinite mixtures \cite{le}. The fixed conditional mass and the two distinct ways a target can fail require extra constraints here.
+
+\subsection{Matching the phase while preserving each color}\label{sec-4.2}
+
+Center the positive baseline disk at the origin by translation. Choose $x_0=d(s_0)$ near a point of nonaffinity, and set $c_s=x_0-d(s)$. Shrink the spectral test interval so that a translated even smooth unit bump $\chi(x-c_s)$ stays inside the disk. For a spatial derivative $T$ of order one or two set
+\begin{equation}
+ v_s(x)=\gamma(s)^{-1}\{A(s)T\chi+B(s)(-\Delta)T\chi\}(x-c_s)
+ \label{density}
+\end{equation}
+on the test support, zero elsewhere. Each $v_s$ has integral zero. Choose a baseline uniform on the disk. Since $\gamma$ has a positive lower bound on the test interval, $f_s^\pm=f_s^0\pm\epsilon v_s$ are nonnegative conditional densities for sufficiently small $\epsilon$. The perturbation in Eq.~(\ref{image}) factors into $\widehat{T\chi}(k)e^{-ik\cdot x_0}$ times Eq.~(\ref{weak}). The phases agree for every $s$, even with a nonlinear chromatic displacement.
+
+\noindent\textbf{Failure of $a$.} Use $g=a$ and $T=\partial_1^2-\partial_2^2$. Integration by parts gives zero first moment and covariance coefficient $2\,{\rm diag}(1,-1)\int aA\,ds$ in the perturbation. The Laplacian part has derivative order four and does not enter a second moment.
+
+\noindent\textbf{Failure of $ad$.} Suppose $a$ is affine. Take $g$ to be a nonaffine component of $ad$ and put $v=\int ad A\,ds\ne0$. For a nonzero $u_0\perp v$ take $T=u_0\cdot\nabla$. The target mean coefficient vanishes since $\int aA=0$. The translated dipole contributes $-u_0c_s^T-c_su_0^T$ to its raw second moment. After integration the $x_0$ terms vanish and the covariance coefficient is $u_0v^T+vu_0^T$. This tensor has zero trace and maps $u_0$ to $|u_0|^2v$. Again the Laplacian contributes nothing.
+
+Within either pair the two sources have the same target centroid and trace. Their covariance difference is $2\epsilon$ times the stated nonzero coefficient. A strictly positive reserve on a disk gives positive definite matrices. Their equal traces rule out proportionality. This completes the converse.
+
+\noindent\textbf{Directional variances.}
+A failure for the whole matrix need not affect every projection. For a fixed unit vector $e$, $e^T\Sigma_\tau e$ is identifiable exactly when $a$ and $a(e\cdot d)$ are affine. Sufficiency follows by projecting Eq.~(\ref{undo}). If $a$ fails, use $T=(e\cdot\nabla)^2$ in Eq.~(\ref{density}). The variance perturbation coefficient is $2\int aA\,ds$. If $a$ is affine and the second condition fails, take $T=e\cdot\nabla$ and obtain $2\int a(e\cdot d)A\,ds$. The target mean stays fixed in each case. For horizontal dispersion the transmitted vertical variance thus remains available.
+
+
+\section{A fixed instrument and the size of its ambiguity}\label{sec-5}
+
+Take $K$ to be the closed unit disk. Let $\kappa$ be uniform on $[1,2]$, so $q=1/s^2$ on $[1/2,1]$. Use fixed spatial and frequency units and set
+\begin{equation}
+ \eta=\frac{1}{1+s},\qquad d=\frac{s}{1+s}e_1,\qquad
+ Z_0=\langle 1\rangle=1-\log(3/2).
+ \label{example}
+\end{equation}
+The incident target $\tau=1$ has $a=1+s$ and $ad=se_1$. \hyperref[st-M-Corollary-1]{Corollary~1} makes it the unique recoverable normalized weight. The throughput target $\tau=\eta/Z_0$ has constant $a=1/Z_0$ and a nonaffine displacement product (Fig.~\ref{shape}). Its centroid is recoverable by Eq.~(\ref{four}).
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=.98\linewidth]{geometry.pdf}
+\caption{(a) The displacement coefficient in Eq.~(\ref{undo}) equals $s$ for incident photons (dashed) and $d_1(s)/Z_0$ for the throughput-weighted target (solid). (b) Residual of the best affine fit $\ell_*$ to $d_1$ in $L^1(\gamma\,ds)$. The interval between its zeros carries half the mass of each of $\gamma$ and $s\gamma$.}
+\label{shape}
+\end{figure}
+
+\noindent\phantomsection\label{st-M-Theorem-2}\textbf{Theorem 2 (elementary bounds for a fixed instrument).}
+Let $D_{12}$ be the largest absolute difference in $\Sigma_{12}$ over pairs with the same image, the same $q$ and $\tau=\eta/Z_0$. For the positive constant $J\simeq0.001698119$ evaluated in \hyperref[sec-B.4]{Appendix~B.4},
+\begin{equation}
+ \frac{4J}{60 Z_0}\le D_{12}\le
+ \frac{2}{Z_0}\left(\frac{49}{6}-\frac{10\sqrt6}{3}\right).
+ \label{range}
+\end{equation}
+
+The lower and upper endpoints are approximately $1.90414\times10^{-4}$ and $5.72164\times10^{-3}$, in squared spatial units. The lower endpoint is realized by a positive pair. A second pair with uniform conditional midpoint at every color achieves $4J/(192Z_0)\simeq5.95045\times10^{-5}$.
+
+Higher image derivatives and a dipole adapted to the disk reduce the ratio of upper to lower bounds from about 30 to less than 1.54.
+
+\noindent\phantomsection\label{st-M-Proposition-1}\textbf{Proposition 1 (computer-assisted bounds).}
+For the same instrument, disk, incident spectrum and throughput target,
+\begin{equation}
+ \boxed{\,2.82\times10^{-4}< D_{12}<4.32\times10^{-4}.\,}
+ \label{refined}
+\end{equation}
+One positive pair proves the lower inequality. The upper inequality covers all conditional laws, including singular ones. \hyperref[sec-C]{Appendix~C} gives the coefficients and the finite rational inequalities. Half the diameter has a direct interpretation. On each exact image take the midpoint between the smallest and largest compatible cross covariances. Its worst absolute error over all images is $D_{12}/2$, and no rule can improve this guarantee.
+
+\subsection{An upper bound from the measured moments}\label{sec-5.1}
+
+Use $\delta$ for the difference between the two sources. The displaced cross moment agrees, so
+\[
+ \delta\Sigma_{12}=-\langle d_1\delta m_{s,2}\rangle/Z_0,\qquad
+ \langle\delta m_{s,2}\rangle=\langle s\delta m_{s,2}\rangle=0 .
+\]
+The unit disk implies $|\delta m_{s,2}|\le2$. Subtract any affine $\ell_*$ from $d_1$ to bound the gap by $2\langle|d_1-\ell_*|\rangle/Z_0$. The best such line passes through $d_1$ at $s_1=(\sqrt{3/2}+1/2)^{-1}$ and $s_2=(\sqrt{3/2})^{-1}$. The sign of its residual integrates to zero against both measured weights (Fig.~\ref{shape}), proving optimality by convexity. \hyperref[sec-B]{Appendix~B} evaluates this bound and gives the exact variational formula for $D_{12}$. The tighter upper bound uses further consequences of the same field equality.
+
+\subsection{Positive sources that attain a difference}\label{sec-5.2}
+
+Take $x_0=5e_1/12$, $T=\partial_2$ in Eq.~(\ref{density}), so $|c_s|\le1/12$. Use $b(s)=C(1/s)$ with the piecewise cubic $C$ of \hyperref[sec-B.4]{Appendix~B.4}. The endpoint values and first derivatives vanish. Equation~(\ref{weak}) still holds and integration by parts gives $\int d_1 b''=-2\int b/(1+s)^3=-2J$.
+
+Let $U$ denote the uniform unit-disk density. \hyperref[sec-B.5]{Appendix~B.5} constructs a radial unit kernel, supported in radius $11/12$, with $\pi\|v_s\|_\infty<191$. The densities $U\pm v_s/192$ are positive in the disk and each has mass one. Their incident covariances are both $I/4$, while their throughput covariances are
+\begin{equation}
+ \Sigma_{\eta/Z_0}^\pm=\tfrac14 I\mp
+ \frac{2J}{192Z_0}(e_1e_2^T+e_2e_1^T).
+ \label{tilts}
+\end{equation}
+The two covariance matrices have the same eigenvalues. Their difference in $2\Sigma_{12}/{\rm tr}(\Sigma)$ is about $2.38018\times10^{-4}$. The equal diagonal elements and opposite cross terms exchange the long and short axes. Both ellipses are nearly circular.
+
+For the stronger lower bound in Eq.~(\ref{range}) choose the second spatial kernel in \hyperref[sec-B.6]{Appendix~B.6}. It gives $\|v_s\|_1<59.5$. Now put
+\begin{equation}
+ f_s^\pm=\frac{|v_s|\pm v_s}{60}
+          +\left(1-\frac{\|v_s\|_1}{60}\right)U .
+ \label{variable}
+\end{equation}
+The midpoint can now vary with color. Each density is positive and has unit mass. The difference $2v_s/60$ gives the lower bound in Eq.~(\ref{range}). \hyperref[sec-B.7]{Appendix~B.7} explains why a more localized perturbation can be much smaller.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=.97\linewidth]{source_pair.pdf}
+\caption{The uniform-midpoint pair of Eq.~(\ref{tilts}). (a,b) Throughput-weighted source densities on the unit disk. (c) Their difference. (d) Ordinary hit probabilities with the specified chromatic shift. (e) Difference after removing the shift in the instrument while holding both sources fixed. (f) Difference for hits marked with probability $1/s-1$ with the original shift. The lower row uses a unit square at centers in $x_0+[-6,6]^2$. Differences use the order $+$ minus $-$ with separate color scales.}
+\label{airypair}
+\end{figure}
+
+Figure~\ref{airypair} shows what changes when the optical readout is altered. At the original calibration the uniform-midpoint pair has an exactly common image. Removing the shift separates the two ordinary fields by as much as $6.72\times10^{-7}$ in sampled hit probability. Keeping the shift and marking hits with probability $1/s-1$ gives a peak marked difference of $1.51\times10^{-5}$. Neither operation changes the two input sources.
+
+\subsection{How the sharper bounds are obtained}\label{sec-5.3}
+
+For the lower bound in Eq.~(\ref{refined}) we retain the common phase $x_0$ and replace $T\chi$ in Eq.~(\ref{density}) by a disk average of the difference of two Green functions. The supporting domain lies inside every translated source disk. This choice controls both the integral of the absolute dipole and that of its Laplacian. A three-piece polynomial $b$ then gives $\|v_s\|_1<1$ for every color. Using Eq.~(\ref{variable}) with 60 replaced by 1 yields a cross-covariance difference of approximately $2.82167\times10^{-4}$.
+
+For the upper bound, shift the origin to $0.41e_1$ and take the sine component of the first angular harmonic in Eq.~(\ref{image}). Its series in radial frequency supplies weighted moments of $X_2$ times polynomials in $s$ and the displaced radius. Those moments agree for every indistinguishable pair. Subtracting a linear combination from $d_1 X_2$ leaves a residual bounded on the entire displaced disk. Integrating the bound gives $D_{12}<4.32\times10^{-4}$. The rational checks in \hyperref[sec-C.3]{Appendix~C.3} cover all wavelengths and radii, including the outer arcs of the disks. The exact maximum remains unknown.
+
+\subsection{Interpretation as a physical stretch}\label{sec-5.4}
+
+Suppose a symmetric positive definite stretch $S_0$ with determinant one acts before the instrument, and the \emph{chosen} target had covariance $\sigma^2 I$ before stretching. Then $\Sigma_\tau=\sigma^2 S_0^2$ and
+\begin{equation}
+ S_0=\Sigma_\tau^{1/2}/(\det\Sigma_\tau)^{1/4}.
+\end{equation}
+Conversely, pulling each conditional law back by the corresponding $S_0^{-1}$ realizes this premise provided the source support and allowed stretch class admit those pullbacks. Equation~(\ref{tilts}) then corresponds to distinct physical stretches under the throughput-target premise. Imposing isotropy on the incident target instead gives the same stretch for both sources. Simultaneous isotropy of both targets would be a different prior. The construction makes no claim about the distribution of intrinsic galaxy orientations or a survey calibration residual.
+
+
+\subsection{A second port for the missing correlation}\label{sec-5.5}
+
+The mark in Fig.~\ref{airypair} distinguishes a particular pair. Can a mark recover the target for \emph{every} source in the disk? Keep the instrument of Eq.~(\ref{example}) and write all covariances in this subsection under the transmitted photon law $q\eta/Z_0$. The ordinary field already gives $\operatorname{Cov}(Z)$ and $\operatorname{Cov}(Z,s)$ by Eq.~(\ref{four}). We can therefore let the extra port measure just the part of the displacement left after subtracting a straight line.
+
+Use the line through the two endpoints of $d_1$, distinct from the weighted fit in Fig.~\ref{shape}. Assign a hit to the second port with probability
+\begin{equation}
+ h(s)=\frac{d_1(s)-1/6-s/3}{R},\qquad
+ R=\frac76-\frac{2}{\sqrt3}.
+ \label{portprob}
+\end{equation}
+The numerator is nonnegative, with maximum $R$ at $\sqrt3-1$. Both ports have the same spatial response. Given the color, the assignment is independent of position. Write $H$ for the binary assignment, recorded only upon a hit. The marked field gives $\mathbb E[H]$ and $\mathbb E[HZ]$ from its mass and the first derivative of the averaged branches. The correction in the introduction becomes
+\begin{equation}
+ \Sigma_{12}=\operatorname{Cov}(Z_1,Z_2)
+ -\tfrac13\operatorname{Cov}(s,Z_2)-R\operatorname{Cov}(H,Z_2).
+ \label{portcov}
+\end{equation}
+The same mark supplies the missing term for the horizontal variance. \hyperref[sec-C.6]{Appendix~C.6} gives the matrix formula and extends this construction to a shift along any fixed axis.
+
+If the actual routing probability differs from Eq.~(\ref{portprob}) by at most 0.01 at each color, using the measured marked moments in Eq.~(\ref{portcov}) incurs absolute error at most $0.01R<1.197\times10^{-4}$. Without the mark, some pair differs by more than $2.82\times10^{-4}$ by Eq.~(\ref{refined}), so any estimate has worst-case absolute error above $1.41\times10^{-4}$. Both comparisons use exact probability fields, fixed optics and the same squared spatial units. They isolate the effect of routing error.
+
+\section{What external observations change}\label{sec-6}
+
+Return to one unmarked image. Suppose the conditional profiles are unknown on a finite union of positive-width closed bands separated by gaps. Photons are present throughout. Exterior information concerns the same registered pre-instrument source. \hyperref[sec-A]{Appendix~A} proves the following distinctions.
+
+\noindent\phantomsection\label{st-M-Theorem-3}\textbf{Theorem 3 (external data).}
+Given the complete exterior profiles, identifiability is equivalent to the three functions in Eq.~(\ref{criterion}) being affine separately on each unknown band. Different bands may use different coefficients. With only the exterior spatial moments through a fixed order $M\ge2$ at each color, a common affine representation across all unknown bands suffices. It is also necessary when each intervening gap and adjacent tapers admit a common displaced bump inside a positive baseline, as specified in \hyperref[sec-A.3.1]{Appendix~A.3.1}.
+
+Complete profiles allow their entire optical contribution to be removed. Each remaining band has a distinct cutoff interval. Analytic continuation and averaging across its edge separate that band's field. A finite table only removes the low-order exterior terms. Higher spatial derivatives can preserve all those terms while compensating the image difference across a gap.
+
+For instance take $d=0$, $\tau=1$ and $1/\eta=a_0+\lambda|s-s_0|$ with $a_0\ge1$ and $\lambda>0$. Complete profiles in $|s-s_0|<g$ allow two different slopes. No finite exterior moment order suffices. Even with complete profiles, exact recovery at each $g>0$ gives little control of the photon cost as $g$ shrinks. In fixed dimensionless units, \hyperref[sec-A.4]{Appendix~A.4} gives pairs with a fixed nonzero covariance difference and hit fields within $C\exp[-c_k\log(1/g)/g]$ on a compact scan. They have uniformly bounded spectral derivatives through any previously fixed order $k$.
+
+\section{Estimating the incident covariance in a full-plane experiment}\label{sec-7}
+
+We now estimate the incident covariance, which the original, unmarked instrument identifies. To examine photon noise we use a separate readout that records the continuous focal-plane position of each transmitted photon and the number lost. This observation contains more information than one square selected per incident photon. The source is a simulated mixture of two normalized morphology templates from the HST eXtreme Deep Field \cite{xdf}. For $t=1/s$ uniform on $[1,2]$, the two mixture weights are $t-1$ and $2-t$. The incident cross covariance is $-0.0548172$ in the simulation coordinates. The archival images supply spatial structure only.
+
+The Airy tails make a raw focal-plane sample covariance inappropriate. Instead we estimate sine and cosine averages at two, three or four positive frequencies equally spaced from 0.225 to 0.9. Extrapolating the corrected averages and their right derivatives to zero gives the moments in Eq.~(\ref{four}). We use three independent equal groups for the raw cross moment and two mean coordinates. \hyperref[sec-C.5.2]{Appendix~C.5.2} derives the variance, retaining the correlations between frequencies measured on the same photons.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=.99\linewidth]{recover.pdf}
+\caption{Recoverable target with ideal full-plane readout. (a) Incident spatial probability from the two archival templates, with an inverse hyperbolic sine color scale. (b) Root mean square error for incident cross covariance. Lines include extrapolation bias and photon variance. Points use direct simulation at $n=30{,}000$, $300{,}000$ and $3{,}000{,}000$ incident photons, pooled from the same runs. The dotted horizontal line is the magnitude of the true cross covariance.}
+\label{airyrecover}
+\end{figure}
+
+At $3\times10^6$ incident photons, the empirical root mean square errors across 60 replicates were 0.0166, 0.0427 and 0.1122 in order of increasing node count. The corresponding calculated errors were 0.0156, 0.0431 and 0.1129. The two-node estimate had the smallest variance here, yet its limiting bias was about 0.00315. A third node reduced the absolute bias to 0.000189 at the cost of greater noise amplification (Fig.~\ref{airyrecover}). A fixed set of frequencies can retain bias at arbitrarily large counts.
+
+\section{Discussion}\label{sec-8}
+
+A calibrated displacement law and an integrated spectrum determine how far the different colors move and how often they occur. Correcting a tilt also requires their correlation with the transverse source position. The Airy cusp supplies two spectral weights for this purpose. Changing which photons define the target can put the required correlation inside or outside their span. A mark tailored to the remaining part of a one-axis shift supplies that correlation with one additional hit type.
+
+The diameter in Eq.~(\ref{refined}) measures what one calibrated image can hide. The marked comparison in Eq.~(\ref{portcov}) adds information and isolates a routing tolerance. The full-plane simulations quantify sampling error for a different, identifiable target. Applying any of these results to survey shear calibration would also require a model for the galaxy population and the actual readout. Unknown spectra, additional aberrations and registration errors remain outside the analysis.
+
+\medskip\noindent \hyperref[sec-A]{Appendix~A} treats external spectral information, \hyperref[sec-B]{Appendix~B} derives the elementary bounds, and \hyperref[sec-C]{Appendix~C} gives the tighter bounds, simulations and two-port correction.
+
+\clearpage
+
+\appendix
+\renewcommand{\thesection}{Appendix~\Alph{section}}
+\renewcommand{\thesubsection}{\Alph{section}.\arabic{subsection}}
+\renewcommand{\thesubsubsection}{\thesubsection.\arabic{subsubsection}}
+\renewcommand{\theHsection}{support.\Alph{section}}
+\renewcommand{\theHsubsection}{support.\Alph{section}.\arabic{subsection}}
+\renewcommand{\theHsubsubsection}{\theHsubsection.\arabic{subsubsection}}
+
+\makeatletter
+\@addtoreset{equation}{section}
+\@addtoreset{figure}{section}
+\@addtoreset{table}{section}
+\makeatother
+\renewcommand{\theequation}{\Alph{section}\arabic{equation}}
+\renewcommand{\thefigure}{\Alph{section}\arabic{figure}}
+\renewcommand{\thetable}{\Alph{section}\arabic{table}}
+\renewcommand{\theHequation}{support.\Alph{section}.\arabic{equation}}
+\renewcommand{\theHfigure}{support.\Alph{section}.\arabic{figure}}
+\renewcommand{\theHtable}{support.\Alph{section}.\arabic{table}}
+
+\section{External spectral information and the cost of a closing gap}\label{sec-A}
+
+Theorem 3 distinguishes knowledge of a full spatial profile from a list of its moments. The difference matters when the remaining unknown spectral bands are separated by gaps.
+
+\subsection{What can be removed from the image?}\label{sec-A.1}
+
+Let $s\in[l,u]\subset(0,\infty)$ be reciprocal cutoff. The incident density $q$, throughput $\eta$ and shift $d$ are continuous, with $\gamma=q\eta>0$ in the interior. The conditional law $f_s$ is supported on a common compact $K\subset\mathbb R^2$ with interior. The target has weight $\tau$ with $\int q\tau=1$ and continuous $a=\tau/\eta$ on the band by extension. It is the covariance after mixing the pre-displacement laws using $q\tau\,ds$. These conventions are important for the centering terms.
+
+Compare two sources with identical square-hit probabilities on an open patch. For $Z=X+d(s)$, write
+\[
+ \Phi_s(t)=\delta\mathbb E[\exp(-it e\cdot Z)\mid s],
+ \qquad P(y)=\frac{2}{\pi}\{\arccos y-y\sqrt{1-y^2}\}\quad(0\le y\le1),
+\]
+where $e$ is any unit vector, $\delta$ means first law minus second and $P=0$ above one. The translated fields are real analytic by compact frequency support. The square multiplier has a dense nonzero set. The pre-window difference therefore satisfies
+\begin{equation}
+ \int_l^u\gamma(s)P(s|t|)\Phi_s(t)\,ds=0 \qquad(t\in\mathbb R).
+ \label{A-ray}
+\end{equation}
+Each $\Phi_s$ is entire and the functions are uniformly bounded on compact complex sets.
+
+Let the unknown region be $\bigcup_{j=1}^J I_j$, with $I_j=[a_j,b_j]$ nondegenerate and $b_j<a_{j+1}$. Information outside it is exact and in the same spatial coordinates. The statement is uniform over sources having the same exterior data within each comparison. In particular, the finite-table necessity result does not require that every possible table admit a perturbation.
+
+\subsubsection{The two moments exposed by the cusp}\label{sec-A.1.1}
+
+For any set $I$ whose contribution to Eq.~(\ref{A-ray}) vanishes near zero on both rays, use $\langle v\rangle_I=\int_I\gamma v\,ds$. The positive and negative analytic germs satisfy
+\[
+ 0=\left\langle\left(1\mp\frac{4t}{\pi}V_{t^2}(s)\right)\Phi_s(t)\right\rangle_I,\qquad
+ V_{t^2}(s)=\int_0^s\sqrt{1-t^2 v^2}\,dv .
+\]
+Add the equations and divide their difference by $t$. Since $V_{t^2}=s-t^2s^3/6+O(t^4)$ and $\Phi_s(0)=0$, two derivatives yield
+\begin{equation}
+ \left\langle w\,\delta\widetilde m_s\right\rangle_I=0,\qquad
+ \left\langle w\,\delta\widetilde M_s\right\rangle_I=0,\qquad w=1,s .
+ \label{A-mom}
+\end{equation}
+Tildes denote the mean and raw second moment of $Z$. Polarization supplies all components. The disappearing cubic term is known for a single source and cancels in a difference.
+
+For the pre-displacement mean and raw second moment the unknown differences on $I$ are
+\begin{align}
+ &\left\langle a\,\delta\widetilde m_s\right\rangle_I,\nonumber\\
+ &\left\langle a\,\delta\widetilde M_s
+   -(\delta\widetilde m_s)(ad)^T-(ad)(\delta\widetilde m_s)^T\right\rangle_I .
+ \label{A-undo}
+\end{align}
+They vanish if $a,ad_1,ad_2$ are affine there. We add raw moments over the disjoint sets and center only after adding their means.
+
+\subsection{Complete exterior profiles}\label{sec-A.2}
+
+Complete conditional laws outside the unknown region remove their entire contribution to Eq.~(\ref{A-ray}). We prove that each remaining band has zero clipped field. This is stronger than Eq.~(\ref{A-mom}) and is what permits induction.
+
+Suppose the first remaining band is $I_j$. If there is a next band, choose
+\[
+  1/a_{j+1}<t<1/b_j.
+\]
+All later bands are extinct and every color in $I_j$ is active. For the last band take $0<t<1/b_j$. Continue the disk primitive
+\begin{equation}
+ P_{\rm an}(w)=1-\frac4\pi\int_0^w\sqrt{1-v^2}\,dv
+ \label{A-primitive}
+\end{equation}
+from the origin in the plane slit along $(-\infty,-1]$ and $[1,\infty)$. The square root is positive at zero. The integral of $P_{\rm an}(st)\Phi_s(t)$ against $\gamma$ on $I_j$ vanishes on the open interval just identified. It therefore vanishes throughout the common slit domain, including the two half-planes.
+
+For $w>1$, the upper and lower boundary derivatives are opposite and both primitives start at zero at $w=1$. Their average is zero. For $0\le w\le1$ the values coincide with $P(w)$. Boundedness on compact subsets up to either lip, including the edge, justifies taking boundary limits inside the integral. The phase is entire and is unchanged in the average. Thus the clipped contribution is zero at every positive radius. Repeating the argument with $-e$ supplies the other ray. Remove $I_j$ and continue. Equation~(\ref{A-mom}) now holds separately on each $I_j$.
+
+This proves sufficiency of separate affine fits. To see necessity, a continuous scalar on a band that fails to be affine has nonzero second distributional derivative on some arbitrarily short interior interval. Use the local construction in \hyperref[sec-A.3]{Sec.~A.3} on that interval. The perturbation vanishes on the complete exterior, proving the converse.
+
+\subsection{Exterior moments of any fixed finite order}\label{sec-A.3}
+
+Suppose all conditional raw spatial moments of total order at most $M\ge2$ are given outside the unknown region. Those data give the corresponding displaced moments as well. Apply Eq.~(\ref{A-mom}) first to the entire band. The exterior contributions to this equation and Eq.~(\ref{A-undo}) are known. This gives sufficiency of a \emph{common} affine fit across the unknown union.
+
+\subsubsection{Local perturbations and their reserve}\label{sec-A.3.1}
+
+Write $z=|k|^2$ and take the adjoint with respect to $ds$ of
+\begin{equation}
+ L_z=(1-zs^2)\partial_s^2+zs\partial_s,\qquad
+ L_z^*b=b''+z\mathcal B b,\qquad
+ \mathcal B b=-s^2b''-5sb'-3b .
+ \label{A-adj}
+\end{equation}
+The clipped kernel $P(s\sqrt z)$ solves $L_zP=0$ weakly. Its value and first derivative vanish at the cutoff and its second derivative is locally integrable. Integration by parts against compact tests is therefore valid through the cutoff. Differential obstructions for mixture kernels also use adjoint perturbations \cite{le}. We additionally preserve the conditional mass at every $s$ and impose any specified finite exterior moment order.
+
+Given a polynomial in $z$ with coefficients $F_j(s)$, and a homogeneous spatial derivative $T$ of order $t=1$ or $2$, form
+\begin{equation}
+ v_s(x)=\frac{1}{\gamma(s)}\sum_j F_j(s)(-\Delta)^j T\chi(x-c_s),
+ \qquad c_s=x_0-d(s).
+ \label{A-lift}
+\end{equation}
+Here $\chi$ is an even smooth unit bump. The spectral coefficients have support strictly in the band interior. Set the perturbation to zero elsewhere. The reserve required for the construction is a translated disk $c_s+\operatorname{supp}\chi$ contained in $K$ throughout that support, with a baseline density bounded below there. A uniform baseline on $K$ suffices whenever the disks fit. Local disks always fit after shrinking the interval, by continuity of $d$. For a bridge across a gap we assume the disks fit on its closure and on small adjacent tapers, allowing $x_0$ and the bump radius to depend on the gap.
+
+Each $v_s$ has mass zero. The Fourier phase from the translation and the displacement equals $\exp(-ik\cdot x_0)$. Thus any sum of polynomials $z^jL_z^*b_j$ in Eq.~(\ref{A-lift}) has zero image, and small opposite perturbations give probability densities. Only $F_0$ affects moments of order at most two. If a scalar $a$ fails locally, choose $F=L_z^*b$ with $\int a b''\ne0$ and $T=\partial_1^2-\partial_2^2$. This preserves the mean and changes the covariance with coefficient $2\,{\rm diag}(1,-1)\int a b''$. When $a$ is affine and $ad$ fails, set $v=\int ad\,b''\ne0$ and $T=u_0\cdot\nabla$ with $0\ne u_0\perp v$. The mean coefficient vanishes and the covariance coefficient is $u_0v^T+vu_0^T$. These identities follow by transferring the derivatives to the coordinates in the target moment.
+
+\subsubsection{How to bridge a gap without changing the finite table}\label{sec-A.3.2}
+
+It remains to consider functions with different affine fits on adjacent bands. Choose a smooth cutoff $\zeta$ equal to one in a neighborhood of the closed gap and tapering to zero inside those two bands. Use the reserve just described. For either seed $i=0,1$ and $J_*=\lfloor(M-t)/2\rfloor$, put
+\begin{align}
+ u_j&=C_j s^{i+2j},\quad C_0=1,\qquad
+ C_j/C_{j-1}=(i+2j+1)/(i+2j),\quad b_j=\zeta u_j,\nonumber\\
+ F(s,z)&=\sum_{j=0}^{J_*}z^jL_z^* b_j .
+ \label{A-bridge}
+\end{align}
+In the gap $b_0''=0$. Since $-\mathcal B s^m=(m+1)(m+3)s^m$, the next terms satisfy $b_j''=-\mathcal B b_{j-1}$. The only surviving coefficient there is $z^{J_*+1}\mathcal B b_{J_*}$. Its spatial order $t+2(J_*+1)>M$ makes every supplied moment of the perturbation vanish at each exterior color.
+
+The constant coefficient $b_0''$ lives on the tapers. Write the difference of the left and right affine fits of a test weight as $h_L-h_R=d_0+d_1s$. Integration by parts on the tapers pairs this weight with $b_0''$ to give
+\[
+ (h_L-h_R)u_0'-(h_L'-h_R')u_0=
+ \begin{cases}-d_1&i=0,\\ d_0&i=1.\end{cases}
+\]
+Here $u_0$ denotes the scalar seed in Eq.~(\ref{A-bridge}). Evaluation can be at any common point of the extended affine fits because the displayed quantity is constant. At least one seed detects a mismatch. Apply the quadrupole to a mismatch of $a$ first. Once $a$ has a common fit, apply a dipole to a mismatch of $ad$, with the dipole direction orthogonal to $\int ad\,b_0''$. Its target mean vanishes since $\int a b_0''=0$. If a common fit fails globally, some adjacent pair differs. This proves the finite-table claim of \hyperref[st-M-Theorem-3]{Theorem~3}.
+
+\subsection{How many photons can a shrinking known band require?}\label{sec-A.4}
+
+Let $d=0$, $\tau=1$ and $a=1/\eta=a_0+\lambda|s-s_0|$ with $s_0\in(l,u)$, $a_0\ge1$, $\lambda>0$. Fix a smooth strictly positive $q$ and a compact set $\mathcal P$ of permitted translations with interior. The profiles are known exactly on $|s-s_0|<g$. Use fixed dimensionless units.
+
+\noindent\textbf{Claim.}
+For each fixed integer $k\ge0$ there are constants $c_k,c'_k,C,\delta>0$ independent of sufficiently small $g$ and a pair of sources with identical profiles in the known band such that
+\begin{align}
+ \|\Sigma^+-\Sigma^-\|_{\rm F}&\ge\delta,\nonumber\\
+ \sup_{p\in\mathcal P}|A^+(p)-A^-(p)|
+   &\le C\exp[-c_k\,g^{-1}\log(1/g)] .
+ \label{A-gap}
+\end{align}
+Here $A^\pm$ are the hit probabilities and the conditional densities have a uniform $C^k$ bound in $s$ with values in $L^\infty(K)$. Any adaptive experiment using at most $\exp[c'_k\,g^{-1}\log(1/g)]$ incident photons has worst-case root mean square error in Frobenius norm bounded below by a positive constant. The constants may depend on the smoothness order, instrument and scan. We establish a necessary budget in this example only.
+
+\subsubsection{A high-order zero at the kink}\label{sec-A.4.1}
+
+Put $x=s-s_0$ and take an odd integer $p>k$. For $G=1-zs_0^2$ define
+\begin{equation}
+ B_0=G^p,\qquad B_1=0,\qquad
+ GB_{j+2}=zs_0(2j+5)B_{j+1}+z(j+1)(j+3)B_j\quad(0\le j<p).
+ \label{A-rec}
+\end{equation}
+For $2\le m\le p+1$, $G^{p-m+1}$ divides $B_m$ by induction. These are polynomials, including at the optical cutoff. Let $\omega(x)$ have smooth compact support in the interior of the band in these coordinates and be one in a fixed neighborhood of zero. Set
+\[
+ b(s,z)=\omega(x)\sum_{m=0}^{p+1}\frac{B_m(z)}{m!}x^m .
+\]
+The coefficients of $x^j/j!$ for $j<p$ in $L_z^*b$ vanish by Eq.~(\ref{A-rec}). Thus $L_z^*b=x^p Q(s,z)$ where $\omega=1$ near zero, with $Q$ a polynomial. At $z=0$, $L_0^*b=\zeta'$ everywhere and $Q(s,0)=0$ there.
+
+\subsubsection{Replacing the inner polynomial and canceling moments}\label{sec-A.4.2}
+
+Choose $l_0>0$ small enough that $2l_0<s_0$ and $|x|\le 2l_0$ is inside this neighborhood. Let $h=g/10$ and $g_1=g+h$. We seek a smooth $R_g$ supported in $[-l_0-h,l_0+h]$, equal to $x^p$ for $|x|\le g$ and orthogonal to polynomials of degree at most $2m+1$. The exterior correction must have controlled derivatives even as $m$ increases.
+
+First prescribe $x^p$ on $[-g_1,g_1]$. For an odd test $xP(x^2)$, $\deg P\le m$, the exterior $L^1$ norm over $g_1<|x|<l_0$ is $\int_{g_1^2}^{l_0^2}|P(v)|\,dv$. The absolute inner pairing is at most $C g_1^{p+2}\max_{0\le v\le g_1^2}|P(v)|$. We use
+\begin{equation}
+ \max_{[0,g_1^2]}|P|
+ \le C(m+1)^2 e^{Cmg/l_0}\int_{g_1^2}^{l_0^2}|P(v)|\,dv .
+ \label{A-poly}
+\end{equation}
+To verify the estimate, rescale the exterior interval to $[-1,1]$. Markov's inequality bounds the maximum derivative there by $m^2$ times the maximum modulus. An interval of length at least $1/[2(m+1)^2]$ next to a maximizing point therefore has at least half that modulus. This controls the exterior supremum by the integral. For a rescaled point $y<-1$, interpolation at the Chebyshev extrema gives a sum of absolute cardinal coefficients equal to $|T_m(y)|$ because their signs alternate. For $m=0$ the bound is immediate. The leftmost point has $|y|=1+O(g^2/l_0^2)$. Use $|T_m(y)|=\cosh(m\,{\rm arcosh}|y|)$ to obtain Eq.~(\ref{A-poly}).
+
+Hahn--Banach and $L^1$ duality now represent the negative inner pairing by a bounded function on the exterior with norm at most $C g_1^{p+2}(m+1)^2 e^{Cmg/l_0}$. Its odd part has the same pairings against odd tests. Combine it with the inner prescription and extend by zero. Even moments vanish by oddness. Choose $0<\epsilon<p-k$ and
+\[
+ m=\left\lfloor c(l_0/g)\log(l_0/g)\right\rfloor
+\]
+with $c$ sufficiently small. The resulting function has supremum $O(g^{p-\epsilon}\log^2(1/g))$.
+
+Convolve with a smooth even signed kernel of radius $h$, unit mass and vanishing moments of orders $1,\ldots,p$. For instance use a linear combination of distinct dilations of one even nonnegative smooth bump, solving the Vandermonde system in the squared dilation factors. All canceled moments are retained by the binomial formula. The convolution equals $x^p$ for $|x|\le g$ and its $j$th derivative costs a factor $O(g^{-j})$ for $j\le k$. This is the required $R_g$.
+
+\subsubsection{From the polynomial to two probability laws}\label{sec-A.4.3}
+
+Use the polynomial
+\begin{equation}
+ F_g(s,z)=L_z^*b(s,z)-R_g(s-s_0)Q(s,z)
+ \label{A-gaplift}
+\end{equation}
+in Eq.~(\ref{A-lift}) with $x_0=0$ after centering an interior disk and $T=\partial_1^2-\partial_2^2$. Use the local polynomial $Q$ only on the correction support. The multiplier $1/\gamma=a/q$ encounters a zero perturbation throughout the gap. Away from the kink its one-sided derivatives through order $k$ are bounded independently of $g$. The degree in $z$ is fixed before $g$ changes. Thus all conditional perturbations are uniformly bounded through order $k$ in $s$. The integral over space is zero. A common baseline uniform on a disk and sufficiently small fixed amplitude $\epsilon_0>0$ give positive densities with a common reserve on that disk.
+
+The zero-frequency coefficient is $\zeta'$. The identity $\int a\zeta'\,ds=2\lambda$ gives
+\[
+ \Sigma^\pm=\Sigma_0\pm4\epsilon_0\lambda\,{\rm diag}(1,-1).
+\]
+Both means agree. The image of the first term in Eq.~(\ref{A-gaplift}) is zero by the weak identity for each $z$. After inverse Fourier transformation only the correction remains. To see its regularity in $s$ denote spatial frequency by $\zeta$ and set $\xi=s\zeta$. Up to fixed constants and a sign, the correction is $\int R_g(s-s_0)D_{p_0}(s)\,ds$, with
+\begin{equation}
+ D_{p_0}(s)=\int_{|\xi|\le1}\frac{P(|\xi|)}{s^2}
+ Q(s,|\xi|^2/s^2)\,\widehat{T\chi}(\xi/s)
+ \,\widehat{\mathbf1_{\rm square}}(\xi/s)\exp(i p_0\cdot\xi/s)\,d\xi .
+ \label{A-analytic}
+\end{equation}
+In this equation $p_0$ is a detector center. The unshifted square is centered at the origin. All transforms other than the fixed pupil factor are entire by compact support. The functions $D_{p_0}$ are uniformly analytic and bounded for $|s-s_0|\le r_*$, with $l_0+h<r_*<s_0$ chosen independently of small $g$, and $p_0\in\mathcal P$. Subtract the Taylor polynomial through order $2m+1$. Its pairing with $R_g$ is zero. The remaining uniform bound is a constant times $\|R_g\|_1((l_0+h)/r_*)^{2m+2}$. This proves Eq.~(\ref{A-gap}).
+
+\subsection{Adaptive lower bound}\label{sec-A.5}
+
+A translated finite square and its complement contain open sets of positive probability for the Airy law. This follows from nonnegativity, normalization and real analyticity of the intensity. Compactness and the common reserve give a number $b_*>0$ such that the hit and miss probabilities are at least $b_*$ on the allowed scan. For Bernoulli laws with hit probabilities $v,w$ the divergence is bounded by $(v-w)^2/[w(1-w)]$. At a common observation history, the law for the next center is identical under the two hypotheses. The chain rule therefore gives
+\[
+ {\rm KL}(\mathbb P_+^{(n)}\Vert\mathbb P_-^{(n)})
+ \le C' n\exp[-2c_k\,g^{-1}\log(1/g)] .
+\]
+Take $0<c'_k<2c_k$. In the stated range of $n$ this divergence tends to zero. Pinsker's inequality gives total variation distance at most $1/2$ for small $g$. Testing by the nearer covariance makes any classification error cost at least $\delta/2$ in Frobenius norm. The equal-prior testing error is at least $1/4$, so the worst-case root mean square error is at least $\delta/4$. This is a two-point lower bound of the type used in functional estimation \cite{pw}. The exterior profiles supplied to the estimator are identical in the two cases.
+
+\FloatBarrier
+
+\section{The range of compatible source covariances}\label{sec-B}
+
+In the instrument of Theorem 2, the integrated spectrum is fixed throughout the comparison. We first express the largest possible change in the cross covariance using this constraint. Two explicit pairs then give lower bounds, one with a uniform midpoint and one with a midpoint that varies with wavelength.
+
+\subsection{A fixed marginal and an exact extremal problem}\label{sec-B.1}
+
+Use $I=[1/2,1]$, $K=\{x\in\mathbb R^2:|x|\le1\}$,
+\begin{equation}
+ q=s^{-2},\quad \eta=(1+s)^{-1},\quad
+ \gamma=q\eta,\quad d=d_1e_1=\frac{s}{1+s}e_1,\quad
+ Z_0=\int_I\gamma\,ds=1-\log(3/2).
+ \label{B-setup}
+\end{equation}
+All positions are in the spatial units of the main example. Let $\mathcal M$ be the set of probability laws on $I\times K$ with spectral marginal $q(s)\,ds$. Its elements admit conditional laws $f_s$ by disintegration. A compact translation set $\mathcal P$ has nonempty interior. Write $Q(p;s,x)$ for the probability that a photon of color $s$ from $x$ survives throughput and is detected in the square translated by $p$. It includes the shift $d(s)$ and clear-pupil diffraction. Let
+\[
+ (\mathcal A\mu)(p)=\int Q(p;s,x)\,d\mu,\qquad
+ (\mathcal A^*\omega)(s,x)=\int_{\mathcal P}Q(p;s,x)\,d\omega(p).
+\]
+The kernel is continuous, for example by its compact Fourier integral. Field equality is independent of the particular scan of this type by analyticity.
+
+Let $\delta$ denote a difference across two laws. Equal fields imply equal $\int\gamma\mathbb E[Z\mid s]\,ds$ by the Airy cusp calculation of the main paper. The known displacement cancels, so the throughput target $\tau=\eta/Z_0$ has the same mean for both laws. Consequently its centered cross-covariance difference equals $\delta\mu(f)$ with
+\[
+ f(s,x)=\eta(s)x_1x_2/Z_0.
+\]
+
+\noindent\phantomsection\label{st-B-Proposition-1}\textbf{Proposition B.1.}
+The largest absolute difference $D_{12}$ among equal-field pairs in $\mathcal M$ satisfies
+\begin{equation}
+ D_{12}=\inf_{\omega}\int_I q(s)
+ \operatorname{osc}_{x\in K}\big[f(s,x)-(\mathcal A^*\omega)(s,x)\big]\,ds .
+ \label{B-dual}
+\end{equation}
+The infimum is over finite signed real measures on $\mathcal P$. Here $\operatorname{osc}_{x\in K}g=\max_K g-\min_K g$. The maximum on the source side exists. The infimum on the measurement side need not be attained for the proof.
+
+\noindent\textbf{Proof.}
+Weak compactness of probability measures on a compact metric space and closedness of the fixed-marginal condition give compactness of $\mathcal M$. Weak convergence implies uniform convergence of the fields by uniform continuity of $Q$ and a finite net in $\mathcal P$. The set
+\[
+ \mathcal C=\{(\mathcal A\mu-\mathcal A\nu,\ \mu(f)-\nu(f)):\mu,\nu\in\mathcal M\}
+ \subset C(\mathcal P)\times\mathbb R
+\]
+is compact, convex and symmetric. Thus the largest positive ordinate with first coordinate zero exists and equals $D_{12}$. Subtracting any $\mathcal A^*\omega$ from $f$ does not change the difference for equal fields. At each $s$ the difference of conditional expectations is at most the oscillation, proving one inequality.
+
+For $t>D_{12}$, strict separation of $(0,t)$ from $\mathcal C$ yields a linear functional strictly larger there than on $\mathcal C$. Its coefficient on the scalar coordinate must be positive since $(0,0)\in\mathcal C$. Normalize that coefficient to one and represent the other by $-\omega$ using the Riesz theorem. Then
+\[
+ \sup_{\mu,\nu\in\mathcal M}(\mu-\nu)(f-\mathcal A^*\omega)<t .
+\]
+For a continuous integrand this supremum is the integral of the oscillation. On a finite spatial net take the first maximizing and first minimizing point at each $s$. The selections are Borel, hence admissible. Refinement and uniform continuity yield the equality. Let $t$ decrease to $D_{12}$. This argument is related to optimal recovery by linear measurements \cite{don,pw}. Holding the marginal fixed makes the oscillation conditional in $s$.
+
+\subsection{An explicit upper bound from a chord}\label{sec-B.2}
+
+Set $m_2(s)=\mathbb E[X_2\mid s]$ and $\langle g\rangle=\int_I\gamma g\,ds$. The data give
+\begin{equation}
+ \langle\delta m_2\rangle=\langle s\delta m_2\rangle=0,\qquad
+ \delta\Sigma_{12}=-\langle d_1\,\delta m_2\rangle/Z_0 ,
+ \label{B-constraints}
+\end{equation}
+because the raw displaced cross moment agrees and the target centroid agrees. The disk bounds $|\delta m_2|$ by two. Hence
+\begin{equation}
+ D_{12}\le\frac2{Z_0}\inf_{\alpha,\beta}\langle|d_1-\alpha-\beta s|\rangle .
+ \label{B-simple}
+\end{equation}
+This relaxation uses moment identities directly. It does not assume that taking a derivative of analytically continued data has finite operator norm on the scan.
+
+Let $r=\sqrt{3/2}$, $s_1=1/(r+1/2)$ and $s_2=1/r$. Take $\ell_*$ to interpolate $d_1$ at $s_1,s_2$. Strict concavity makes $\sigma=\operatorname{sign}(d_1-\ell_*)$ positive inside the two points and negative outside. With $t=1/s$, the measure $\gamma\,ds$ in increasing $t$ is $t\,dt/(1+t)$ and $s\gamma\,ds$ is $dt/(1+t)$. The interval $[r,r+1/2]$ has half the length of $[1,2]$ and
+\[
+ \log\frac{1+r+1/2}{1+r}=\log r=\tfrac12\log(3/2).
+\]
+Thus $\langle\sigma\rangle=\langle s\sigma\rangle=0$. Pairing any affine residual with $\sigma$ proves optimality. Using $d_1=1/(1+t)$ and the primitive $\log(1+t)+1/(1+t)$ of $t/(1+t)^2$ gives
+\begin{equation}
+ \langle|d_1-\ell_*|\rangle
+ =\langle\sigma d_1\rangle
+ =\frac16-\frac1{(1+r)(1+r+1/2)}
+ =\frac{49}{6}-\frac{10\sqrt6}{3}.
+ \label{B-chord}
+\end{equation}
+Equation~(\ref{B-simple}) gives $D_{12}<0.005721641$. This is the optimum for the displayed affine fit. Equality for the optical extremum has not been established.
+
+\subsection{A dipole perturbation with a common optical phase}\label{sec-B.3}
+
+For $s\in I$ choose a real $C^1$ function $b$ with $b=b'=0$ at both ends and bounded piecewise second derivative on finitely many pieces. Take a radial unit kernel $\chi$ of compact support and define
+\begin{align}
+ A&=b'',\qquad B=-(s^2b)''-(sb)'=-s^2 b''-5sb'-3b,\nonumber\\
+ c_s&=x_0-d(s),\qquad
+ v_s(x)=\big[(A/\gamma)\partial_2\chi-(B/\gamma)\partial_2\Delta\chi\big](x-c_s).
+ \label{B-dipole}
+\end{align}
+The kernels used below have bounded weak derivatives in this expression. Values at spectral seams can be chosen using either one-sided limit. Assume that the translated support lies in the unit disk. For $z=|k|^2$ the clipped Airy function $P(s\sqrt z)$ satisfies $(1-zs^2)P_{ss}+zsP_s=0$ as a distribution. Indeed the primitive and its first derivative vanish at cutoff and its second derivative has an integrable inverse square-root singularity. Applying integration by parts to the two factors gives
+\begin{equation}
+ \int_I P(s|k|)[A(s)+|k|^2B(s)]\,ds=0 .
+ \label{B-null}
+\end{equation}
+All seam traces cancel because $b,b'$ agree. The displacement and the translation by $c_s$ give a common phase $\exp(-ik\cdot x_0)$. Equation~(\ref{B-null}) therefore annihilates the image of $v_s$, including after square detection.
+
+The spatial integral of $v_s$ is zero at every color. The term containing $\partial_2\Delta\chi$ pairs to zero with all polynomials through order two. The dipole contributes $-A e_2/\gamma$ to the first moment and $-(A/\gamma)(e_2c_s^T+c_se_2^T)$ to the raw second moment. With $x_0$ on the first axis, the only changed entries of the throughput-weighted second moment are off diagonal. Since $\int A=\int sA=0$, the throughput centroid is unchanged. With
+\begin{equation}
+ J_b=\int_I\frac{b(s)}{(1+s)^3}\,ds,\qquad
+ \int_I d_1(s)A(s)\,ds=-2J_b ,
+ \label{B-Jb}
+\end{equation}
+the signed throughput cross term of a perturbation $\epsilon v_s$ is $-2\epsilon J_b/Z_0$. A symmetric pair has difference of magnitude $4\epsilon |J_b|/Z_0$. The incident first and second moments are unchanged since both $1+s$ and $(1+s)d_1$ are affine.
+
+\subsection{One spectral function for both positive pairs}\label{sec-B.4}
+
+Set $x_0=5e_1/12$ so that $|c_s|\le1/12$. Use $b(s)=C(1/s)$ and the three pieces
+\begin{equation}
+ C(t)=
+ \begin{cases}
+ t(t-1)^2/4&1\le t\le6/5,\\
+ -t(53t^2-156t+108)/288&6/5<t<12/7,\\
+ 5t(t-2)^2/32&12/7\le t\le2 .
+ \end{cases}
+ \label{B-pieces}
+\end{equation}
+Each outer piece vanishes to second order at its remote endpoint. Substitution gives matching values and first derivatives at $6/5$ and $12/7$. To verify the integrated response, substitute $t=1/s$ in Eq.~(\ref{B-Jb}). For a monomial $c_j t^j$ in $C$, a primitive of $t^{j+1}/(1+t)^3$ is
+\[
+ \sum_{m=0}^{j+1}\binom{j+1}{m}(-1)^{j+1-m}
+ \begin{cases}
+ (1+t)^{m-2}/(m-2)&m\ne2,\\
+ \log(1+t)&m=2 .
+ \end{cases}
+\]
+Apply it piecewise with the coefficients $c_j$. The rational contributions cancel. The result is
+\begin{align}
+ J=J_b&=\frac{305\log(11/5)-314\log(19/7)-156\log2+165\log3}{48},
+ \nonumber\\
+ 0.0016981191478&<J<0.0016981191479 .
+ \label{B-J}
+\end{align}
+
+\subsubsection{Bounding the two spatial derivatives together}\label{sec-B.4.1}
+
+Use $U=A/\gamma=(t+1)(tC''+2C')$ and $V=B/\gamma=-(t+1)(t^2 C''-3t C'+3C)/t^3$. On the three intervals, in order, they are
+\begin{equation}
+\begin{array}{c|cc}
+ &U&V\\ \hline
+ 1&(t+1)(6t^2-6t+1)/2&-(t+1)/(2t)\\
+ 2&-(t+1)(53t^2-78t+18)/24&13(t+1)/(24t)\\
+ 3&5(t+1)(3t^2-6t+2)/8&-5(t+1)/(8t).
+\end{array}
+ \label{B-UV}
+\end{equation}
+The sign of $U$ is successively positive, negative and positive, as the quadratic factors are positive on their respective pieces. The second derivatives of $|U|$ are $18t$, $(159t-25)/12$ and $15(3t-1)/4$. Also $|V|$ is convex on each piece. Consequently \emph{any} nonnegative combination of $|U|$ and $|V|$ is bounded by its endpoint values on each side of the seams. These six pairs are
+\begin{equation}
+\begin{array}{c|cc}
+ &(|U|,|V|)\ \text{at left}&(|U|,|V|)\ \text{at right}\\\hline
+1&(1,1)&(671/250,11/12)\\
+2&(33/500,143/144)&(6213/1372,247/288)\\
+3&(1235/1372,95/96)&(15/4,15/16).
+\end{array}
+ \label{B-ends}
+\end{equation}
+Keeping the two coordinates paired avoids combining their separate worst cases at different colors.
+
+\subsection{Uniform midpoint on the unit disk}\label{sec-B.5}
+
+Let $R=11/12$, $\theta=2^{-1/3}$, $M=40/[\pi R^5(1-\theta^2)]$. Prescribe a radial Laplacian
+\begin{equation}
+ W(r)=M\begin{cases}
+ r-(2\theta-1)R,&0\le r\le\theta R,\\
+ R-r,&\theta R\le r\le R,\\
+ 0,&r>R .
+ \end{cases}
+ \label{B-lap}
+\end{equation}
+The two pieces meet continuously. Define
+\begin{equation}
+ \chi'(r)=\frac1r\int_0^r v W(v)\,dv,\qquad
+ \chi(r)=-\int_r^R\chi'(v)\,dv \quad(0\le r\le R).
+ \label{B-radial}
+\end{equation}
+Take the limit at the origin and extend by zero outside. Direct integration gives $\int_0^R rW(r)\,dr=MR^3(1-2\theta^3)/6=0$. Thus $\chi'(R)=0$, and $\Delta\chi=W$ holds on the whole plane as a distribution. The radial $W$ is Lipschitz, so $\partial_2 W$ has an essentially bounded density. There are no seam or boundary atoms.
+
+On the inner interval $\chi'(r)=M[r^2/3-(2\theta-1)Rr/2]\le0$, using $\theta>3/4$. On the outer interval $\chi'(r)=-r^{-1}\int_r^R vW(v)\,dv\le0$. Therefore $\chi\ge0$. Since $\Delta|x|^2=4$, integration by parts gives
+\[
+ \int_{\mathbb R^2}\chi\,dx=\frac{\pi}{2}\int_0^R r^3 W(r)\,dr
+ =\frac{\pi MR^5}{40}(1-2\theta^5)=1 .
+\]
+The inner quadratic has minimum $-3M(2\theta-1)^2R^2/16$, and $|\chi'|$ decreases on the outer interval. Thus
+\begin{equation}
+ \pi\|v_s\|_\infty\le
+ \frac{40}{R^5(1-\theta^2)}
+ \left[ |V|+\frac3{16}(2\theta-1)^2R^2 |U|\right]<191 .
+ \label{B-Linfty}
+\end{equation}
+For the last inequality use $\theta<7938/10000$ and the six pairs in Eq.~(\ref{B-ends}). All bounds after this substitution are rational. For example the last endpoint gives less than $190.73$, and none of the other five exceeds $184.46$.
+
+Let $U_K=\pi^{-1}\mathbf1_K$. With $\epsilon=1/192$ the two conditional densities are $U_K\pm\epsilon v_s$. They have a common reserve of at least $U_K/192$. The support condition follows from $R+1/12=1$. The incident covariances equal $I_2/4$ and the throughput covariances are
+\begin{equation}
+ \frac14 I_2\mp\frac{2J}{192Z_0}
+ \begin{pmatrix}0&1\\1&0\end{pmatrix}.
+ \label{B-uniform}
+\end{equation}
+Both are centered at zero. Their separation in the cross term is $5.9504467658\ldots\times10^{-5}$. With the convention $e_\times=2\Sigma_{12}/{\rm tr}(\Sigma)$, the separation in $e_\times$ is four times as large. This is a shape difference for an explicit pair of sources.
+
+\subsection{A larger difference with a color-dependent midpoint}\label{sec-B.6}
+
+Keep the spectrum, shift, support and spectral function fixed. Only the conditional midpoint and spatial kernel change. Define $R_0=183/200$ and $C_0=32/(3\pi R_0^4)$. Use Eq.~(\ref{B-radial}) with $R_0$ and the step function
+\begin{equation}
+ W_0(r)=C_0
+ \begin{cases}
+ -3,&0\le r<R_0/2,\\
+ 1,&R_0/2<r<R_0,\\
+ 0,&r>R_0 .
+ \end{cases}
+ \label{B-W0}
+\end{equation}
+The integral of $rW_0$ vanishes. The resulting $\chi_0$ has integral $3\pi C_0R_0^4/32=1$ and its radial derivative is
+\[
+ \chi_0'(r)=
+ \begin{cases}
+ -3C_0 r/2,&0\le r<R_0/2,\\
+ C_0(r^2-R_0^2)/(2r),&R_0/2<r<R_0 .
+ \end{cases}
+\]
+The traces agree and $\chi_0$ is nonnegative. The first derivative is an ordinary function, while $\partial_2 W_0$ is a signed measure on two circles. The angular integral of $|\sin\varphi|$ is four. Consequently
+\begin{align}
+ \|\partial_2\chi_0\|_1
+ &=4\int_0^{R_0}r|\chi_0'(r)|\,dr=\frac{64}{9\pi R_0},\nonumber\\
+ \|\partial_2W_0\|_{\rm TV}
+ &=4(4C_0R_0/2+C_0R_0)=\frac{128}{\pi R_0^3}.
+ \label{B-jump}
+\end{align}
+Here total variation denotes the mass of the variation measure.
+
+Convolve $\chi_0$ with a nonnegative radial smooth probability bump of radius at most $1/1000$. This produces an ordinary smooth unit kernel $\chi$ and does not increase either norm in Eq.~(\ref{B-jump}). The support fits since $R_0+1/1000+1/12<1$. By Eq.~(\ref{B-ends}),
+\begin{equation}
+ \|v_s\|_1\le\frac{64}{9\pi R_0}|U|+\frac{128}{\pi R_0^3}|V|<59.5 .
+ \label{B-L1}
+\end{equation}
+Using $\pi>3.14159$ bounds all six endpoint values by $59.14$. Define
+\begin{equation}
+ f_s^\pm=\frac{|v_s|\pm v_s}{60}
+   +\left(1-\frac{\|v_s\|_1}{60}\right)U_K .
+ \label{B-new}
+\end{equation}
+Each has mass one and is bounded below by $U_K/120$ on the disk. The midpoint is even in the second coordinate. The two conditional families have identical fields and equal throughput-weighted means. Their cross-covariance difference is
+\[
+ \frac{4J}{60Z_0}=1.9041429650\ldots\times10^{-4}.
+\]
+Their common incident covariance need not equal $I_2/4$. This construction and Eq.~(\ref{B-chord}) give the bounds in \hyperref[st-M-Theorem-2]{Theorem~2} of the main text.
+
+\subsection{How tightly does a small bump constrain the original example?}\label{sec-B.7}
+
+For comparison retain Eq.~(\ref{B-setup}) but choose $x_0=2e_1/5$, spatial radius $R_b=1/4$ and a nonnegative smooth spectral density $\psi$ of unit integral supported in $(l_0,u_0)=(4/7,4/5)$. Set $b=(1+s)^3\psi$. Now $J_b=1$. Use a smooth even unit spatial bump $\chi$ in Eq.~(\ref{B-dipole}) and demand that $U_K\pm\epsilon v_s$ both be nonnegative. These assumptions fix a particular family. The following bounds do not apply to all pairs in Eq.~(\ref{B-dual}).
+
+\subsubsection{A first moment test}\label{sec-B.7.1}
+
+Put $y=x-c_s$. The pointwise inequality $\epsilon|v_s|\le1/\pi$ and the test $y_2$ give
+\[
+ \epsilon|b''(s)|\le \frac{\gamma(s)}{\pi}
+ \int_{|y|\le R_b}|y_2|\,dy=\frac{4R_b^3}{3\pi}\gamma(s).
+\]
+Since $b=b'=0$ at both ends of the interval, the absolute value of $b$ is at most $\|b''\|_\infty/2$ times the squared distance to the nearer endpoint. With $h=u_0-l_0$ this gives $\int |b|\le h^3\|b''\|_\infty/24$. The monotonicity of $\gamma$ and $J_b=1$ give
+\begin{equation}
+ \epsilon\le\frac{4R_b^3}{3\pi}
+ \frac{\gamma(l_0)h^3}{24(1+l_0)^3}
+ =\frac{343}{65884500\pi}.
+ \label{B-old}
+\end{equation}
+Thus the single-source magnitude $2\epsilon/Z_0$ is below $5.57460\times10^{-6}$. A necessary upper bound does not certify feasibility at that amplitude.
+
+\subsubsection{A cubic test that retains the Laplacian}\label{sec-B.7.2}
+
+Assume in addition $\chi\ge0$. Use $\phi(y)=y_2|y|^2$. Then $\partial_2\phi=|y|^2+2y_2^2$ and $\partial_2\Delta\phi=8$. Write $C_\chi=\int(|y|^2+2y_2^2)\chi\,dy\ge0$. Integration by parts now gives
+\begin{equation}
+ \epsilon|8B-C_\chi A|
+ \le \frac{4R_b^5}{5\pi}\gamma(s) .
+ \label{B-strong}
+\end{equation}
+The plus sign on $8B$ comes from the negative Laplacian in Eq.~(\ref{B-dipole}).
+
+Put $m=(l_0+u_0)/2=24/35$, $e=h/4=2/35$, $W_b=(s-m)^2-e^2$. The two spectral pairings are
+\[
+ \int W_b A=2\int b,\qquad
+ \int W_b B=\int(-s^2W_b''+sW_b')b=-2m\int sb .
+\]
+The two terms inside Eq.~(\ref{B-strong}) have the same sign after this pairing. Since $\int sb\ge l_0(1+l_0)^3$, we get
+\begin{equation}
+ \epsilon\le
+ \frac{4R_b^5}{5\pi}\,
+ \frac{\int_{l_0}^{u_0}|W_b|\gamma\,ds}{16m l_0(1+l_0)^3}.
+ \label{B-eps}
+\end{equation}
+For $c=m^2-e^2$ the function
+\[
+ F(s)=-(2m+c)\log s-c/s+(1+2m+c)\log(1+s)
+\]
+has derivative $W_b\gamma$. The integral in Eq.~(\ref{B-eps}) is $F(u_0)-F(l_0)-2[F(m+e)-F(m-e)]$. Substitution gives
+\[
+ \epsilon<1.018\times10^{-8},\qquad
+ |\Sigma_{12}^{\pm}|<3.424\times10^{-8}.
+\]
+These are single-source upper bounds for the localized family. In \hyperref[sec-B.5]{Secs.~B.5} and \hyperref[sec-B.6]{B.6} we changed the supporting radii and spectral function. Because $J_b$ also changed, only the final covariance separations can be compared directly.
+
+\subsection{Verification of numerical inequalities}\label{sec-B.8}
+
+The supplied script evaluates algebraic identities and rational enclosures. For a positive rational $z$ set $v=|(z-1)/(z+1)|$. The first $k=36$ terms of $2\sum_{j\ge0}v^{2j+1}/(2j+1)$ bound $|\log z|$ from below, with omitted tail at most $2v^{2k+1}/[(2k+1)(1-v^2)]$. Restore the sign of the logarithm before combining bounds. This avoids cancellation in Eq.~(\ref{B-J}). For $\pi$ the script uses alternating arctangent bounds in $16\arctan(1/5)-4\arctan(1/239)$. Rational bounds for square and cube roots are checked by powering. Convexity on each spectral piece and the one-sided endpoint values in Eq.~(\ref{B-ends}) control the entire interval. No finite sampling of a density is used to certify positivity.
+
+\FloatBarrier
+
+\section{Certified bounds, photon sampling and the extra port}\label{sec-C}
+
+We first sharpen the two bounds for an unmarked image. The subsequent calculations address two different observations, full-plane photon positions for the incident covariance and an additional port for the throughput-weighted covariance.
+
+\subsection{The quantity bounded and the two computations}\label{sec-C.1}
+
+In \hyperref[sec-C.1]{Secs.~C.1}--\hyperref[sec-C.5]{C.5} and the numerical example of \hyperref[sec-C.6]{Sec.~C.6}, $K$ is the closed unit disk, $1/2\le s\le1$, and
+\[
+ q=s^{-2},\quad \eta=\frac1{1+s},\quad d=\frac{s}{1+s}e_1,\quad
+ \gamma=q\eta,\quad Z_0=\int_{1/2}^1\gamma\,ds=1-\log(3/2).
+\]
+Write $d_1=s/(1+s)$. Among all pairs of conditional probability laws $f_s^\pm$ with identical ordinary Airy fields, $D_{12}$ is the largest absolute difference of the cross covariance with target $\tau=\eta/Z_0$. Because the displaced first and second moments agree after integration against $\gamma$, both target centroids agree and
+\begin{equation}
+ \delta\Sigma_{12}
+ =-\frac1{Z_0}\int_{1/2}^1\gamma(s)d_1(s)\,\delta\mathbb E_s X_2\,ds.
+ \label{C-objective}
+\end{equation}
+Here $\delta$ denotes the value under $+$ minus the value under $-$. \hyperref[sec-C.2]{Sections~C.2} and \hyperref[sec-C.3]{C.3} prove, respectively,
+\[
+ D_{12}>0.000282,\qquad D_{12}<0.000432.
+\]
+The constructions have different choices of origin. Only the observed equality matters for the upper bound. The lower bound also requires positivity at every color.
+
+We give exact rational checks in \texttt{positive\_pair.py} and \texttt{upper\_certificate.py} in the verification directory. Both use $0.59453489<Z_0<0.594535$. To check this, expand $\log(3/2)=2\sum_{j\ge0}5^{-2j-1}/(2j+1)$ through $j=9$ and bound the remaining sum by $2\cdot5^{-21}/[21(1-5^{-2})]$. Decimal constants in the inequalities below denote rationals.
+
+For clarity, the Bernstein basis on $[0,1]$ is $\mathcal B_i^n(z)=\binom ni z^i(1-z)^{n-i}$. Its elements are nonnegative and sum to one. We use
+\begin{equation}
+ z^k=\sum_{i=k}^n\frac{\binom ik}{\binom nk}\mathcal B_i^n(z),\qquad
+ \mathcal B_i^n\mathcal B_j^m=\frac{\binom ni\binom mj}{\binom{n+m}{i+j}}\mathcal B_{i+j}^{n+m}.
+ \label{C-bern}
+\end{equation}
+After an affine change of interval these formulas give rational enclosures over the entire interval. The verification needs no optimization software.
+
+\subsection{A positive pair supported in every translated disk}\label{sec-C.2}
+
+\subsubsection{A spatial dipole with controlled Laplacian}\label{sec-C.2.1}
+
+Set $x_0=(5/12)e_1$, $c_s=x_0-d(s)$, so $|c_s|\le1/12$. Identify the plane with $\mathbb C$. Write $y$ for the second coordinate. We first construct a compactly supported real function $\phi$, odd in $y$ and even in the first coordinate, satisfying
+\begin{equation}
+ \int y\phi=-1,\qquad
+ \|\phi\|_1<2.161,\qquad \|\Delta\phi\|_{\rm TV}<38.008 .
+ \label{C-norms}
+\end{equation}
+The last norm initially applies to a finite measure. All translates of the support by $c_s$ must fit inside the disk, with room for averaging over a small ball.
+
+Let $a=27/50$, $\epsilon=1/5000$, and
+\[
+ g(z)=\frac{9415z+325z^3+78z^5+34z^7+19z^9+12z^{11}}{10000}
+       =\sum_j g_jz^j.
+\]
+Put $\Omega=i g(\mathbb D)$ and $p=g(a)$, where $\mathbb D$ is the open unit disk. Since $g_1>\sum_{j>1}j|g_j|$, $\Re g'>0$ on the closed disk. Integrating along line segments proves injectivity. The boundary is smooth and the image has both reflection symmetries. For fixed imaginary part in the preimage, $\Re g(z)$ increases strictly with $\Re z$ and is zero at $\Re z=0$. This gives the sign of $y=\Re g(z)$.
+
+For the support check put $t=\sin\theta$. On $|z|=1$, $\sin(j\theta)=(-1)^{(j-1)/2}T_j(t)$ for odd $j$ and $\cos(m\theta)=(-1)^{m/2}T_m(t)$ for even $m$, with $T_j$ the Chebyshev polynomial. Thus one of the two squared margins $(1-\epsilon)^2-|ig(e^{i\theta})\pm1/12|^2$ is
+\[
+ (1-\epsilon)^2-\frac1{144}
+ -\frac16\sum_j g_j(-1)^{(j-1)/2}T_j(t)
+ -\sum_{j,k}g_jg_k(-1)^{|j-k|/2}T_{|j-k|}(t).
+\]
+The other follows by $t\mapsto-t$. Divide $[-1,1]$ into 32 equal parts. Conversion by Eq.~(\ref{C-bern}) to degree 11 on each part gives a smallest coefficient greater than $0.0000457$. The maximum modulus principle and convexity in the translation imply $\overline\Omega+c_s$ lies within radius $1-\epsilon$ for every $s$.
+
+Let $\omega_\pm$ be the images under $z\mapsto ig(z)$ of the boundary probability measures
+\[
+ \frac{1-a^2}{|e^{i\theta}\mp a|^2}\frac{d\theta}{2\pi}.
+\]
+Let $G_\pm$ be the Dirichlet Green functions on $\Omega$ with $\Delta G_\pm=\delta_{\pm ip}$ and zero boundary values, extended by zero. Equivalently at $ig(z)$ they equal $(2\pi)^{-1}\log|(z\mp a)/(1\mp az)|$. Green's identity gives, for $\phi=C(G_+-G_-)$,
+\begin{equation}
+ \Delta\phi=C(\delta_{ip}-\delta_{-ip}-\omega_++\omega_-).
+ \label{C-green}
+\end{equation}
+Indeed the outward flux of each interior Green function is its harmonic measure. The explicit formula, or the maximum principle on the upper half of $\Omega$, gives $\phi<0$ there for $C>0$. The logarithmic singularities are integrable.
+
+Write $Y=\Re g(e^{i\theta})$ and use $\mathbb E_a$ for averaging with the Poisson law at $a$. The harmonic averages of $e^{im\theta}$ are $a^{|m|}$, hence
+\[
+ H=\mathbb E_a[Y|g|^2]=\sum_{i,j,k}g_i g_j g_k a^{|i+j-k|},\qquad
+ C=\frac4{H-p^3}>0 .
+\]
+Numerically $p\simeq0.51394004$ and $C\simeq11.65530223$. Testing Eq.~(\ref{C-green}) on $y|x|^2$ and using $\Delta(y|x|^2)=8y$ gives $\int y\phi=C(p^3-H)/4=-1$. Tests can be cut off outside the support. Integrating the absolute Poisson density difference on the two semicircles gives
+\[
+ \|\Delta\phi\|_{\rm TV}=C(2+8\arctan a/\pi)<38.008 .
+\]
+For example, the mass of $\omega_+$ on $y>0$ is $1/2+2\arctan(a)/\pi$. For an upper bound use the first 21 terms of the alternating series for $\arctan a$ and a lower bound for $\pi=16\arctan(1/5)-4\arctan(1/239)$ from 12 and 5 terms, respectively.
+
+Testing on $y|y|/2$, whose weak Laplacian is $\operatorname{sgn}y$, and using the sign of $\phi$ yields
+\[
+ \|\phi\|_1=C(\mathbb E_a[Y|Y|]-p^2).
+\]
+The test follows by smoothing since the second derivatives are bounded and $\phi$ is integrable. On the upper semicircle in the image, $\omega_+-\omega_-$ is nonnegative. Pair reflected points there. Applying $Y^2\le(tY+Y^3/t)/2$ for $Y\ge0$ to the resulting integral bounds the signed expectation by $(t\mathbb E_a Y+\mathbb E_a Y^3/t)/2$. Since $4Y^3=\Re(g^3)+3Y|g|^2$, we have $\mathbb E_a Y^3=(p^3+3H)/4=p^3+3/C$. Taking $t=7/8$ gives
+\begin{equation}
+ \|\phi\|_1\le C\left(\frac{tp+(p^3+3/C)/t}{2}-p^2\right)<2.161 .
+\end{equation}
+Finally convolve $\phi$ with uniform probability on the radius-$\epsilon$ disk and call the resulting function $\psi$. Its Laplacian is now an integrable density. The bounds in Eq.~(\ref{C-norms}) persist by convolution. Symmetry and the centered convolution preserve $\int y\psi=-1$ and the zero mass. The support check above applies to every $\psi(\cdot-c_s)$.
+
+\subsubsection{A clamped spectral function}\label{sec-C.2.2}
+
+Let $b$ be piecewise of degree six on the intervals with endpoints
+$1/2,117/200,83/100,1$. In increasing Bernstein order the coefficients multiplied by $10^9$ are
+\[
+\begin{array}{rrrrrrr}
+0&0&55037&146314&262184&394369&537050\\
+537050&948307&973792&869313&700963&510091&314140\\
+314140&178174&92521&40602&11985&0&0
+\end{array}
+\]
+on the three intervals, respectively. Consecutive differences times six divided by interval length are the derivative coefficients. They verify matching of $b,b'$ at each internal knot and zero boundary traces at both ends. In particular the weak second derivative has no point masses. On each piece define
+\begin{align}
+ U&=s^2(1+s)b'',\qquad
+ V=-s^2(1+s)(s^2 b''+5sb'+3b),\nonumber\\
+ v_s(x)&=U(s)\psi(x-c_s)-V(s)\Delta\psi(x-c_s).
+ \label{C-source}
+\end{align}
+At an interior knot use either one-sided value. Write $u_i,v_i$ for the degree-nine Bernstein coefficients of $U,V$ on a piece using Eq.~(\ref{C-bern}). Elevate lower degrees by multiplication by the constant 1. The maxima of $2.161|u_i|+38.008|v_i|$ on the successive coefficient lists are below
+\[
+ 0.999546,\qquad 0.999803,\qquad 0.999500 .
+\]
+Consequently $\|v_s\|_1<1$ on the whole band. Since $\int v_s=0$, with $u_K$ uniform on the unit disk the densities
+\begin{equation}
+ f_s^\pm=|v_s|\pm v_s+(1-\|v_s\|_1)u_K
+ \label{C-pair}
+\end{equation}
+are strictly positive almost everywhere in $K$ and normalized at each $s$.
+
+In the image the shift cancels the $s$-dependent part of $c_s$, leaving the common phase $\exp(-ik\cdot x_0)$. After factoring out this phase and $\widehat\psi(k)$, the remaining integral is
+\[
+ \int P(s|k|)\{b''-|k|^2(s^2 b''+5sb'+3b)\}\,ds=0 .
+\]
+This follows from the clipped Airy identity in \hyperref[sec-4]{Sec.~4} of the main text. The matching derivatives justify the integrations by parts on the three pieces. Thus Eq.~(\ref{C-pair}) gives a common image at every translation.
+
+The $y$ moment of the Laplacian term vanishes. Hence $\delta\mathbb E_s X_2=-2U(s)$ and Eq.~(\ref{C-objective}) gives
+\[
+ \delta\Sigma_{12}=\frac2{Z_0}\int d_1 b''\,ds=-\frac4{Z_0}J_b,\qquad
+ J_b=\int_{1/2}^1\frac{b(s)}{(1+s)^3}\,ds .
+\]
+On a piece $[l,h]$ bound $(1+s)^{-3}$ from below by
+$\sum_{k=0}^{9}\binom{k+2}2(h-s)^k/(1+h)^{k+3}$. All omitted terms are nonnegative and so is $b$. Multiply by Eq.~(\ref{C-bern}) and integrate using $\int_0^1\mathcal B_i^n=1/(n+1)$. The resulting rational sum exceeds $0.000041939578$. With the upper bound on $Z_0$ this gives $|\delta\Sigma_{12}|>0.00028216$, proving the lower inequality.
+
+\subsection{An upper bound on the continuous source domain}\label{sec-C.3}
+
+\subsubsection{Additional moments that agree}\label{sec-C.3.1}
+
+For this bound take $x_c=41/100$ and set $Z=X+(d_1-x_c)e_1$, $r=|Z|$, $y=X_2$. Image equality holds after translation by $-x_c e_1$. Take its angular sine coefficient at frequency $\xi>0$. Indeed the average over directions $e=(\cos\theta,\sin\theta)$ of $\sin\theta\,e^{-i\xi e\cdot Z}$ equals $-i(y/r)J_1(\xi r)$, by differentiating the angular representation of $J_0$. Divide out $-i\xi/2$. The expression whose difference vanishes is
+\[
+ \int\gamma(s)\mathbb E_s\left[
+ y\,P(s\xi)\frac{2J_1(\xi r)}{\xi r}\right]ds .
+\]
+At $r=0$ the Bessel ratio is defined by continuity. For small positive $\xi$ use
+\[
+ P(s\xi)=1-\frac4\pi\sum_{j\ge0} g_j^*(s\xi)^{2j+1},
+ \qquad g_j^*=\frac{(-1)^j\binom{1/2}{j}}{2j+1}.
+\]
+The superscript distinguishes these constants from the map in \hyperref[sec-C.2]{Sec.~C.2}. Both series converge uniformly on the compact source domain in a sufficiently small frequency interval. By the even and odd coefficients, for each $n\ge0$ the integrated moments of $y r^{2n}$ and $y T_n^*(s,r)$ against $\gamma$ agree, where
+\begin{equation}
+ T_n^*(s,r)=\sum_{j+k=n}
+ g_j^* s^{2j+1}\frac{(-1)^k r^{2k}}{4^k k!(k+1)!}.
+ \label{C-rows}
+\end{equation}
+The even coefficient of $yr^{2n}$ is nonzero. All terms use bounded moments of the source before diffraction.
+
+Let $L(s,r)=\sum_{n=0}^{10}(A_n r^{2n}+B_n T_n^*)$. The integers in Table~\ref{C-coef} specify one such function. Subtract the agreeing $yL$ moment from Eq.~(\ref{C-objective}), then bound the difference of the two conditional means by twice the largest absolute value. With
+\[
+ F(s,r)=r\{s-(1+s)L(s,r)\},\qquad w(s)=\frac1{s^2(1+s)^2},
+\]
+we have
+\begin{equation}
+ D_{12}\le \frac2{Z_0}\int_{1/2}^1
+ w(s)\max_{X\in K}\left|\frac{y}{r}F(s,r)\right|ds .
+ \label{C-envelope}
+\end{equation}
+The product at $r=0$ is zero. The large signed coefficients cancel, so we retain exact integers and rational denominators.
+
+\begin{table}[htbp]
+\centering
+\caption{Integers defining the two rows in the upper bound.}
+\label{C-coef}
+\begin{tabular}{rrr}
+\hline
+$n$ & $10^9 A_n$ & $10^9 B_n$\\
+\hline
+0 & 34509002 & 648694931\\
+1 & 53603380 & 1070198710\\
+2 & 16620904 & 5125739353\\
+3 & $-330651631$ & 38646372074\\
+4 & 1994440478 & 243957708197\\
+5 & $-6951239973$ & $-6836463283980$\\
+6 & 14913512641 & 34542195853844\\
+7 & $-19892740234$ & $-80118204603589$\\
+8 & 16032523465 & 97834076675473\\
+9 & $-7135170604$ & $-61213245887526$\\
+10 & 1344620304 & 15507398752934\\
+\hline
+\end{tabular}
+\end{table}
+
+\subsubsection{Restricting the direction on the outer arcs}\label{sec-C.3.2}
+
+Divide $[1/2,1]$ into 144 equal intervals. On one such interval $[l,h]$ put
+$H=\max_{s=l,h}|d_1(s)-x_c|$. Monotonicity bounds $t=|d_1(s)-x_c|\le H$ and $r\le1+H$. For $r\le1$ use $|y/r|\le1$. For $r>1$ there is no feasible point at $t=0$. Otherwise $|X|\le1$ implies
+\[
+ |Z_1|\ge\frac{r^2-1+t^2}{2t}.
+\]
+The right side over $0<t\le H$ is minimized at $\min(\sqrt{r^2-1},H)$. Hence $|y/r|\le M(r)$ with
+\begin{equation}
+ M^2(r)=
+ \begin{cases}
+  r^{-2},&1\le r\le\sqrt{1+H^2},\\[2pt]
+  1-\left(\dfrac{r^2-1+H^2}{2rH}\right)^2,&\sqrt{1+H^2}\le r\le1+H .
+ \end{cases}
+ \label{C-direction}
+\end{equation}
+The two branches match and decrease, since $H<1$. For each spectral interval divide $[0,1]$ into 24 equal radial parts and $[1,1+H]$ into 48 equal parts. On an outer part use the value of $M$ at the left endpoint rounded upward on the $10^{-8}$ lattice. Specifically take the smaller of 1 and $(1+\lfloor\sqrt{\lfloor 10^{16}M^2\rfloor}\rfloor)/10^8$. On inner parts take 1.
+
+\subsubsection{Integrating the polynomial enclosure}\label{sec-C.3.3}
+
+On each resulting rectangle substitute local unit coordinates and convert $F$ to Bernstein degrees $(D,E)=(22,21)$ by Eq.~(\ref{C-bern}). Write its coefficients as $F_{ij}^{(b)}$ with $b$ indexing radial parts, and $m_b$ for the preceding directional bound. For this spectral interval set
+\[
+ M_i=\max_{b,j}m_b|F_{ij}^{(b)}| .
+\]
+By positivity and partition of unity in the radial variable the maximum in Eq.~(\ref{C-envelope}) is bounded by $\sum_i M_i\mathcal B_i^D((s-l)/(h-l))$. Since $w$ is convex (its logarithm is convex), its secant is an upper bound. The contribution before the factor $2/Z_0$ is thus no greater than
+\begin{equation}
+ \frac{h-l}{(D+1)(D+2)}
+ \sum_{i=0}^D M_i\{(D+1-i)w(l)+(i+1)w(h)\}.
+ \label{C-cell}
+\end{equation}
+This follows by integrating each basis element times the linear secant. The implementation shares end coefficients of adjacent radial intervals, keeping the larger directional factor. Summing Eq.~(\ref{C-cell}) over the 144 intervals and multiplying by $2/0.59453489$ gives approximately $0.00043103849$. The final rational comparison is strictly below $0.000432$. This completes the upper bound for every allowed conditional distribution.
+
+\subsection{Propagation checks for three different source pairs}\label{sec-C.4}
+
+The two elementary pairs are those in \hyperref[sec-B]{Appendix~B}, with scales $1/192$ and $1/60$. The pair in Eq.~(\ref{C-pair}) uses its own spectral test and scale. We use unit squares throughout this section. The propagation for the uniform-midpoint pair in the article samples $97\times97$ centers in $x_0+[-12,12]^2$ at spacing $1/4$. Fourier integration includes the multiplier $\operatorname{sinc}(k_1/2)\operatorname{sinc}(k_2/2)$ with $\operatorname{sinc} z=\sin(z)/z$. We integrate the spatial derivatives separately and split the spectral integral at the Airy cutoff. The peak probability is 0.02543. The largest difference of separately assembled probabilities is $3.47\times10^{-18}$. Computing the signed difference before adding the common component gives $3.94\times10^{-19}$ as an upper numerical estimate of the residual.
+
+A second calculation integrates the nonnegative sources and the Airy intensity in position space at 31 centers per elementary pair. The largest absolute ordinary differences were $6.94\times10^{-18}$ and $5.56\times10^{-17}$ for the uniform and varying midpoints. In the uniform case the ordinary and marked readings at the overlapping test sites agree with the Fourier calculation within $2.19\times10^{-16}$. A mark is assigned to each hit with probability $h(s)=1/s-1$. These quadratures check the implementation. The zero fields follow from the adjoint identity.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=.99\linewidth]{green.pdf}
+\caption{Pair giving the stronger lower bound. (a) Image of the unit disk under $ig$, the two poles, and the two limiting support circles before translation. (b,c) Ordinary and marked differences in unit-square probability on $x_0+[-6,6]^2$. The annotation in (b) uses the unscaled probability. The two images have the same color limits.}
+\label{C-greenfig}
+\end{figure}
+
+For the pair in \hyperref[sec-C.2]{Sec.~C.2} we compute the Fourier transform of $\Delta\phi$ from the two atoms and the Poisson boundary integrals in Eq.~(\ref{C-green}). Divide by $-|k|^2$ off the origin, canceling the linear terms of the sine expansion analytically, then multiply by $2J_1(\epsilon |k|)/(\epsilon |k|)$ for the spatial average. We integrate the polynomial combination in Eq.~(\ref{C-source}) directly against the clipped transfer with and without the mark. The finer run uses 320 boundary points, 56 radial frequency nodes per piece, 38 spectral nodes per piece and 36 directions per quadrant. We split at the knots and cutoffs. On $49\times49$ positions at spacing $1/4$ the maximum ordinary residual is $6.32\times10^{-20}$ or less, and the peak absolute marked difference is $7.05\times10^{-5}$ (Fig.~\ref{C-greenfig}). Integrating $b$ gives a signed covariance difference of approximately $-0.000282167317$. The ordinary residual is reported solely as a numerical check.
+
+\subsection{Estimating a recoverable target from full-plane coordinates}\label{sec-C.5}
+
+\subsubsection{A specified synthetic source}\label{sec-C.5.1}
+
+We use two archival $141\times141$ XDF cutouts in filters F606W and F814W \cite{xdf}. The two weight maps are positive on the cutouts. For each image, subtract its median beyond radius 62 pixels, apply a Gaussian of standard deviation 0.75 pixel, subtract half the original median absolute deviation in that outer region, set negative entries to zero and discard points beyond radius 60. Normalize each map separately to obtain probability arrays $I_1,I_2$. Divide centered pixel coordinates by 60 and take row number increasing in the positive second direction. These choices define the signs and spatial units of the simulation.
+
+For $t=1/s$ uniform on $[1,2]$ let the conditional source be $(t-1)I_1+(2-t)I_2$. The incident distribution is their average. Its cross covariance is $-0.05481718749$ to the stated precision. No intrinsic galaxy covariance is inferred from the archival data. The source, the readout and the target differ from the hidden-pair calculations of \hyperref[sec-C.4]{Sec.~C.4}.
+
+\subsubsection{Extrapolation at the origin}\label{sec-C.5.2}
+
+Let $J$ indicate throughput survival, $W$ the continuous position on the focal plane when $J=1$, and set all terms multiplied by $J$ to zero on loss. For a unit vector $v$ let $Z=X+d(s)$ in the original instrument coordinates, and define
+\[
+ M_j^{(p)}=\int\gamma s^j\mathbb E_s[(v\cdot Z)^p]\,ds,\qquad
+ \Gamma_j=\int\gamma s^j\,ds,\qquad c_0=4/\pi .
+\]
+For $r>0$ put $C_v(r)=\mathbb E[J\cos(rv\cdot W)]$ and $S_v(r)=\mathbb E[J\sin(rv\cdot W)]$. Expanding $P(sr)$ from the right gives
+\begin{align}
+ A_v(r)&=S_v(r)/r=M_0^{(1)}-c_0 r M_1^{(1)}+O(r^2),\nonumber\\
+ B_v(r)&=2\{\Gamma_0-c_0 r\Gamma_1-C_v(r)\}/r^2\nonumber\\
+ &=M_0^{(2)}-c_0r(M_1^{(2)}+\Gamma_3/3)+O(r^2).
+ \label{C-extrapolate}
+\end{align}
+At $m$ equally spaced positive nodes from $r_{\max}/4$ to $r_{\max}$, extrapolate each corrected average with its polynomial interpolant of degree $m-1$. Use its value at zero and right derivative to estimate the four moments in Eq.~(\ref{C-extrapolate}). Because $q=(1+s)\gamma$ and $(1+s)d_1=s$, the directional incident moments are
+\begin{align}
+ \mathbb E[v\cdot X]&=M_0^{(1)}+M_1^{(1)}-v_1\Gamma_1,\nonumber\\
+ \mathbb E[(v\cdot X)^2]&=M_0^{(2)}+M_1^{(2)}-2v_1 M_1^{(1)}
+                 +v_1^2\int \frac{\gamma s^2}{1+s}\,ds .
+ \label{C-incident}
+\end{align}
+Take half the difference of the second moments along $(1,\pm1)/\sqrt2$ for the raw cross term $R$. The two axes supply the mean coordinates $m_x,m_y$.
+
+The estimator is $\widehat R-\widehat m_x\widehat m_y$ with three independent groups of $n/3$ incident photons. If $V_R,V_x,V_y$ are the group variances, its variance is
+\[
+ V_R+V_xV_y+V_x(\mathbb E\widehat m_y)^2+V_y(\mathbb E\widehat m_x)^2 .
+\]
+For a group write the single-trial score as the real part of $J\sum_i z_i e^{ik_i\cdot W}$ plus a known constant. With $\Phi(k)=\mathbb E[J e^{ik\cdot W}]$ the second moment before the constant is
+\[
+ \frac12\Re\sum_{i,j}\{z_i z_j\Phi(k_i+k_j)
+             +z_i\overline{z_j}\Phi(k_i-k_j)\}.
+\]
+This retains all within-group correlations. Compute $\Phi$ by spectral quadrature against $P(|k|/t)$ and the shifted templates. The error curves in the article combine this variance with squared bias for the fixed nodes.
+
+\subsubsection{Uncropped photon sampling and repetition}\label{sec-C.5.3}
+
+After drawing $t$, transmit with probability $t/(1+t)$, draw a template point, add $e_1/(1+t)$, then add a uniform direction with Airy radius $2s u$. The density of $u$ is $2J_1(u)^2/u$ with distribution function $1-J_0(u)^2-J_1(u)^2$. For rejection sampling take the proposal density $u/4$ below 2 and $1/u^2$ above it. Twice the proposal dominates the desired density. Below 2 use $|J_1(u)|\le u/2$. Above 2 put $v=\sqrt u J_1(u)$ and $b=1-3/(4u^2)$. Then $v''+bv=0$, so $v^2+(v')^2/b$ decreases, with value below 0.69 at 2. This permits sampling the entire tail. Losses contribute zero to the trigonometric scores and count in the incident denominator.
+
+We used NumPy's default PCG64 generator with seed 20263425. A total of 6000 independent replicates of 30,000 incident photons gave 107,019,212 transmissions out of 180,000,000 trials. The largest absolute discrepancy between the empirical radial distribution and its formula at nine radii was $4.35\times10^{-5}$. Pooling consecutive blocks of 10 or 100 replicates before multiplying the means gives 600 or 60 replicates at the two larger budgets. All frequency choices share the photon draws. The three budgets also reuse them.
+
+\begin{table}[htbp]
+\centering
+\caption{Incident cross covariance with $r_{\max}=0.9$ and three million incident photons per replicate. The last column is the sample standard deviation of squared errors divided by $\sqrt{60}$.}
+\label{C-mse}
+\begin{tabular}{rrrrr}
+\hline
+Nodes & Calculated bias & Calculated RMSE & Simulated RMSE & SE of MSE\\
+\hline
+2 & $0.003150$ & 0.01560 & 0.01659 & $4.69\times10^{-5}$\\
+3 & $-0.000189$ & 0.04309 & 0.04265 & $3.21\times10^{-4}$\\
+4 & $0.000748$ & 0.11294 & 0.11220 & $2.12\times10^{-3}$\\
+\hline
+\end{tabular}
+\end{table}
+Table~\ref{C-mse} concerns one template pair and one frequency range. The calculation imposes neither a detector crop nor rounding to pixel centers on the focal plane. It does not assert that the same variance is available from the translated-square experiment.
+
+\subsection{Recovering a covariance with one additional hit type}\label{sec-C.6}
+
+\subsubsection{What the marked field measures}\label{sec-C.6.1}
+
+We give the argument first for a general one-axis displacement in the model of the main article. Rotate coordinates and remove a known constant translation to write $Z=X+d_1(s)e_1$. Let $w(s)=q(s)\eta(s)/Z_0$, with $Z_0=\int q\eta>0$, and use $\mathbb E_w$ and $\operatorname{Cov}_w$ for the corresponding joint law. The target is the covariance of $X$ under $w$. Assume identical registered optics at the two ports. At scale $s$ an independent Bernoulli variable $H$ of mean $h(s)$ assigns the port. Only hits carry this label. One can equivalently draw $H$ after a hit. The ordinary field is the sum of the two hit fields.
+
+For a direction $v$ the Fourier transform of the marked image, after accounting for the square, contains $\gamma h$ in place of $\gamma=q\eta$. Averaging its two analytic continuations at zero cancels the odd part of the disk transfer. The result is
+\[
+ U_{h,v}(t)=Z_0\mathbb E_w[H\exp(-itv\cdot Z)] .
+\]
+Thus $U_{h,v}(0)/Z_0$ and $iU'_{h,v}(0)/Z_0$ give $\mathbb E_w H$ and $\mathbb E_w[H(v\cdot Z)]$. These are unconditioned marked moments under the transmitted law. Dividing the second by a hit probability for one window would give a different quantity. Bounded measurable routing suffices for the continuation near zero, since the integrand is analytic in $t$ there with uniform bounds on the compact source domain.
+
+If $d_1=A+Bs+R h$ for constants $A,B$ and $R>0$, conditional independence gives
+\begin{align}
+ c&=\operatorname{Cov}_w(Z,d_1)
+   =B\operatorname{Cov}_w(Z,s)+R\operatorname{Cov}_w(Z,H),\nonumber\\
+ \Sigma_{\eta/Z_0}&=\operatorname{Cov}_w(Z)-ce_1^T-e_1c^T+
+                       \operatorname{Var}_w(d_1)e_1e_1^T .
+ \label{C-markedmatrix}
+\end{align}
+The ordinary field gives the first two moments of $Z$ and the first moment weighted by $s$ via the Airy expansion. The known spectrum and calibration give the remaining scalar moments of $s$ and $d_1$. In particular, a measured marked first moment suffices without ever evaluating a focal-plane second moment.
+
+For any continuous nonaffine $d_1$, fix $B$, take $A=\min_s(d_1(s)-Bs)$, $R=\max_s(d_1(s)-Bs)-A$, and let $h=(d_1-A-Bs)/R$. This defines a valid continuous response. \hyperref[st-M-Theorem-1]{Theorem~1} of the main article rules out the unmarked experiment for this target, so one additional hit type suffices and is necessary in this model. For an affine displacement the ordinary data already suffice. The conclusion concerns the throughput-weighted covariance and a single known displacement axis.
+
+\subsubsection{Why use the endpoint line?}\label{sec-C.6.2}
+
+Return to the fixed instrument. The function $d_1=s/(1+s)$ is concave. The residual from its endpoint chord satisfies
+\[
+ r(s)=d_1(s)-\tfrac16-\tfrac{s}{3}=\frac{(1-s)(2s-1)}{6(1+s)},
+ \qquad 0\le r(s)\le R=\tfrac76-\tfrac2{\sqrt3}.
+\]
+The maximum is at $s=\sqrt3-1$. For any affine $\ell$, subtract the linear interpolation of the endpoint values of $d_1-\ell$ from $d_1-\ell$. This always gives $r$. The interpolation lies between the extreme values of $d_1-\ell$. At the maximizer of $r$ the difference cannot exceed the range of $d_1-\ell$, so
+\[
+ \max_s(d_1-\ell)-\min_s(d_1-\ell)\ \ge\ \max_s r(s)=R .
+\]
+The endpoint chord attains equality. Consequently it minimizes the residual amplitude among decompositions $d_1=A+Bs+R h$, $0\le h\le1$. This criterion differs from the weighted integral minimized by the line in \hyperref[sec-B.2]{Sec.~B.2}. It makes no optimality claim for photon noise or for other uses of a marked field.
+
+Suppose $\|\widetilde h-h\|_\infty\le\epsilon$ and replace the marked moments in Eq.~(\ref{C-markedmatrix}) by those measured at the actual response $\widetilde h$. Use the measured port mass in centering. For the cross covariance the resulting absolute error is
+\begin{equation}
+ R|\operatorname{Cov}_w(Z_2,\widetilde h-h)|
+ \le R\sqrt{\operatorname{Var}_w(Z_2)}\,\epsilon\le R\epsilon .
+ \label{C-markerror}
+\end{equation}
+The first inequality is Cauchy--Schwarz, the second uses $Z_2=X_2\in[-1,1]$. At $\epsilon=0.01$ this upper bound is $0.0001196613$ rounded. In the unmarked experiment two compatible values differ by more than $0.000282$, so any rule has worst-case absolute error greater than $0.000141$. This compares an achievable upper bound with a lower bound for the same scalar loss. The calibration budget excludes port-dependent blur, registration error and changes in total throughput.
+
+\subsubsection{Check on a pair of positive densities}\label{sec-C.6.3}
+
+For the uniform-midpoint pair of \hyperref[sec-B.5]{Sec.~B.5}, take differences in the order $+$ minus $-$. Write $b$ for the spectral function there and $J$ for its integral against $(1+s)^{-3}$. The conditional vertical centroid difference is $-2b''/(192\gamma)$. The ordinary field fixes both $\mathbb E_w Z_2$ and $\mathbb E_w[sZ_2]$ and $H$ has the same mass for both sources. Hence
+\begin{align*}
+ \delta\Sigma_{12}&=-4J/(192Z_0)\simeq-5.95045\times10^{-5},\\
+ \delta\mathbb E_w[HZ_2]&=-\frac{2}{192Z_0}\int h(s)b''(s)\,ds
+                       \simeq 0.004972742 .
+\end{align*}
+Multiplication of the second line by $-R$ reproduces the first. In a separate propagation calculation along the 49 centers $(5/12,j/4)$, $-24\le j\le24$, the maximum absolute difference in marked unit-square probability per incident photon is $3.812\times10^{-5}$ for $r/R$ and $1.513\times10^{-5}$ for $1/s-1$. These values describe one pair and one sampling line.
+
+The scripts \texttt{verification/mark\_identity.py} and \texttt{verification/new/airy\_mark.py} check the algebra and recompute the moments and the signed Fourier integrals. The latter integrates the two radial contributions separately and splits the spectral quadrature at each knot and cutoff. The analytic argument in \hyperref[sec-C.6.1]{Sec.~C.6.1} establishes recovery for all admissible conditional laws.
+
+\FloatBarrier
+
+\begin{backmatter}
+\bmsection{Funding} Pending author confirmation.
+\bmsection{Disclosures} Pending author confirmation.
+\bmsection{Data availability} The review archive includes exact bound checks, simulated readings, moment estimates and figure code. The morphology templates derive from archival HST images \cite{xdf}.
+\bmsection{Draft provenance} OpenAI Codex (GPT-6) prepared this internal draft from the project notes and assisted with derivations, computations, code and figures. ImageGen assisted with composition sketches for Fig.~\ref{mechanism}. Its final artwork was redrawn as editable SVG with computed intensity contours. Independent human review is pending.
+\end{backmatter}
+
+\begin{thebibliography}{99}
+\bibitem{voi} L. M. Voigt, S. L. Bridle, A. Amara, et al., \href{https://doi.org/10.1111/j.1365-2966.2011.20395.x}{``The impact of galaxy colour gradients on cosmic shear measurement,''} Mon. Not. R. Astron. Soc. \textbf{421}, 1385--1398 (2012).
+\bibitem{sem} E. Semboloni, H. Hoekstra, Z. Huang, et al., \href{https://doi.org/10.1093/mnras/stt602}{``On the shear estimation bias induced by the spatial variation of colour across galaxy profiles,''} Mon. Not. R. Astron. Soc. \textbf{432}, 2385--2401 (2013).
+\bibitem{kam} S. Kamath, J. E. Meyers, and P. R. Burchat, \href{https://doi.org/10.3847/1538-4357/ab54cb}{``Shear measurement bias due to spatially varying spectral energy distributions in galaxies,''} Astrophys. J. \textbf{888}, 23 (2020).
+\bibitem{mey} J. E. Meyers and P. R. Burchat, \href{https://doi.org/10.1088/0004-637X/807/2/182}{``Impact of atmospheric chromatic effects on weak lensing measurements,''} Astrophys. J. \textbf{807}, 182 (2015).
+\bibitem{lee} M. A. Lee, T. Budav\'ari, I. S. Sullivan, and A. J. Connolly, \href{https://doi.org/10.3847/1538-3881/ab139f}{``Sub-band image reconstruction using differential chromatic refraction,''} Astron. J. \textbf{157}, 182 (2019).
+\bibitem{ts} M. Tsang, \href{https://doi.org/10.1103/PhysRevResearch.1.033006}{``Semiparametric estimation for incoherent optical imaging,''} Phys. Rev. Research \textbf{1}, 033006 (2019).
+\bibitem{sub} M. Subbarao, \href{https://doi.org/10.1364/AO.29.000554}{``Optical transfer function of a diffraction-limited system for polychromatic illumination,''} Appl. Opt. \textbf{29}, 554--558 (1990).
+\bibitem{le} D. Le, N. Bariletto, A. Rinaldo, and N. Ho, \href{https://arxiv.org/abs/2608.08597v1}{``Partial differential equation barriers to identifiability in infinite mixture models,''} arXiv:2608.08597v1 (2026).
+\bibitem{xdf} G. D. Illingworth, D. Magee, P. A. Oesch, et al., \href{https://doi.org/10.1088/0067-0049/209/1/6}{\textquotedblleft The HST eXtreme Deep Field (XDF): combining all ACS and WFC3/IR data on the HUDF region into the deepest field ever,\textquotedblright} Astrophys. J. Suppl. Ser. \textbf{209}, 6 (2013). \href{https://archive.stsci.edu/prepds/xdf/}{XDF archive, STScI}.
+\bibitem{pw} Y. Polyanskiy and Y. Wu, \href{https://doi.org/10.1214/25-AOS2498}{``Dualizing Le Cam's method for functional estimation I: general theory,''} Ann. Stat. \textbf{54}, 1--24 (2026). See also \href{https://arxiv.org/abs/1902.05616v2}{arXiv:1902.05616v2}, Theorem~1.
+\bibitem{don} D. L. Donoho, \href{https://doi.org/10.1214/aos/1176325367}{``Statistical estimation and optimal recovery,''} Ann. Stat. \textbf{22}, 238--270 (1994).
+\end{thebibliography}
+\end{document}

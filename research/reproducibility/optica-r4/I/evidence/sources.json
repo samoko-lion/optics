@@ -1,0 +1,164 @@
+{
+  "disk.json": {
+    "source": "S4_disk_6_R64.json",
+    "source_sha256": "b41720bc2c32c5c3a635b5b9928465a5ffecd4476d0834c26071f911cf30cf62",
+    "file_sha256": "b41720bc2c32c5c3a635b5b9928465a5ffecd4476d0834c26071f911cf30cf62"
+  },
+  "mixed.json": {
+    "source": "S4_log_7_R64.json",
+    "source_sha256": "80f285f8e5daf35296fea5813859abe29f917a2cb2059a04d29a155292f419ae",
+    "file_sha256": "80f285f8e5daf35296fea5813859abe29f917a2cb2059a04d29a155292f419ae"
+  },
+  "contacts.json": {
+    "source": "S4_pairs.json",
+    "source_sha256": "99554def185ac17e10140c39b32a4ecd7fc8fcdcee81a6adedb8827d7b77b5e9",
+    "file_sha256": "99554def185ac17e10140c39b32a4ecd7fc8fcdcee81a6adedb8827d7b77b5e9"
+  },
+  "contact_windows.csv": {
+    "source": "S4_方窗读数.csv",
+    "source_sha256": "ba35c496e83de1bc673483c7ee7a45e49fb191642fc93c8cf7e7c2c3cde538d6",
+    "file_sha256": "ba35c496e83de1bc673483c7ee7a45e49fb191642fc93c8cf7e7c2c3cde538d6"
+  },
+  "window_convergence.csv": {
+    "source": "S4_方窗收敛.csv",
+    "source_sha256": "9f34403f688c65154ddadaf76423dd79ec6bd28276d611f2306480fbdacefe78",
+    "file_sha256": "9f34403f688c65154ddadaf76423dd79ec6bd28276d611f2306480fbdacefe78"
+  },
+  "direct_integrals.csv": {
+    "source": "S4_实空间积分.csv",
+    "source_sha256": "21b8f172996b3a10790cea3350fc60b9a70abefb76ed68ed6a5a358db93c6fa7",
+    "file_sha256": "21b8f172996b3a10790cea3350fc60b9a70abefb76ed68ed6a5a358db93c6fa7"
+  },
+  "near_contact.csv": {
+    "source": "S4_临界附近.csv",
+    "source_sha256": "3d1c18c3ca393f3edc96dbc70f3eb10f330fa8ee8587e2f6f748e2c837f422b0",
+    "file_sha256": "3d1c18c3ca393f3edc96dbc70f3eb10f330fa8ee8587e2f6f748e2c837f422b0"
+  },
+  "direct_check.json": {
+    "source": "S4_cross.json",
+    "source_sha256": "1f529e8bc4459fb1e93eaadc2546e9f0fc7f057f8e0cb4a3403d9aa34e0cd5a8",
+    "file_sha256": "1f529e8bc4459fb1e93eaadc2546e9f0fc7f057f8e0cb4a3403d9aa34e0cd5a8"
+  },
+  "known_point.csv": {
+    "source": "S6_固定位置.csv",
+    "source_sha256": "c41545b444c6f35742bba7a8974956b890e6bde6062aa471803c673ac06eca7c",
+    "file_sha256": "c41545b444c6f35742bba7a8974956b890e6bde6062aa471803c673ac06eca7c"
+  },
+  "coefficients.json": {
+    "source": "S6_fixed.json",
+    "source_sha256": "e6e8e5a18ea115dc018e41066cf36c7f570e09b62c9f2cb88a79fb6fe34c4656",
+    "file_sha256": "e6e8e5a18ea115dc018e41066cf36c7f570e09b62c9f2cb88a79fb6fe34c4656"
+  },
+  "enclosures.json": {
+    "source": "S6_fixed_interval.json",
+    "source_sha256": "329cbc53e46ab563c13bc4c19187c2fe8cfc534334ead23913e3ef5b7eabf977",
+    "file_sha256": "329cbc53e46ab563c13bc4c19187c2fe8cfc534334ead23913e3ef5b7eabf977"
+  },
+  "scene_check.csv": {
+    "source": "S5_实景同场.csv",
+    "source_sha256": "e157907ee103c4b55633931dffcf70a30538b1e98e7a6825367ac60dfa31f8de",
+    "file_sha256": "6fb42373cc7abcbba12593163bf1b1880c1961e50469e7bfd6c7b13a374d5877"
+  },
+  "scene_convergence.csv": {
+    "source": "S5_实景同场复算.csv",
+    "source_sha256": "d309b966035711cb8a86fd82fc78e7fce1f059070c988ac6696fd810762d6754",
+    "file_sha256": "31e580c3e25b6044caba5a56ab4f4704d5fb0617e775d388846cb512f0ad18c4"
+  },
+  "checks_high_precision.csv": {
+    "source": "S4S5_高精度验算.csv",
+    "source_sha256": "ba50c13cd12aa918f72c7dc3107da7417d1e0f176949b90d04ad7315801ce22c",
+    "file_sha256": "f50e6075aa7ad1b80009740b2eba5c4250a9d98de2141c60b03dd0c27e99bfa2"
+  },
+  "spectra.npz": {
+    "source": {
+      "S4_正源_disk": {
+        "prefix": "D_",
+        "keys": "integral_s p_s q_s",
+        "source_sha256": "d4e92e8f657a243f1581db6493aea21b4542ad6d4a576f5d913d91c9cc084aa4"
+      },
+      "S4_正源_log": {
+        "prefix": "X_",
+        "keys": "integral_s p_s q_s",
+        "source_sha256": "9ad681d4250730f5fd68cd06db7717e38661995728342356b878055439d46adc"
+      }
+    },
+    "file_sha256": "e525605e656b9e534cf118aa4cd4c24d53ef6b212c0b34fa909cc21d00d714c6"
+  },
+  "scenes.npz": {
+    "source": {
+      "S5_实景同场_disk": {
+        "prefix": "D_",
+        "keys": "template plain_plus plain_minus plain_gap cubic_gap",
+        "source_sha256": "f7773b3aae5f528e5e719825f23f0794bd23b902526d2bd8200f4d61e5ac7037"
+      },
+      "S5_实景同场_log": {
+        "prefix": "X_",
+        "keys": "template plain_plus plain_minus plain_gap log_gap",
+        "source_sha256": "b8a379121804327d3c5d73345a86c54287516ca97ad467ddaf42c830674013ae"
+      }
+    },
+    "file_sha256": "35b1286344bc4463100305ba38693f67d2b4c7e9d675454ae1b7f1d1d8464e9c"
+  },
+  "backgrounds.npz": {
+    "source": {
+      "S5_实景同场_disk.npz": {
+        "keys": "real_base",
+        "source_sha256": "f7773b3aae5f528e5e719825f23f0794bd23b902526d2bd8200f4d61e5ac7037"
+      },
+      "S5_实景同场_log.npz": {
+        "keys": "real_base",
+        "source_sha256": "b8a379121804327d3c5d73345a86c54287516ca97ad467ddaf42c830674013ae"
+      }
+    },
+    "file_sha256": "51fb5728bdbddddfa9fc6393464156677fea11aa6120a6956c56aab3c4067b1a"
+  },
+  "cave.json": {
+    "source": "provenance/complete_ms_data.zip.json",
+    "source_sha256": "31c9f7b49abe7abaa80e8ab34a887a84af62c57d65c2f3dc05f8c0f03c0ed0a8",
+    "file_sha256": "31c9f7b49abe7abaa80e8ab34a887a84af62c57d65c2f3dc05f8c0f03c0ed0a8"
+  },
+  "disk_128.json": {
+    "source": "out/S4_disk_6_R128.json",
+    "source_sha256": "0d9db29d3bf8a06be74a818ee176c7612abcce128337fcec281e442ea7d75499",
+    "file_sha256": "0d9db29d3bf8a06be74a818ee176c7612abcce128337fcec281e442ea7d75499"
+  },
+  "disk_16.json": {
+    "source": "out/S4_disk_6_R16.json",
+    "source_sha256": "033bc56f2374efeec19681393b0f7ae6cdfd7ca1581e4bffd197f92aa9d8f404",
+    "file_sha256": "033bc56f2374efeec19681393b0f7ae6cdfd7ca1581e4bffd197f92aa9d8f404"
+  },
+  "disk_32.json": {
+    "source": "out/S4_disk_6_R32.json",
+    "source_sha256": "9e060101d529596450ec19479a0af474f6fc750786899fb6fff098d2921e45dc",
+    "file_sha256": "9e060101d529596450ec19479a0af474f6fc750786899fb6fff098d2921e45dc"
+  },
+  "disk_8.json": {
+    "source": "out/S4_disk_6_R8.json",
+    "source_sha256": "273a0318921a769f46a51fe2c56d46a17342dbfba931c7666e1ba2f356bd2d48",
+    "file_sha256": "273a0318921a769f46a51fe2c56d46a17342dbfba931c7666e1ba2f356bd2d48"
+  },
+  "mixed_128.json": {
+    "source": "out/S4_log_7_R128.json",
+    "source_sha256": "91b68b706ea6a1c81352666caa9569f22743f913bf91c630bb371d392aadaf6a",
+    "file_sha256": "91b68b706ea6a1c81352666caa9569f22743f913bf91c630bb371d392aadaf6a"
+  },
+  "mixed_16.json": {
+    "source": "out/S4_log_7_R16.json",
+    "source_sha256": "865ef207724e68fc276ccc0f709b3b797d991b31ef5c0776f1262ab25c01a954",
+    "file_sha256": "865ef207724e68fc276ccc0f709b3b797d991b31ef5c0776f1262ab25c01a954"
+  },
+  "mixed_32.json": {
+    "source": "out/S4_log_7_R32.json",
+    "source_sha256": "547de95c7e39288ccb495d30d2c045b0888daece90de15ec8cd6f4eaf7df70d1",
+    "file_sha256": "547de95c7e39288ccb495d30d2c045b0888daece90de15ec8cd6f4eaf7df70d1"
+  },
+  "mixed_8.json": {
+    "source": "out/S4_log_7_R8.json",
+    "source_sha256": "8f74e8f5d3420104414cd7a2a332c6878442091126971a4c0964c3a0e0cf624c",
+    "file_sha256": "8f74e8f5d3420104414cd7a2a332c6878442091126971a4c0964c3a0e0cf624c"
+  },
+  "radius_check.csv": {
+    "source": "R3 新增，verification/radii.py",
+    "file_sha256": "fd82471d6cf69789517f9f624381ec6fc4791df8e19afc6cb028fad42b454526"
+  }
+}

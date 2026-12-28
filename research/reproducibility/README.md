@@ -1,6 +1,8 @@
 # 复现材料
 
-以下为直接物理目录与现有材料。未改变理论内容或执行研究代码。
+[Optica 研究稿 R4 复算材料](optica-r4/) · [论文与附录](../manuscripts/optica-r4/)
+
+以下保留早期归档材料的入口。
 
 - [airy_capture_size_bounds/](airy_capture_size_bounds/) · 18 份
 - [airy_native_orbit_locked_pilot/](airy_native_orbit_locked_pilot/) · 8 份

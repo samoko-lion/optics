@@ -1,0 +1,1194 @@
+\documentclass{optica-article}
+\journal{opticajournal}
+\articletype{Research Article}
+\usepackage{amsmath}
+\usepackage{lineno}
+\ifdefined\XeTeXversion
+\renewcommand{\sfdefault}{lmss}
+\renewcommand{\ttdefault}{lmtt}
+\DeclareFontShape{TU}{lmss}{bx}{sc}{<->ssub*lmss/bx/n}{}
+\fi
+\setlength{\emergencystretch}{1.8em}
+\linenumbers
+\usepackage{placeins}
+\begin{document}
+\pagestyle{plain}
+\hypersetup{pdftitle={Two bandwidth thresholds for spectral moments in broadband annular imaging},pdfauthor={Internal research draft},pdfsubject={Mathematical review}}
+\title{Two bandwidth thresholds for spectral moments in broadband annular imaging}
+\author{Internal research draft, revision 4}
+\address{For mathematical review only. Authorship and affiliations pending.}
+
+\begin{abstract*}
+Broadband diffraction can reveal the third raw moment of wavelength while leaving its variance ambiguous. For a hard annular pupil and arbitrary dependence between position and wavelength, we classify the continuous spectral weights identifiable from exact scans of a square detector. Two bandwidth thresholds govern the cubic and logarithmic moments. Changing the pupil can reduce the largest hidden difference in mean photon energy. Finitely many positions cannot determine mean wavelength even for a known point. On a bounded scan with interior, its minimax error vanishes more slowly than any inverse power of photon count.
+\end{abstract*}
+
+\section{Introduction}\label{sec-1}
+
+Consider a telescope with a central obstruction. Blue and red light from a point produce diffraction patterns of different widths. For a known point, those changes of scale encode the entire spectrum in the ideal continuous image. Now allow the red light to come from a different part of an extended object. Which spectral averages must still agree if two such objects give exactly the same image?
+
+Suppose the wavelengths span 450--900 nm and the inner pupil radius is 40\% of the outer radius. Imagine knowing exactly the probability that a photon lands in a square as the square moves over an open patch of the focal plane. These data fix the arithmetic and geometric mean wavelengths and the third raw moment. Two sources can produce that same image and differ in both wavelength variance and mean photon energy. They can even agree in the entire spatial distribution obtained by pooling all colors.
+
+The wavelength dependence of pupil overlap is classical \cite{one,sub}. Spectral recovery from diffraction has been studied through optical reconstruction \cite{fri}, stellar photometry \cite{stellar} and the spectral transfer function of a scaled point response \cite{lang}. A reference object can also supply spectral information about a scene \cite{hoff}. Here the emitting regions may change independently at each wavelength. We ask which averages must agree for \emph{every} pair of sources producing the same image.
+
+This question concerns identifiable functionals of a mixture \cite{arm,esc}. Differential identities for a mixing kernel can generate invisible perturbations \cite{le}. For the annulus we also need to find what the data determine and what happens at the exact wavelength where two diffraction cutoffs meet. We obtain two strict bandwidth thresholds. They let us compare pupil choices even for an ambiguous target. We then separate the effect of fixing the detector positions from that of having finitely many photons.
+
+\section{What the continuous image determines}\label{sec-2}
+
+Let $s$ be the reciprocal of the outer angular spatial-frequency cutoff. At fixed outer aperture in this model, $s$ is proportional to wavelength. A photon has scale $s\in[L,S]$, $0<L<S$, and source position $x$ in a known compact set $K\subset\mathbb R^2$ with nonempty interior. We allow any joint probability law $\mu$ on $\mathcal X=[L,S]\times K$, including spectral lines. Averages use the incident photon distribution. The calibrated, incoherent hard annulus has radius ratio $0<\rho<1$, unit gain and no chromatic shift. At a chosen translation $p$ of a square $D$ of fixed positive finite side, one trial records a hit or a miss (Fig.~\ref{mechanism}).
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=.98\linewidth]{mechanism.png}
+\caption{Imaging through a common annular pupil. Two equally weighted components at $s=L$ and $2L$ have distinct spatial profiles. The colored lines indicate representative paths through the opening. The focal plane shows contours of the sum of the two calculated diffraction images. Only a hit or miss in the translated square $D+p$ is recorded.}
+\label{mechanism}
+\end{figure}
+
+The annulus is the difference of two disks. In its autocorrelation, equal disks contribute with positive signs and the two mixed overlaps with negative signs. Write $P(y)$ and $C(y)$ for the overlap areas of disks of radii $(1,1)$ and $(1,\rho)$ at distance $2y$, divided by $\pi$. In the Fourier convention $\exp(-ik\cdot x)$, the intensity before integration over the square satisfies
+\begin{equation}
+ \widehat I_\mu(k)=\int H(s|k|)e^{-ik\cdot x}\,d\mu,\qquad
+ H(y)=\frac{P(y)+\rho^2 P(y/\rho)-2C(y)}{1-\rho^2}.
+ \label{kernel}
+\end{equation}
+Here $P$ vanishes above 1. The smaller disk in $C$ lies inside the larger one up to $\ell=(1-\rho)/2$. They partially overlap until $u=(1+\rho)/2$. Let $Q(p;s,x)$ be the single-source hit probability and $(\mathcal A\mu)(p)=\int Q(p;s,x)\,d\mu$. We call this function of position the hit field. It contains no measurement of optical phase. A target is identifiable if any two sources giving the same data agree on that target.
+
+\noindent\phantomsection\label{st-M-Theorem-1}\textbf{Theorem 1 (two optical contacts).}
+Suppose $\mathcal A\mu$ is known exactly on a nonempty open patch of translations. Put $B=S/L$, $B_C=1/\rho$ and $B_X=u/\ell$. For a continuous real weight $f$ and reference $s_*>0$, $T_f=\int f(s)\,d\mu$ is identifiable if and only if
+\begin{equation}
+ f\in\mathrm{span}\{1,s\}
+ +{\bf1}_{B<B_C}\mathrm{span}\{s^3\}
+ +{\bf1}_{B<B_X}\mathrm{span}\{\log(s/s_*)\}.
+ \label{space}
+\end{equation}
+Each excluded weight admits two nonnegative probability densities with the same field and spatial marginal but different $T_f$. The positive result holds for arbitrary admitted laws. Equality at a threshold excludes its moment.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=.97\linewidth]{geometry.pdf}
+\caption{Identifiability of the cubic and logarithmic moments under exact continuous observation. The cubic is recoverable below the solid curve and the logarithm below the dashed curve. Equality excludes the corresponding moment. At their intersection both are lost. The highlighted segment at $B=2$ gives the open interval $1/3<\rho<1/2$.}
+\label{phase}
+\end{figure}
+
+The log moment gives the geometric mean scale $s_*\exp(T_{\log(s/s_*)})$. Both additional moments are available precisely when
+\begin{equation}
+ \frac{B-1}{B+1}<\rho<\frac1B .
+ \label{rule}
+\end{equation}
+This interval is nonempty exactly for $B<1+\sqrt2$ (Fig.~\ref{phase}). In the twofold band of the introduction, moving from $\rho=0.4$ to $1/2$ loses the cubic, while moving to $1/3$ loses the logarithm. At $\rho=\sqrt2-1$, $B=1+\sqrt2$, both disappear together. The variance is ambiguous on every positive-width band since the mean is known and $s^2$ is outside Eq.~(\ref{space}).
+
+\subsection{Where the spectral information enters}\label{sec-2.1}
+
+For a unit direction $e$, write $X$ for the random source position. At small positive frequency $t$, the disk expansion $P_0(y)=1-4y/\pi+2y^3/(3\pi)+O(y^5)$ gives
+\begin{align*}
+ \Re\widehat I_\mu(te)
+ &=1-\alpha t\,\mathbb E s-\tfrac12t^2\mathbb E[(e\cdot X)^2]\\
+ &\quad +t^3\{\beta\mathbb E s^3+\tfrac\alpha2\mathbb E[s(e\cdot X)^2]\}+O(t^4),\\
+ \alpha&=4/[\pi(1-\rho)],\qquad \beta=2/[3\pi\rho(1-\rho)] .
+\end{align*}
+The slope gives the mean wavelength up to the known scale factor. The curvature gives a spatial second moment along $e$. The cubic term mixes spectrum and morphology, so recovering the third spectral moment requires information away from zero.
+
+The optical edges supply it. Let $\nu$ be the difference between two sources with equal data. Compact frequency support makes the translated field real analytic. Equality extends to the plane and the square's Fourier multiplier is nonzero on a dense set, giving $\widehat I_\nu=0$. On a ray put $\Phi_z=e^{-iz e\cdot x}$. Continue the positive and negative frequency expressions to the same signed variable $z$. The disk terms use $P_0(\pm sz)$ and $P_0(\pm sz/\rho)$ with the same phase. The mixed overlap is constant near zero. Averaging gives $G(z)=\int\Phi_z\,d\nu=0$, hence identical spatial marginals. Continuing the disk terms past their cutoffs and averaging the two boundary values recovers the clipped disk fields. Subtraction gives
+\begin{equation}
+ \int [P(st)+\rho^2 P(st/\rho)]\Phi_t\,d\nu=0,\qquad
+ \int C(st)\Phi_t\,d\nu=0,\quad t>0 .
+ \label{split}
+\end{equation}
+
+\noindent\emph{Cubic.} On $\rho/L<t<1/S$ the inner disk has cut off for every color and the outer disk is active for every color. This interval exists exactly for $B<B_C$. Continue the isolated outer term back to zero. The resulting separate disk identities allow the combination $\rho P_0(sz/\rho)-P_0(sz)-(\rho-1)$, which starts at cubic order. Its leading term is free of spatial moments.
+
+\noindent\emph{Logarithm.} On $\ell/L<t<u/S$ every color is in partial overlap. This interval exists exactly for $B<B_X$. Continuing the mixed term above and below its lower edge produces a half-difference divided by $i$ of the form $c-(4u\ell/\pi)\log(st)+O(t^2)$. Terms independent of $s$ multiply $G(t)=0$. Taking $t\downarrow0$ gives equality of the log integrals. \hyperref[sec-A.2]{Appendix~A.2} proves each continuation.
+
+Gaps in the allowed spectrum can also isolate a term. For finitely many separated closed bands each of ratio below $B_X$, one can successively isolate and subtract the mixed field of the lowest remaining band. Its log integral is then known separately (\hyperref[sec-A.7]{Appendix~A.7}). Related separation arguments occur in other mixture models \cite{holz,ng}.
+
+\subsection{How a spectral change can be invisible}\label{sec-2.2}
+
+The absence of $s^2$ from the curvature alone would leave open recovery by other means. To exclude it we construct a change that vanishes at \emph{every} measured spatial frequency. For $E=s\partial_s$ and $z=|k|^2$, \hyperref[sec-A.3]{Appendix~A.3} builds a differential operator polynomial in $z$ with
+\begin{equation}
+ \mathcal L_z H(s\sqrt z)=0,\qquad
+ \mathcal L_0=cE^2(E-1)(E-3),\qquad c=-3(\rho^{-2}-1).
+ \label{operator}
+\end{equation}
+The operator eliminates the derivatives of both disk terms and the mixed term. Its coefficients cancel possible boundary distributions at the clipped edges.
+
+Expand the adjoint applied to a smooth interior spectral test as $\mathcal L_z^*\psi=\sum_j z^j f_j(s)$. For a smooth unit bump $\chi$ inside $K$, set
+\begin{equation}
+ v(s,x)=\sum_j f_j(s)(-\Delta_x)^j\chi(x).
+ \label{lift}
+\end{equation}
+Each $-\Delta_x$ supplies the matching frequency factor $z$, so the field change vanishes. Only $f_0$ contributes to the spectral marginal. It has zero mass. Small opposite additions to a positive baseline therefore give admissible sources.
+
+For nonnegative nonzero $\psi$, the same change preserves $1,s,s^3,\log s$ and changes \emph{both} variance and energy, since $\mathcal L_0s^2=-4cs^2$ and $\mathcal L_0(1/s)=8c/s$. More generally every identifiable weight must solve $\mathcal L_0 f=0$ weakly. In $\log s$ the equation has constant coefficients and solution space spanned by $1,s,s^3,\log(s/s_*)$.
+
+At contact the frequency interval used for recovery closes. To prove loss at equality, \hyperref[sec-A.4]{Appendix~A.4} matches endpoint terms at the shared disk cutoff. \hyperref[sec-A.5]{Appendix~A.5} constructs a different cancellation by Mellin transformation on a band of ratio exactly $B_X$. The two perturbations change only the cubic and only the logarithm, respectively, among the four candidates. Each fits any wider band. Their independence also settles simultaneous contact, completing the proof using \hyperref[sec-A]{Appendix~A}.
+
+\subsection{Can a pupil reduce the ambiguity of mean energy?}\label{sec-2.3}
+
+Keep the outer aperture fixed. In units of the shortest-wavelength photon energy the mean energy is $T_E=\mathbb E[L/s]$. Write $D_E(\rho)$ for the largest absolute difference in $T_E$ among sources producing the same field at that $\rho$. If a weight $p$ is identifiable, subtraction gives the bound
+\begin{equation}
+ D_E(\rho)\le 2\|L/s-p(s)\|_\infty .
+ \label{enapprox}
+\end{equation}
+Below both thresholds a four-term approximation gives $D_E\le(3B+5)[(B-1)/(B+1)]^4/24$. At $B=1.1$ this is less than two parts per million of the short-wavelength photon energy. For $B=2$ a sharper approximation and a source disk of radius 64 in units with $L=1$ give
+\begin{equation}
+ D_E(0.4)<0.00084422<0.00090534<D_E(0.5).
+ \label{energyorder}
+\end{equation}
+The first inequality bounds every pair by uniform approximation. A single pair at $\rho=0.5$ proves the last inequality. \hyperref[sec-C.6]{Appendix~C.6} proves the bounds. Both pupils leave the mean energy ambiguous. The comparison holds at unit gain and exact probabilities.
+
+\subsection{Two pairs with the same image and different mean energies}\label{sec-2.4}
+
+Set $L=1$ and $\rho=1/2$ on the same disk. Use $T_3=\mathbb E[(s^3-1)/(B^3-1)]$ and $T_{\log}=\mathbb E[\log s/\log B]$ so each weight has unit range. Take a zero-field density $V$ of the form in Eq.~(\ref{lift}) with endpoint terms allowed, relative to $ds$ times uniform disk probability. Set $\sigma^2=\int V^2/(B-1)$ in that measure. The two densities
+\[
+ p_\pm=\frac{0.1+0.45(1\pm V/\sigma)^2}{B-1}
+\]
+have unit mass and a common positive floor. Only the linear term contributes to their difference. \hyperref[sec-C.1]{Appendix~C.1} verifies the exact cancellations and the signed differences ($+$ minus $-$).
+\begin{center}
+\begin{tabular}{lrrr}
+\hline
+Contact & $\Delta T_3$ & $\Delta T_{\log}$ & $\Delta T_E$\\
+\hline
+$B=2$ & $0.00515643$ & $0$ & $-0.00090535$\\
+$B=3$ & $0$ & $0.00493721$ & $-0.00920927$\\
+\hline
+\end{tabular}
+\end{center}
+The twofold band gives the lower bound in Eq.~(\ref{energyorder}). In the threefold band even supplying the cubic leaves a log ambiguity. The energy gap there is 0.921\% of the short-wavelength photon energy. Gaps depend on spatial support (\hyperref[sec-C.5]{Appendix~C.5}).
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=.99\linewidth]{contact_pairs.pdf}
+\caption{Two spectral changes invisible in the ordinary image. (a,d) Marginal densities of the radius-64 pairs on logarithmic vertical axes. (b,e) Common hit probabilities after translating and mixing the pairs with the balloons and peppers templates from CAVE \cite{cave}. (c,f) Difference in the probability of a hit with an additional mark assigned according to the cubic or log weight. Each image covers $128\times128$ squares of side 4. The marks are separate diagnostic measurements.}
+\label{contactimages}
+\end{figure}
+
+For a normalized scene template $C_0$ with spatial marginal $T$, form $0.65C_0+0.35(T*_x\mu_\pm)$. Translation invariance preserves the common ordinary field. The target gaps are multiplied by 0.35. The CAVE data in Fig.~\ref{contactimages} provide texture and weights for these synthetic sources. Their larger spatial support differs from that of Eq.~(\ref{energyorder}).
+
+\section{Finite detector positions and the exact ambiguity}\label{sec-3}
+
+Now keep the reported probabilities exact and restrict the detector to finitely many positions. Put $q_i(s,x)=Q(p_i;s,x)$ for $m$ fixed centers and define $V_m=\mathrm{span}\{1,q_1,\ldots,q_m\}$. Regard a spectral weight as a function of $(s,x)$ constant in $x$. When the source is known to be at $x_0$, restrict the domain and all functions to that point. Write $\Delta_m(f)$ for the greatest target difference between probability laws agreeing on all $m$ readings.
+
+\noindent\phantomsection\label{st-M-Theorem-2}\textbf{Theorem 2 (finite readout).}
+For either domain and any continuous real target,
+\begin{equation}
+ \Delta_m(f)=2\inf_{v\in V_m}\|f-v\|_\infty .
+ \label{diam}
+\end{equation}
+With arbitrary position--spectrum dependence and a spatial interior, the only identifiable pure spectral weights are constants. For a known point the corresponding intersection is
+\begin{equation}
+ V_m\cap\mathrm{span}\{1,s,s^3,\log(s/s_*)\}=\mathrm{span}\{1\}.
+ \label{inter}
+\end{equation}
+At that point there are strictly positive smooth spectra giving identical readings and different values of any specified nonconstant combination in Eq.~(\ref{inter}). The pair can depend on the target.
+
+Equation~(\ref{diam}) is a uniform approximation formula familiar in moment matching \cite{wy16,hjw}. The upper bound follows by subtracting $v$ before comparing the sources. For positive approximation error a norm-one functional attaining the quotient norm is a signed measure annihilating $V_m$. Its two Jordan parts each have mass $1/2$ since $1\in V_m$. Doubling them attains the diameter. For the extended source, $f=c+\sum_i a_i q_i$ would extend in $x$ by analyticity from any interior disk to the whole plane. Each $q_i$ vanishes at spatial infinity, forcing $f=c$.
+
+The point-source case needs a different argument. Set $v=L/s$. At known $x_0$, change spatial frequency to $k=v\xi/L$ to obtain
+\begin{equation}
+ q_i(L/v,x_0)=\frac{v^2}{(2\pi L)^2}
+ \int_D\int_{|\xi|\le1} H(|\xi|)
+ \cos\!\left(\frac{v\,\xi\cdot(p_i+y-x_0)}{L}\right)d\xi\,dy .
+ \label{entire}
+\end{equation}
+Every response is even entire in $v$, since the integrations are bounded. Any candidate in Eq.~(\ref{inter}) becomes a combination of $1,v^{-1},v^{-3},\log v$. Equality on $[L/S,1]$ extends along the positive axis. Boundedness at zero eliminates the two poles in descending order and then the logarithm. A term proportional to $1/s$ would also be excluded by evenness.
+
+For a specified nonconstant combination $f$, subtract its $L^2(ds)$ projection onto the restricted span to obtain $g$. As in color matching \cite{cohen,zhu}, orthogonality to all responses and to 1 gives two smooth spectra with common readings,
+\begin{equation}
+ p_\pm=(S-L)^{-1}\pm\epsilon g,\qquad
+ 0<\epsilon<[(S-L)\|g\|_\infty]^{-1}.
+ \label{pair}
+\end{equation}
+The target gap is $2\epsilon\|g\|_2^2$. \hyperref[sec-B.2]{Sections~B.2} and \hyperref[sec-B.3]{B.3} give the proofs and an atomic maximizing pair with at most $m+2$ support points in total.
+
+At the same known point, continuous scanning determines the entire spectrum. Cancel the common phase and use the low-frequency disk series to read all the odd moments. On a positive band, functions $s\,p(s^2)$ with $p$ polynomial approximate every continuous weight (\hyperref[sec-A.7]{Appendix~A.7}). Fixing positions alone can therefore destroy spectral information.
+
+Figure~\ref{pointgrid} gives the scale of this effect at $B=2$, $\rho=0.4$. Both extra moments survive continuous scanning. A square of side 3 centered on each point of a $5\times5$ uniform grid in $[-6,6]^2$ gives only six different responses to the point at the origin. A polynomial of degree seven suffices to change all three moments together while preserving every reading. Substituting this polynomial for the projection residual in Eq.~(\ref{pair}) gives both densities a floor of 0.1. The absolute changes are $1.53\times10^{-5}$ in mean scale, $7.91\times10^{-5}$ in $T_3$ and $4.86\times10^{-6}$ in $T_{\log}$. \hyperref[sec-C.4]{Appendix~C.4} encloses the solutions of the full window equations, including the infinite series tails.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=.99\linewidth]{finite_grid.pdf}
+\caption{A known point source measured at finitely many positions. (a) Two spectra with equal readings on the 25-center grid. (b) Attained differences for a separate pair constructed for each grid. The one-center design uses the origin. These values give lower bounds on the corresponding diameters. They do not measure an estimation rate.}
+\label{pointgrid}
+\end{figure}
+
+\section{How the error depends on photon count}\label{sec-4}
+
+What if the detector can move between photons? Let $\mathcal P$ be a fixed nonempty compact set of allowed translations. For each of $n$ incident photons a policy chooses one center using earlier outcomes and independent randomization. Write $\mathcal R_n(f)$ for the infimum of the worst-case root mean square error over policies and estimators. We study the whole source class, complementing local sensitivity analysis \cite{koop}. We use optimal recovery and testing \cite{don,jud,pw} with physical square positions as design variables. Related design theory treats biased linear estimation in kernel Hilbert spaces \cite{mk}.
+
+For a finite real signed measure $\omega$ on the center set, define
+\begin{align}
+ \mathcal A^*\omega(s,x)&=\int Q(p;s,x)\,d\omega(p),\nonumber\\
+ D_f(t)&=\inf_{c,\omega}\left\{\|f-c-\mathcal A^*\omega\|_\infty
+                             +t\|\omega\|_{\rm TV}\right\}.
+ \label{design}
+\end{align}
+The first term is the worst bias of an affine combination of readings. The total variation mass in the second controls noise amplification. This has an equivalent interpretation in terms of two nearly equal probability fields,
+\begin{equation}
+ 2D_f(\delta/2)=
+ \max_{\|\mathcal A\mu-\mathcal A\nu\|_\infty\le\delta}
+ |T_f(\mu)-T_f(\nu)|,\qquad \delta\ge0 .
+ \label{modulus}
+\end{equation}
+Indeed, half a difference of probabilities has mass zero and variation at most one. Conversely split any such signed measure into positive and negative parts, double them and add the same missing mass to both. The dual formula in \hyperref[sec-B.4]{Appendix~B.4} now gives Eq.~(\ref{modulus}).
+
+\noindent\phantomsection\label{st-M-Theorem-3}\textbf{Theorem 3 (selectable square centers).}
+Put $q_*=\min_{\mathcal P\times\mathcal X}\min(Q,1-Q)>0$ and $\lambda_*=\sqrt{q_*(1-q_*)/2}$. For every continuous target,
+\begin{align}
+ \max\{D_f(0),\tfrac{\lambda_*}4D_f(n^{-1/2})\}
+ &\le\mathcal R_n(f)\le D_f(1/(2\sqrt n)),\nonumber\\
+ \lim_{n\to\infty}\mathcal R_n(f)&=D_f(0).
+ \label{risk}
+\end{align}
+On a scan with interior, every weight in Eq.~(\ref{space}) admits uniform consistency. Nevertheless for any fixed nonconstant combination of $1,s,s^3,\log(s/s_*)$, in fixed units,
+\begin{equation}
+ \limsup_{n\to\infty}
+ \frac{\log(1/\mathcal R_n(f))\log\log n}{\log n}
+ \le \frac14\log\frac{B+1}{B-1}.
+ \label{slow}
+\end{equation}
+In particular no $O(n^{-\epsilon})$ worst-case bound holds for any $\epsilon>0$. If a weight is excluded by \hyperref[st-M-Theorem-1]{Theorem~1} the positive limiting error is stronger.
+
+\subsection{Choosing positions and comparing close sources}\label{sec-4.1}
+
+For the upper bound, draw independent centers in proportion to $|\omega|$. Multiply the hit indicator minus $1/2$ by the sign of $\omega$ and its total variation mass. Averaging $n$ trials and restoring the offset gives standard deviation at most $\|\omega\|_{\rm TV}/(2\sqrt n)$. For the lower bound, take a nearly indistinguishable pair from Eq.~(\ref{modulus}) and mix both with a common source. The square and its complement have positive probability uniformly on the compact domain. At a shared history the same policy chooses centers by the same rule, giving a bound on total relative entropy even under adaptive sampling. \hyperref[sec-B.5]{Appendix~B.5} gives the constants and the resulting testing bound.
+
+\subsection{Why consistency can be slow}\label{sec-4.2}
+
+The severity of the inverse problem depends on the target \cite{but}. Here a single known position suffices for the lower bound. Put $t=(L/s)^2$. The cosine in Eq.~(\ref{entire}) gives response polynomials of degree $m$ in $t$ with uniform remainder at most $C R^{2m}/(2m)!$ on a bounded scan. Map $\theta\in[0,\pi]$ to $t=[1+B^{-2}+(1-B^{-2})\cos\theta]/2$. The densities $(1\pm\cos j\theta)/\pi$, $j=m+1$, match all these polynomials \cite{wu}. For $q=(B-1)/(B+1)$ the cubic, linear and log gaps have respective orders $q^jj^{1/2},q^jj^{-1/2},q^j/j$. Their different leading orders prevent cancellation. With $m=\lceil c\log n/\log\log n\rceil$, $c>1/4$, relative entropy tends to zero. A two-point test followed by $c\downarrow1/4$ gives Eq.~(\ref{slow}) (\hyperref[sec-B.6]{Appendix~B.6}).
+
+A second difficulty arises as the band approaches a threshold. Fix $L,\rho,K,\mathcal P$ and increase $S$ to $S_c=L/\rho$ for the cubic or $S_c=Lu/\ell$ for the logarithm. Set $\delta=[(L/S)^2-(L/S_c)^2]/[1-(L/S)^2]$. For vanishing worst-case error along this sequence one necessarily has
+\begin{equation}
+ \frac{\sqrt\delta\,\log n}{\log^2(1/\delta)}\longrightarrow\infty .
+ \label{closing}
+\end{equation}
+\hyperref[sec-B.7]{Appendix~B.7} transfers the small tail of a contact pair to admissible nodes while preserving finitely many moments at each position. The source class includes atoms. The condition is necessary, with sufficiency open.
+
+For one fixed schedule we can see the effect of approaching a threshold by compressing each contact pair into a slightly narrower band. At a bandwidth ratio $10^{-3}$ below contact, the two normalized gaps remain above $0.0049$. The largest differences in ordinary hit probability over 25 specified centers are only $4.20\times10^{-9}$ and $1.41\times10^{-9}$, respectively. \hyperref[sec-C.3]{Appendix~C.3} gives the schedule and the associated two-source testing calculation. Equation~(\ref{closing}) addresses a different question, uniform consistency with a choice of center on each trial.
+
+\section{Discussion}\label{sec-5}
+
+A spectral moment can disappear in two different ways. Closing the gap between pupil cutoffs eliminates the cubic even if the probabilities are known everywhere. Fixing a finite set of positions loses it even when that gap is open and the emitter is a known point. Longer exposure at those same positions resolves neither ambiguity. A continuously selectable scan permits consistent estimation of the surviving moments, with potentially very slow worst-case convergence.
+
+The energy comparison asks a design question that remains meaningful when exact recovery fails. On the same twofold band, every energy difference hidden by the pupil at $\rho=0.4$ is smaller than one already hidden at $\rho=0.5$. The exact diameters and the asymptotic size of Eq.~(\ref{design}) remain open. A prescribed spectral basis, simultaneous arrays, losses and calibration uncertainty each change the experiment.
+
+\medskip\noindent \hyperref[sec-A]{Appendix~A} proves the optical classification, \hyperref[sec-B]{Appendix~B} derives the finite-position and photon bounds, and \hyperref[sec-C]{Appendix~C} gives the source pairs and the pupil comparison.
+
+\clearpage
+
+\appendix
+\renewcommand{\thesection}{Appendix~\Alph{section}}
+\renewcommand{\thesubsection}{\Alph{section}.\arabic{subsection}}
+\renewcommand{\thesubsubsection}{\thesubsection.\arabic{subsubsection}}
+\renewcommand{\theHsection}{support.\Alph{section}}
+\renewcommand{\theHsubsection}{support.\Alph{section}.\arabic{subsection}}
+\renewcommand{\theHsubsubsection}{\theHsubsection.\arabic{subsubsection}}
+
+\makeatletter
+\@addtoreset{equation}{section}
+\@addtoreset{figure}{section}
+\@addtoreset{table}{section}
+\makeatother
+\renewcommand{\theequation}{\Alph{section}\arabic{equation}}
+\renewcommand{\thefigure}{\Alph{section}\arabic{figure}}
+\renewcommand{\thetable}{\Alph{section}\arabic{table}}
+\renewcommand{\theHequation}{support.\Alph{section}.\arabic{equation}}
+\renewcommand{\theHfigure}{support.\Alph{section}.\arabic{figure}}
+\renewcommand{\theHtable}{support.\Alph{section}.\arabic{table}}
+
+\section{Optical separation and the two spectral thresholds}\label{sec-A}
+
+For Theorem 1 we need both a way to read the surviving moments and sources that defeat every alternative at a threshold. We first separate the optical contributions. The two counterexamples change independent spectral moments and fit the contact bands without enlarging them.
+
+\subsection{From a translated square to a physical zero field}\label{sec-A.1}
+Use $0<L<S$, $0<\rho<1$, $\ell=(1-\rho)/2$, $u=(1+\rho)/2$ and a compact $K\subset\mathbb R^2$ with interior. Positions and reciprocal cutoff are expressed in fixed units. The conditional optical intensity is normalized, with unit gain and no chromatic displacement. The incident measure is any probability on $[L,S]\times K$. We use $\widehat g(k)=\int e^{-ik\cdot x}g(x)\,dx$ and the corresponding inverse with factor $(2\pi)^{-2}$.
+
+For disk radii $1,1$ and $1,\rho$, let $P,C$ be the overlap areas at separation $2y$ divided by $\pi$. Direct autocorrelation of the indicator of an annulus gives
+\begin{equation}
+ H(y)=[P(y)+\rho^2P(y/\rho)-2C(y)]/(1-\rho^2).
+ \label{A-s1-h}
+\end{equation}
+The sign and the factor two come from the two mixed products. For separation $D=2y$ the common chord has half-length $h=\sqrt{1-[(D^2+1-\rho^2)/(2D)]^2}$ in partial overlap. The two segment heights change so that the derivative of the total area with respect to $D$ is $-2h$. Hence
+\begin{align}
+ P'(y)&=-4\sqrt{1-y^2}/\pi &&(0<y<1),\nonumber\\
+ C'(y)&=-4\sqrt{(u^2-y^2)(y^2-\ell^2)}/(\pi y)
+ &&(\ell<y<u).
+ \label{A-s1-der}
+\end{align}
+$P(0)=1$ and $P=0$ above one. $C=\rho^2$ below $\ell$ and $C=0$ above $u$. These constants fix the primitives at all edges. We derive the derivative form directly to avoid sensitivity to conventions in the classical overlap calculation \cite{one}.
+
+\noindent\phantomsection\label{st-A-Lemma-1}\textbf{Lemma A.1 (record equivalence).}
+Two measures with difference $\nu$ have equal hit fields on a nonempty open set of translations if and only if
+\begin{equation}
+ \int H(s|k|)\exp(-ik\cdot x)\,d\nu(s,x)=0\qquad(k\in\mathbb R^2).
+ \label{A-s1-null}
+\end{equation}
+Indeed the left-hand side is continuous, bounded and supported on $|k|\le 1/L$. Multiplying by the transform of the reflected square gives the transform of the hit-field difference. Fourier inversion over a compact disk gives an entire function of complex translation, hence a real analytic field on the plane. A zero patch gives a zero field. The square multiplier has two sinc factors whose product is nonzero on a dense set. Cancel there and use continuity. The converse follows by inversion. In particular $k=0$ gives equal masses even for finite subprobabilities. For probabilities, a pooled miss adds no extra constraint.
+
+\subsection{Two continuations of one observation}\label{sec-A.2}
+
+\noindent\phantomsection\label{st-A-Lemma-2}\textbf{Lemma A.2 (spatial marginal and separate fields).}
+Fix a unit direction $e$, write $\Phi_z=\exp(-iz e\cdot x)$ and $G(z)=\int\Phi_z\,d\nu$. If Eq.~(\ref{A-s1-null}) holds, then $G=0$, $\int s\,d\nu=0$, and for every $t>0$,
+\begin{equation}
+ \int [P(st)+\rho^2P(st/\rho)]\Phi_t\,d\nu=0,\qquad
+ Y(t):=\int C(st)\Phi_t\,d\nu=0.
+ \label{A-s1-split}
+\end{equation}
+
+\noindent\emph{Proof.}
+Near zero take $P_0(y)=1-(4/\pi)\int_0^y\sqrt{1-v^2}\,dv$. All nonconstant Taylor terms are odd. Form $H_0$ using $P_0$ and saturated $C$. For small positive $t$ the optical factor is $H_0(st)$, and for small negative $t$ it is $H_0(-st)$. Both analytic continuations vanish under the integral, with the same phase $\Phi_z$. Their half-sum gives $G=0$ locally and then globally by spatial compactness. Varying $e$ and using Fourier uniqueness gives equality of the spatial marginals as measures. Their half-difference has linear coefficient $-4\int s\,d\nu/[\pi(1-\rho)]$.
+
+The analytic integral of $P_0(sz)+\rho^2P_0(sz/\rho)$ with phase $\Phi_z$ now vanishes near zero. Continue into the upper and lower half-planes separately. The square root has no zero there, so each continuation exists and is single valued. For $y>1$ the limiting derivatives of $P_0$ on the positive axis are opposite imaginary numbers. Both primitive values are zero at 1. Thus the average of the two boundary values equals the physical clipped $P$ everywhere on the positive axis. On a neighborhood of any fixed positive frequency the primitives are uniformly bounded for all admitted $s$, including at the branch points where they have finite limits. The phases are bounded there by compact spatial support. Dominated convergence permits the boundary average inside the integral. Subtraction from Eq.~(\ref{A-s1-null}) proves the second equality in Eq.~(\ref{A-s1-split}). This operation never changes the sign of the source phase alone. $\square$
+
+\subsubsection{Disk separation}\label{sec-A.2.1}
+If $\rho S<L$, the interval $\rho/L<t<1/S$ has a fully active outer disk and no inner disk. Write $A_o(z)=\int P_0(sz)\Phi_z\,d\nu$ and $A_i(z)=\int P_0(sz/\rho)\Phi_z\,d\nu$ near zero. Continue the isolated outer integral back to zero and then use the disk sum to get $A_o=A_i=0$. The combination
+\[
+ \rho A_i-A_o-(\rho-1)G
+\]
+cancels the constant and the linear optical terms for each $s$. Since $P_0(y)=1-4y/\pi+2y^3/(3\pi)+O(y^5)$, the cubic coefficient is $2(\rho^{-2}-1)\int s^3\,d\nu/(3\pi)$. Terms from spatial moments cannot enter this coefficient.
+
+\subsubsection{Mixed separation}\label{sec-A.2.2}
+If $\ell S<uL$, the interval $\ell/L<t<u/S$ puts every color in partial overlap. Continue the mixed primitive from this interval into the two half-planes using Eq.~(\ref{A-s1-der}) and the real physical value at an interior argument. Write the boundary values as $C^\pm(y)$. The derivatives are opposite outside the partial-overlap interval and the primitives agree at both endpoints. Their average is the physical $C$. For $0<y<\ell$, the upper boundary of $\sqrt{y^2-\ell^2}$ is positive imaginary. Consequently
+\begin{align}
+ \frac{d}{dy}\frac{C^+(y)-C^-(y)}{2i}
+ &=-\frac4{\pi y}\sqrt{(u^2-y^2)(\ell^2-y^2)},\nonumber\\
+ \frac{C^+(y)-C^-(y)}{2i}
+ &=c-\gamma\log y+O(y^2),\qquad \gamma=4u\ell/\pi .
+ \label{A-s1-log}
+\end{align}
+To justify the continuation of the integral, start on a compact subinterval of the common partial region with a uniform margin to the edges. On compact subsets of either half-plane the analytic integrands are locally uniformly bounded. At any positive boundary frequency, square-root edge derivatives are integrable and the primitive limits are bounded. The zero germ thus has zero boundary values on each side after integration. In their half-difference divided by $i$, $(c-\gamma\log t)G(t)$ vanishes identically. The remainder is uniformly $O(t^2)$ over the band. Taking $t\downarrow0$ gives $\int\log(s/s_*)\,d\nu=0$. Here $s_*>0$ is any fixed reference, since $\nu$ has mass zero. No disk separation was used.
+
+\subsection{An adjoint obstruction for the actual clipped kernel}\label{sec-A.3}
+
+\subsubsection{Lifting a polynomial in squared frequency}\label{sec-A.3.1}
+Write $z=r^2$. Suppose real bounded coefficients on the band give a polynomial $F(s,z)=\sum_{j=0}^m z^j f_j(s)$ satisfying
+\begin{equation}
+ \int H(rs)F(s,r^2)\,ds=0\quad(r\ge0).
+ \label{A-s1-rad}
+\end{equation}
+Take a nonnegative smooth unit bump $\chi$ supported in the interior of $K$. The signed density
+\begin{equation}
+ v(s,x)=\sum_j f_j(s)(-\Delta_x)^j\chi(x)
+ \label{A-s1-lift}
+\end{equation}
+satisfies Eq.~(\ref{A-s1-null}) because the spatial Fourier transform multiplies the radial identity by $\widehat\chi(k)$. Its spectral marginal equals $f_0$ and integrates to zero by $H(0)=1$. A product baseline density $p_0$, uniform on the spectral band and positive with a lower bound on the spatial bump support, exists. Taking
+\[
+ 0<\epsilon<\operatorname*{ess\,inf}_{\operatorname{supp} v}p_0/\|v\|_\infty
+\]
+for nonzero $v$ gives two nonnegative probabilities $p_0\pm\epsilon v$. They have the same spatial marginal by \hyperref[st-A-Lemma-2]{Lemma~A.2}. For target $f$ their gap is $2\epsilon\int f f_0\,ds$. No positivity of the intermediate polynomial is required. This is an optical implementation of the adjoint perturbation principle for mixtures \cite{le}.
+
+\subsubsection{A rational determinant with a nonvanishing leading term}\label{sec-A.3.2}
+
+Put $E=s\partial_s$, $y=rs$ and $q=zs^2$. On each open optical piece, $EH$ is a constant linear combination of the active members of
+\[
+ y\sqrt{1-q},\quad y\sqrt{\rho^2-q},\quad \sqrt{(u^2-q)(q-\ell^2)} .
+\]
+The logarithmic Euler derivatives are respectively $\lambda_R=1-q/(R^2-q)$ for $R=1,\rho$ and $\lambda_c=-q/(u^2-q)+q/(q-\ell^2)$. Put $R_{i,0}=1$, $R_{i,j+1}=(2q\partial_q+\lambda_i)R_{i,j}$, for $j=0,1,2$. These rational rows are the derivatives through order three divided by the corresponding function. Append the row $(1,X,X^2,X^3)$ to the three rows in the order outer, inner, mixed. Let $M(q,X)$ be the determinant. Substitution of $E$ for $X$ always puts each coefficient to the left of the derivative.
+
+To verify nondegeneracy set $\Delta=\rho^{-2}-1>0$. For a disk of radius $R$, expand the function as $Ry(1-q/(2R^2)+O(q^2))$. The $j$th divided derivative is
+\[
+ 1-\frac{3^j-1}{2R^2}q+O(q^2).
+\]
+The mixed row at zero is $(1,0,0,0)$ by rational continuation. Subtract the outer row from the inner and divide the difference by $q$. The determinant at zero becomes
+\begin{equation}
+ \lim_{q\to0}M(q,X)/q=
+ \det\begin{pmatrix}
+ 1&1&1&1\\0&-\Delta&-4\Delta&-13\Delta\\
+ 1&0&0&0\\1&X&X^2&X^3
+ \end{pmatrix}=-3\Delta X(X-1)(X-3).
+ \label{A-s1-det}
+\end{equation}
+The zero at $q=0$ is exactly simple as a polynomial-valued germ. Although the mixed primitive is flat in the physical saturated region, its divided derivative row is used here only as a rational identity on the transition branch.
+
+Choose a common polynomial denominator $D(q)$ for $M/q$ normalized by $D(0)=1$. Let $\mathcal B$ be the set of distinct radii in $\{1,\rho,\ell,u\}$ and put
+\[
+ Z(q)=\prod_{\beta\in\mathcal B}(1-q/\beta^2)^5,\qquad
+ \mathcal L_z=Z(q)\,[D(q)M(q,E)/q]E .
+\]
+The brackets denote the already canceled polynomial. On each open piece the determinant annihilates every active term of $EH$ by a repeated row. On the entire positive $s$ axis the bracketed expression applied to $EH$ is a distribution of order at most four supported at finitely many thresholds for $r>0$. Each point term involves derivatives of a delta through order four. The factor $Z$ kills all of them, also for coincident radii, since $q$ has nonzero derivative at a positive threshold. At $r=0$ the rightmost $E$ kills the constant. We have proved the weak identity and the exact normalization
+\begin{equation}
+ \mathcal L_zH(rs)=0,\qquad
+ \mathcal L_0=-3\Delta E^2(E-1)(E-3).
+ \label{A-s1-L}
+\end{equation}
+
+\subsubsection{Necessary interior equation}\label{sec-A.3.3}
+Use a real $\psi\in C_c^\infty(L,S)$ and put $F(s,z)=\mathcal L_z^*\psi$, where the adjoint is in $ds$ and $E^*=-E-1$. Equations~(\ref{A-s1-rad}) and (\ref{A-s1-lift}) imply that every identifiable continuous weight satisfies $\mathcal L_0 f=0$ distributionally. Changing to $\log s$ gives a constant-coefficient differential equation. Factoring it, or applying integrating factors to its first-order factors, gives precisely the span of $1,\log s,s,s^3$ on the open interval. Continuity fixes the endpoints. Conversely, if the distribution is nonzero, some real test yields a nonzero target gap. Two further witnesses must now remove the cubic and the logarithm independently at their respective contacts.
+
+\subsection{Disk contact at the exact closed band}\label{sec-A.4}
+
+\noindent\phantomsection\label{st-A-Lemma-3}\textbf{Lemma A.3.}
+If $\rho S\ge L$, there is a bounded density polynomial satisfying Eq.~(\ref{A-s1-rad}) with
+\begin{equation}
+ \int (1,s,s^3,\log s) f_0(s)\,ds
+  =\left(0,0,\frac{54\Delta}{aU}(1+\rho^{-1}),0\right)
+ \label{A-s1-cub}
+\end{equation}
+on any chosen $[a,U]\subset[L,S]$ with $a=\rho U$. At equality the construction occupies the whole band.
+
+\subsubsection{Extracting one edge at each endpoint}\label{sec-A.4.1}
+Let $\partial=\partial_s$ and introduce the branch factors
+\[
+ g_o=\sqrt{1-zs^2},\quad g_i=\sqrt{1-zs^2/\rho^2},\quad
+ g_c=s^{-1}\sqrt{(1-zs^2/\ell^2)(1-zs^2/u^2)} .
+\]
+On active intervals the two weighted disk derivatives equal $-4rg_o/\pi$ and $-4\rho r g_i/\pi$. The mixed derivative is an $s$-independent multiple of $g_c$ on its active branch, with a possible constant phase. Inactive derivatives vanish. Define the order-two operators
+\[
+ M_j\phi=\frac{{\rm Wr}(g_j,g_c,\phi)}{g_jg_c},\qquad j=o,i ,
+\]
+where the rows use ordinary derivatives of orders $0,1,2$. Dividing the first two columns by their functions after differentiation gives rational coefficients in $z$ regular at zero. This device uses no hypothesis that all three branches are simultaneously active. At zero the first two divided columns are $(1,0,0)^T$ and $(1,-1/s,2/s^2)^T$. Consequently
+\[
+ M_*=-\partial^2/s-2\partial/s^2,\quad
+ M_*s^2=-6/s,\quad M_*1=M_*(1/s)=0 .
+\]
+
+Define the rational functions $A,B$ by
+\[
+ zA(z)=(M_i g_o/g_o)|_{s=U},\qquad
+ zB(z)=(M_o g_i/g_i)|_{s=a}.
+\]
+Here $B(z)$ is an endpoint factor, distinct from the bandwidth ratio. Since $M_i g_i=M_o g_o=0$, apply $M_i$ or $M_o$ to the difference $g_o-g_i=\Delta z s^2/2+O(z^2)$. Both quotients have removable zeros after division by $z$ and
+\begin{equation}
+ A(0)=-3\Delta/U,\qquad B(0)=3\Delta/a.
+ \label{A-s1-ab}
+\end{equation}
+Prescribe $T_U f=B(z) M_i\partial f|_U$ and $T_a f=A(z)M_o\partial f|_a/\rho$. At $U$ only the outer derivative can survive $M_i$ and at $a$ only the inner derivative can survive $M_o$. For all frequencies avoiding edge coincidences at the endpoints and rational poles, both values on $H(rs)$ equal
+\[
+ \frac{-4rzA(z)B(z)}{\pi(1-\rho^2)}
+ {\bf1}_{rU<1}\sqrt{(1-r^2U^2)_+} .
+\]
+This uses $a/\rho=U$ and the inner derivative's factor $\rho$. A missing factor $1/\rho$ in $T_a$ would destroy the identity. The mixed state at the two endpoints need not agree.
+
+\subsubsection{From two boundary functionals to ordinary densities}\label{sec-A.4.2}
+Write $\mathcal L_z=\sum_{j=0}^4 c_j(s,z)\partial^j$. For smooth functions define
+\begin{align}
+ {\cal C}(f,b)&=\sum_{j=1}^4\sum_{k=0}^{j-1}
+    (-1)^k\partial^k(c_j b)\,\partial^{j-1-k}f,\nonumber\\
+ \int_a^U (b\mathcal L_z f-f\mathcal L_z^* b)\,ds
+   &=[{\cal C}(f,b)]_a^U .
+ \label{A-s1-green}
+\end{align}
+At either endpoint the map from $b,b',b'',b'''$ to the coefficients of $f''',f'',f',f$ is triangular with diagonal $c_4,-c_4,c_4,-c_4$. By Eq.~(\ref{A-s1-L}), $c_4(s,0)=-3\Delta s^4\ne0$. The two jet systems realizing $T_U$ and $T_a$ therefore have rational solutions regular at zero. Clear all denominators by one real polynomial $R(z)$ normalized at $R(0)=1$. Multiplying both jets by this same factor preserves matching. Hermite interpolation gives a potential $b(s,z)$ of degree at most seven in $s$, polynomial in $z$.
+
+Define $F=\mathcal L_z^*b$ \emph{on the interval}, then extend the resulting coefficients by zero. This choice avoids artificial endpoint distributions. For generic $r$ the physical kernel is smooth close to both endpoints. Split the potential by a smooth partition into an interior test and two endpoint pieces supported in the smooth regions. Equation~(\ref{A-s1-L}) applies to the first, and ordinary integration by parts applies to the others. Thus
+\[
+ \int_a^U H(rs)F(s,z)\,ds=-R(z)\{T_U H-T_a H\}=0 .
+\]
+The left side is continuous in $r$ by boundedness of $H$ and local boundedness of the polynomial on the finite interval. This fills every excluded frequency, including exact cutoffs.
+
+At $z=0$ all four candidate weights solve Eq.~(\ref{A-s1-L}). Hence their pairings with $f_0$ are the lower boundary form minus the upper. $M_*\partial$ kills $1,s,\log s$ and maps $s^3$ to $-18/s$. Using Eq.~(\ref{A-s1-ab}) gives
+\[
+ -18A(0)/(\rho a)+18B(0)/U=\frac{54\Delta}{aU}(1+\rho^{-1}) .
+\]
+This proves Eq.~(\ref{A-s1-cub}). The paired sources are supplied by Eq.~(\ref{A-s1-lift}). $\square$
+
+\subsection{Mixed contact by a compact Mellin construction}\label{sec-A.5}
+
+\noindent\phantomsection\label{st-A-Lemma-4}\textbf{Lemma A.4.}
+If $\ell S\ge uL$, there is a bounded density polynomial satisfying Eq.~(\ref{A-s1-rad}) whose zeroth coefficient pairs to zero with $1,s,s^3$ and nontrivially with $\log s$. We give a construction of log width exactly $\log(u/\ell)$.
+
+\subsubsection{Transform of the clipped fields}\label{sec-A.5.1}
+Write $\theta=\rho^2$, $\alpha=\ell^2$, $\beta=u^2$, $Q(v)=(v-\alpha)(\beta-v)$ and
+\[
+ K^*(p)=\int_0^\infty y^{p-1}K(y)\,dy,\qquad
+ F_j(p)=\int_L^S s^{-p-2j}f_j(s)\,ds .
+\]
+Start at $\mathrm{Re}\,p>0$. The transform of Eq.~(\ref{A-s1-rad}) is $\sum_j H^*(p+2j)F_j(p)=0$. Every exchange is absolute, since $L>0$, the number of coefficients is finite and the physical field has bounded frequency support. Conversely along any vertical line of positive real part the transform is a Fourier transform in $\log r$ of an integrable function. Fourier uniqueness and continuity recover the identity at all $r>0$, then at zero.
+
+Integrate Eq.~(\ref{A-s1-der}) by parts, using $y^pK(y)\to0$ at the lower endpoint and continuity at both optical edges. With $\mathrm B$ the beta function, this gives
+\begin{align}
+ P^*(p)&=\frac{2}{\pi p}\mathrm B((p+1)/2,3/2),&
+ \frac{P^*(p+2j)}{P^*(p)}&=\frac{p}{p+2j}r_j(p),\nonumber\\
+ r_j(p)&=\prod_{k=0}^{j-1}\frac{p+2k+1}{p+2k+4},&
+ D_j(p)&=(p+2j)C^*(p+2j)\nonumber\\
+ &&&=\frac2\pi\int_\alpha^\beta v^{p/2+j-1}\sqrt Q\,dv .
+ \label{A-s1-trans}
+\end{align}
+The displayed $D_j$ extend to entire functions since $\alpha>0$. We will evaluate the coefficient transforms at nonpositive parameters, never a divergent integral of the original pupil there.
+
+\subsubsection{A simultaneous cancellation of all three optical terms}\label{sec-A.5.2}
+
+For a polynomial $B(v)$ define a finite column $A_B(p)$ by linearity. For $v^n$, put $t=p+2n$. Its only entries, at $j=n,n+1,n+2$, are
+\begin{equation}
+ \theta(t+1)(t+3),\quad -(1+\theta)(t+4)(t+3),\quad (t+4)(t+6).
+ \label{A-s1-shifts}
+\end{equation}
+Multiplication by the respective $r_j$ reduces these to $r_n(t+1)(t+3)$ times $\theta,-(1+\theta),1$. Their unweighted sum and their sum weighted by $\theta^j$ both vanish. The latter identity handles the inner disk because the Mellin dilation factor is $\rho^{p+2j+2}$. Cancelling only the outer disk would leave a residual.
+
+Set $S_B(p)=\sum_j D_j(p)A_{B,j}(p)$ and prescribe
+\begin{equation}
+ F_j(p)=(p+2j)\left[A_{B_0,j}(p)S_{B_1}(p)-A_{B_1,j}(p)S_{B_0}(p)\right].
+ \label{A-s1-F}
+\end{equation}
+The common $p+2j$ cancels the denominator in each shifted transform. Both disk responses vanish by Eq.~(\ref{A-s1-shifts}). The mixed term is proportional to $S_{B_0}S_{B_1}-S_{B_1}S_{B_0}$. The remaining tasks are to preserve a log response and to realize Eq.~(\ref{A-s1-F}) on the allowed support.
+
+\subsubsection{A strictly nonzero pairing}\label{sec-A.5.3}
+
+Let $D_v=v\partial_v$. Acting on monomials in Eq.~(\ref{A-s1-shifts}) gives
+\begin{align}
+ \sum_j A_{B,j}(p)v^j&=T_p B,\qquad
+ T_p=P_2(D_v+p/2)^2+P_1(D_v+p/2)+P_0,\nonumber\\
+ P_2&=4(v-1)(v-\theta),\nonumber\\
+ P_1&=8\theta-14(1+\theta)v+20v^2,\nonumber\\
+ P_0&=3\theta-12(1+\theta)v+24v^2 .
+ \label{A-s1-T}
+\end{align}
+Here $P_i$ are polynomial coefficients and carry no disk interpretation. At zero write $\omega=2\sqrt Q/(\pi v)$, $A=vP_2$ and $E_1=P_2+P_1$. On $\alpha<v<\beta$ the formal adjoint in $dv$ satisfies
+\begin{align}
+ T_0^*\omega
+ &=\frac2\pi\big[(A\sqrt Q)''-(E_1\sqrt Q)'+P_0\sqrt Q/v\big]
+ =\frac{2N(v)}{\pi v Q^{3/2}},\nonumber\\
+ N&=[v(A''-E_1')+P_0]Q^2+v(A'-E_1/2)QQ'\nonumber\\
+ &\hspace{1cm}+\tfrac12vAQQ''-\tfrac14vA(Q')^2 .
+ \label{A-s1-N}
+\end{align}
+In particular $N$ is polynomial. Because $\theta<\beta<1$,
+\[
+ N(\beta)=-\beta^2(\beta-1)(\beta-\theta)Q'(\beta)^2>0 .
+\]
+This check also works at $\rho=\ell=1/3$, where the lower mixed radius and the inner disk radius coincide.
+
+For integer $h\ge7$ take $B_0=Q^h$, $B_1=vQ^hN$. In $S_{B_1}(0)$ the factors $B_1$ and $B_1'$ absorb the singular derivatives of $\omega$. On a truncated interval the boundary terms are $O(\epsilon^{h-1/2})$ at distance $\epsilon$ from either end. Thus integration by parts yields
+\[
+ S_{B_1}(0)=\frac2\pi\int_\alpha^\beta Q^{h-3/2}N^2\,dv>0 .
+\]
+This use of the interior adjoint is justified by the vanishing input. No integrability of $T_0^*\omega$ alone at the endpoints is assumed.
+
+Only the constant monomial contributes to the zero column. $B_1(0)=0$ as a polynomial value and $B_0(0)=(-\alpha\beta)^h$, so
+\begin{equation}
+ F_0(p)=p\theta(p+1)(p+3)(-\alpha\beta)^hS_{B_1}(p).
+ \label{A-s1-F0}
+\end{equation}
+Therefore $F_0(0)=F_0(-1)=F_0(-3)=0$ and
+\[
+ -F_0'(0)=-3\theta(-\alpha\beta)^h S_{B_1}(0)\ne0 .
+\]
+The log response is positive for odd $h$, negative for even $h$. The sign can be reversed by exchanging the two sources. In particular $h=7$ has positive response, whereas increasing the power by one without reorientation reverses that sign.
+
+\subsubsection{A second test of nonvanishing}\label{sec-A.5.4}
+The full polynomial $N$ is convenient for an explicit positive integral. One can also avoid constructing it. In $T_0^*\omega$ the only term of order $(\beta-v)^{-3/2}$ at the upper endpoint comes from $(A\sqrt Q)''$. Its leading coefficient is $-A(\beta)\sqrt{\beta-\alpha}/(2\pi)>0$. The single derivative and undifferentiated terms are lower order. Take $B_1=v^j Q^h$ with $j\ge1$. After the same integration by parts the sign is that of
+\[
+ \int_\alpha^\beta v^j Q^h T_0^*\omega\,dv .
+\]
+The integrable density multiplying $v^j$ is positive on some interval $(b,\beta)$. Choose $b<b'<b''<\beta$. The positive contribution on $[b',b'']$ is at least a fixed positive constant times $(b')^j$. The absolute contribution below $b$ is at most a fixed constant times $b^j$. For all sufficiently large fixed $j$ the pairing is positive. This provides a check independent of the lower coefficients in Eq.~(\ref{A-s1-N}). It uses only the leading singularity and does not require a favorable sign at $\alpha$. The factor $v^j$ keeps $B_1(0)=0$, so the zero-column argument and support width are unchanged.
+
+\subsubsection{Why equality needs no slack}\label{sec-A.5.5}
+
+Using $w=-\log y$ and $J=[-\log u,-\log\ell]$ in Eq.~(\ref{A-s1-trans}) gives
+\[
+ D_j(p)=\int_J e^{-pw}\frac4\pi e^{-2jw}\sqrt{Q(e^{-2w})}\,dw .
+\]
+In particular $S_B$ is the transform of a differential expression on this same interval. Group the coefficients of $p$ \emph{after} summing the shifted columns:
+\begin{equation}
+ S_B(p)=\int_J e^{-pw}\frac4\pi \sqrt{Q(v)}\,[T_p B](v)\,dw,\qquad v=e^{-2w}.
+ \label{A-s1-compact}
+\end{equation}
+Each coefficient of $p$ inside the integrand is a smooth factor times at least $Q^{h-2+1/2}$. This follows since $T_p$ differentiates $B$ at most twice. At either endpoint of $J$, $Q(e^{-2w})$ has a simple zero. For $h=7$ the exponent is at least $11/2$, so the extension by zero has five continuous derivatives, all vanishing at both ends through order five.
+
+The powers of $p$ used by Eq.~(\ref{A-s1-F}) have degree at most $1+2+2=5$. Under our bilateral convention, multiplication by $p$ acts as $\partial_w$ on compactly supported distributions. The previous estimate shows the result is a bounded continuous density, with no endpoint delta terms. Equation~(\ref{A-s1-F}) only multiplies a single transform by polynomials before subtraction. There is no convolution of two interval densities and therefore no doubling of the required width.
+
+Let $g_j$ be the resulting densities. The interval has length $\log(u/\ell)$. Translate every $g_j$ by the same amount so its support lies in $[\log L,\log S]$, possible also at equality. This multiplies all transforms by $e^{-p\tau}$, leaving the zero identities intact. Equation~(\ref{A-s1-F0}) has a simple zero at zero, hence this translation does not change $F'_0(0)$. With $g_j$ now denoting translated functions, put
+\[
+ f_j(s)=s^{2j-1}g_j(\log s).
+\]
+Substitution gives exactly $\int s^{-p-2j} f_j(s)\,ds=\int e^{-pw}g_j(w)\,dw$. This proves both the radial identity and the required moment pairings. The lift of \hyperref[sec-A.3]{Sec.~A.3} concludes the proof. $\square$
+
+\subsection{Classification and arbitrary finite endpoint order}\label{sec-A.6}
+
+If $S/L\ge1/\rho$, the interval $[L,L/\rho]$ fits and \hyperref[st-A-Lemma-3]{Lemma~A.3} applies. If $S/L\ge u/\ell$, \hyperref[st-A-Lemma-4]{Lemma~A.4} applies on $[L,Lu/\ell]$. Both responses annihilate $1,s$. The former changes only the cubic and the latter only the logarithm in the four-dimensional candidate space. Hence at simultaneous equality no linear combination with a nonzero coefficient of either missing term can survive. Combining with \hyperref[sec-A.2]{Secs.~A.2}--\hyperref[sec-A.3]{A.3} proves \hyperref[st-M-Theorem-1]{Theorem~1} of the main text.
+
+\noindent\phantomsection\label{st-A-Lemma-5}\textbf{Lemma A.5 (finite vanishing order).}
+For either witness and each fixed integer $k\ge0$, the coefficients can be chosen so that their zero extensions are $C^k$ and vanish with their first $k$ derivatives at the two ends of the contact band.
+
+For \hyperref[st-A-Lemma-3]{Lemma~A.3}, after solving for the four endpoint jets, additionally impose $\partial_s^j(\mathcal L_z^* b)=0$ for $0\le j\le k$ at each end. The next free jet is $b^{(4+j)}$ with coefficient $c_4(s,z)$ regular and nonzero at $z=0$. Solve successively, clear rational denominators at both ends with one normalized polynomial in $z$ and perform higher-order Hermite interpolation. This operation preserves the original boundary forms at zero since they use only jets through order three. It also preserves their common factor at every generic frequency. For \hyperref[st-A-Lemma-4]{Lemma~A.4}, choose $h\ge k+7$. After at most five derivatives the minimum inward power is $h-13/2>k$. The nonzero response was proved for each such $h$. These choices may depend on $k$. The argument supplies no single infinitely flat witness with a fixed nonzero response.
+
+\subsection{Separated spectral intervals and a point-source control}\label{sec-A.7}
+
+For a known finite ordered list of compact spectral hulls $[a_j,b_j]$ with $b_j<a_{j+1}$ and $b_j/a_j<u/\ell$, equality determines the log integral on each group. At a given step the sum of the mixed fields of the remaining groups vanishes. This is true initially by \hyperref[st-A-Lemma-2]{Lemma~A.2}. For the lowest remaining hull $[a,b]$ and next start $c>b$, choose
+\[
+ \max(\ell/a,u/c)<t<u/b .
+\]
+Omit $u/c$ for the last group. All colors of the current group lie in partial overlap and every later group is extinct. This isolates a zero germ. The boundary average in \hyperref[sec-A.2]{Sec.~A.2} recovers the entire physical mixed field of this group as zero. At small positive frequencies that field equals $\rho^2$ times its spatial characteristic function, which thus vanishes identically by continuation. The half-difference in Eq.~(\ref{A-s1-log}) gives the raw log integral. Subtract the recovered field, then iterate. This includes singleton hulls and arbitrary atoms. A long containing hull for a set with holes does not certify a full contact interval.
+
+For a known common point, a continuous open scan determines the whole spectrum. Cancel the known phase near zero. Every odd Taylor coefficient of $P_0$ is nonzero, by the binomial expansion of its derivative. The inner disk contributes the strictly positive multiplier $\rho^{2-(2j+1)}$ relative to the outer coefficient of degree $2j+1$. The mixed term is constant there. Thus every odd spectral moment is known. Polynomials in $s^2$ approximate $f(s)/s$ uniformly for continuous $f$ on a positive band, since $s\mapsto s^2$ is one-to-one there. All continuous integrals, hence the law, follow. This restricted-source control is important for interpreting the fixed-pixel obstruction in \hyperref[sec-B]{Appendix~B}.
+
+\subsection{Failure modes and limits of the certificate}\label{sec-A.8}
+
+For completeness, a nonzero lifted density $v$ in Eq.~(\ref{A-s1-lift}) can be normalized without choosing a small perturbation amplitude. Its positive and negative parts give probability densities $2v^\pm/\|v\|_1$. Both have the same image and spatial marginal. For a spectral weight $f$ the resulting gap is
+\begin{equation}
+ \frac{2|\int f(s) f_0(s)\,ds|}{\|v\|_1}
+ \ge \frac{2|\int f(s) f_0(s)\,ds|}{\sum_j\|f_j\|_1\|(-\Delta)^j\chi\|_1}.
+ \label{A-gap}
+\end{equation}
+Here $v=\sum_j f_j(s)(-\Delta)^j\chi$ with unit-mass $\chi$. A bump $\chi_R(x)=R^{-2}\chi_1((x-x_0)/R)$ has derivative norms $R^{-2j}\|(-\Delta)^j\chi_1\|_1$. Mixing common background of mass $\lambda$ into both sources reduces the gap by the factor $1-\lambda$.
+
+\begin{itemize}
+ \item \textbf{At a collapsed gap.} An empty isolating interval alone implies no lower bound. The independent boundary responses in \hyperref[st-A-Lemma-3]{Lemma~A.3} and \hyperref[st-A-Lemma-4]{Lemma~A.4} supply the missing direction of proof.
+ \item \textbf{At an optical edge.} A pointwise annihilator can leave distributions. The fifth-order zero in \hyperref[sec-A.3]{Sec.~A.3} kills all possible terms of order through four. At an interval endpoint the potential must be differentiated before extension.
+ \item \textbf{At matched radii.} When $\rho=1/3$, repeated edges are counted only once in $Z$. At $\rho=\sqrt2-1$ both threshold tests fail at equality, while $\Delta>0$ and $N(\beta)>0$ still hold. Neither argument is uniform as $\rho$ approaches 0 or 1.
+ \item \textbf{At a spectral atom.} The positive witnesses above are densities. They exclude every continuous weight claimed in the theorem. The proof of that assertion alone does not exclude arbitrary modifications of a weight on a Lebesgue-null set.
+ \item \textbf{At high derivative order.} In Eq.~(\ref{A-s1-compact}) grouping precedes differentiation. Differentiating each raw square-root density five times as an ordinary function would be invalid. The signed lift gives existence for small perturbations and no lower bound on a practically visible gap.
+\end{itemize}
+The accompanying symbolic certificate checks algebraic identities and deliberately incorrect variants. The continuation, distribution, support and positivity arguments are mathematical steps outside its scope.
+
+\FloatBarrier
+
+\section{Finite detector positions and photon risk}\label{sec-B}
+
+Theorems 2 and 3 distinguish two limitations. A finite list of positions can leave different spectra compatible with the same exact readings. When positions can vary, the photon cost is governed by how closely a weighted combination of the available measurements can approximate the desired target.
+
+\subsection{A common experiment and two different resources}\label{sec-B.1}
+
+Write $\mathcal X=[L,S]\times K$ for the compact source domain in the main article, $0<L<S$. Let $\mathcal P$ be a nonempty compact set of allowed square centers. A source is a probability $\mu$ on $\mathcal X$. Each trial first selects a center $p$ and then draws one independent incident photon. It records only the binary hit $Y$, with
+\begin{equation}
+ {\Pr}_\mu(Y=1\mid p,\text{past})=(\mathcal A\mu)(p)=
+ \int Q(p;s,x)\,d\mu(s,x).
+ \label{B-s2-Q}
+\end{equation}
+Here $Q$ is the integral of the normalized monochromatic intensity over $p+D$ for a photon emitted at $x$ with scale $s$. The detector $D$ is a fixed square of positive finite side. There are no unknown efficiencies, routing labels or chromatic shifts. A policy is a sequence of measurable probability kernels of the recorded past, common to all sources. Observed centers, internal randomization independent of the source and misses may all be used in estimation.
+
+Exact means on a given set of centers and a budget of $n$ incident photons are different resources. The first experiment specifies the entire restricted function $\mathcal A\mu$. The second samples Bernoulli variables, with no access to their expectations. A finite array of disjoint pixels with known exact mean probabilities gives a finite list of linear observations. The count model here, however, uses one selected square per incidence. Simultaneous categorical readout, overlapping event flags and a conditional-on-detection experiment may yield different statistical bounds.
+
+We write $f\in C(\mathcal X)$ for a real target and $T_f(\mu)=\mu(f)$. For a spectral target the lifted function is independent of $x$. The norm $\|\nu\|_{\rm TV}=|\nu|(\mathcal X)$ is the total mass of the variation measure. The statistical distance between two probabilities is $d_{\rm TV}(P,Q)=\|P-Q\|_{\rm TV}/2$. This distinction fixes the factors of two below.
+
+\subsection{A finite list of exact means}\label{sec-B.2}
+
+\noindent\phantomsection\label{st-B-Proposition-1}\textbf{Proposition B.1 (exact diameter).}
+Let $q_1,\ldots,q_m$ be continuous real functions on any compact metric source domain and set $V_m=\mathrm{span}\{1,q_1,\ldots,q_m\}$. Define
+\[
+ d_m(f)=\inf_{v\in V_m}\|f-v\|_\infty,\qquad
+ \Delta_m(f)=\sup_{\mu_+,\mu_-}
+       |T_f(\mu_+)-T_f(\mu_-)|
+\]
+where the supremum is over probability pairs agreeing on every $q_i$. Then
+\begin{equation}
+ \Delta_m(f)=2d_m(f).
+ \label{B-s2-diam}
+\end{equation}
+The maximum is attained. Exact identification is equivalent to membership in $V_m$. This equivalence allows arbitrary nonlinear reconstruction procedures.
+
+\noindent\emph{Proof.}
+Subtract any $v\in V_m$ inside the difference. The norm of the difference measure is at most two, proving the upper bound. If $f$ is outside the closed finite-dimensional span, a norming functional on the quotient $C(\mathcal X)/V_m$, extended by Hahn--Banach, is represented by a real signed measure $\nu$ of variation mass one with $\nu(V_m)=0$ and $\nu(f)=d_m(f)$. The notation $\nu(V_m)=0$ means it annihilates every member. Since constants are included, the two Jordan parts have mass $1/2$. Put $\mu_\pm=2\nu^\pm$. These laws realize the lower bound. If $d_m(f)=0$, take identical probabilities. $\square$
+
+For the polynomial basis this is the duality between moment matching and best approximation \cite{wy16,hjw}. The proof above works for finite spans of physical kernels, including linearly dependent responses. The minimax absolute error with exact means equals $d_m(f)$. A best uniform approximant exists by finite dimensionality. Its expectation, computed directly from the means, achieves this error. Conversely a single output on the maximizing pair must be in error by at least half their separation on one member. Thus the maximum is over all pairs and all possible data values. It need not be the diameter at a particular observed object.
+
+\subsubsection{An atomic witness with a support bound}\label{sec-B.2.1}
+Let $r=\dim V_m$. For a best approximant $v_*$ with $d_m(f)>0$ the norming signed measure is supported where $|f-v_*|=d_m(f)$, with sign equal to that of the residual. Otherwise the inequality $\nu(f-v_*)\le d_m(f)\|\nu\|_{\rm TV}$ would be strict. In an $r$-element basis of $V_m$ the signed evaluation vectors on those extreme points have zero in their convex hull, by integration against $|\nu|$. The set of signed vectors is compact, since the two extreme sets are closed and disjoint. Carath\'eodory's theorem gives a convex combination of at most $r+1\le m+2$ such vectors. The corresponding signed point masses still have norm one and pair with the residual to $d_m(f)$. Normalizing the two signs produces a maximizing pair with at most $m+2$ points across the two supports combined. This is an existence bound, not a claim of minimum support.
+
+\subsubsection{Arbitrary position--spectrum dependence}\label{sec-B.2.2}
+Use $q_i=Q(p_i;\cdot,\cdot)$ for finite centers. If a pure spectral $f$ belongs to $V_m$, then, for every fixed $s$,
+\[
+ f(s)=c+\sum_i a_i Q(p_i;s,x)\qquad (x\in K).
+\]
+Each kernel as a function of $x$ has compact Fourier support, hence is real analytic on the plane. The identity on an interior disk extends to all $x$. Each square integral tends to zero as $|x|\to\infty$ by integrability of the monochromatic intensity. Thus $f(s)=c$ throughout the band. The result requires a spatial interior, but imposes no sampling geometry. Any finite registered set of bounded, positive-area pixels gives the same argument for its separate means. An added miss coordinate is redundant if determined by these means.
+
+\subsection{The more restrictive known-point experiment}\label{sec-B.3}
+
+Now fix the same known spatial position $x_0$ at every wavelength in every competing law. The preceding continuation in $x$ is unavailable. Restrict the function space to $[L,S]$ and use $q_i(s)=Q(p_i;s,x_0)$. In angular Fourier variables take $v=L/s$ and change variables $k=v\xi/L$. For the real even annular transfer $H$ the result is
+\begin{equation}
+ q_i(L/v)=\frac{v^2}{(2\pi L)^2}\int_D\int_{|\xi|\le1} H(|\xi|)
+ \cos\!\left(\frac{v\,\xi\cdot(p_i+y-x_0)}{L}\right)d\xi\,dy .
+ \label{B-s2-entire}
+\end{equation}
+The integral and all its derivatives converge uniformly on compact complex $v$ sets, by boundedness of the disk, window and fixed center. Hence each right side is even entire in $v$ and analytic at zero, starting at order two. Equivalently it is entire in $t=v^2$. There is no need to choose a branch of $\sqrt t$ inside a complex integral.
+
+\noindent\phantomsection\label{st-B-Proposition-2}\textbf{Proposition B.2 (fixed point).}
+For the finite list in Eq.~(\ref{B-s2-entire}),
+\begin{equation}
+ V_m\cap\mathrm{span}\{1,s,s^3,\log(s/s_*)\}=\mathrm{span}\{1\}.
+ \label{B-s2-even}
+\end{equation}
+Indeed an equality with an element of $V_m$ would equate an even entire function on $v\in[L/S,1]$ to
+\[
+ c+b_1 L/v+b_3 L^3/v^3-b_{\log}\log v .
+\]
+Real analytic uniqueness extends equality on the positive axis. Boundedness as $v\downarrow0$ first forces $b_3=0$ by multiplying by $v^3$, then $b_1=0$ by multiplying by $v$, then $b_{\log}=0$. Including a term in $s^2$ would insert $v^{-2}$ between the two pole orders. A term proportional to $1/s$ becomes linear in $v$ and must also vanish by evenness. These statements exclude the specified weights, not every possible nonconstant weight for a known point. For example, a measured $q_i$ itself is identifiable.
+
+\subsubsection{Two strictly positive smooth spectra without point masses}\label{sec-B.3.1}
+Let $\Pi_m$ be the orthogonal projection onto $V_m$ in $L^2([L,S],ds)$. The projection uses the span and remains well defined when some centers have identical responses. For a real smooth $f$ excluded by Eq.~(\ref{B-s2-even}), put
+\begin{equation}
+ g=f-\Pi_m f,\qquad
+ p_\pm(s)=(S-L)^{-1}\pm\epsilon g(s),\qquad
+ 0<\epsilon<[(S-L)\|g\|_\infty]^{-1}.
+ \label{B-s2-proj}
+\end{equation}
+These densities are smooth on the closed band and strictly positive. Their masses are one by $g\perp1$. They have the same means by $g\perp q_i$, and
+\begin{equation}
+ T_f(p_+)-T_f(p_-)=2\epsilon\|g\|_{L^2(ds)}^2>0.
+ \label{B-s2-positive}
+\end{equation}
+Continuity prevents an almost-everywhere equality from hiding a pointwise discrepancy. This construction is the continuum counterpart of orthogonal spectral residuals in color science \cite{cohen,zhu}. The $L^2$ projection is used to construct a smooth pair. It need not maximize Eq.~(\ref{B-s2-diam}), which uses the uniform norm.
+
+One may even prescribe the relative changes of the three moments locally. Let $g_i$ be the three residuals for $s,s^3,\log(s/s_*)$. A dependence would violate Eq.~(\ref{B-s2-even}), so $G_{ij}=\int g_i g_j\,ds$ is positive definite. For direction $b\in\mathbb R^3$, use $g=\sum_i(G^{-1}b)_i g_i$ in Eq.~(\ref{B-s2-proj}). For sufficiently small amplitude, the moment difference vector is $2\epsilon b$. The amplitude can be very small for a nearly singular Gram matrix. No sampling-independent size is promised.
+
+For comparison, the known-point continuous scan recovers the full spectral distribution as shown in \hyperref[sec-A.7]{Sec.~A.7}. The discrepancy comes from fixing a finite list for all sources. A known, finite-dimensional spectral model could yield a different answer.
+
+\subsection{The statistical approximation problem}\label{sec-B.4}
+
+Let $\omega$ be a finite real signed measure on $\mathcal P$. For $t\ge0$ define
+\begin{align}
+ \mathcal A^*\omega(s,x)&=\int_{\mathcal P}Q(p;s,x)\,d\omega(p),\nonumber\\
+ D_f(t)&=\inf_{c,\omega}
+ \left\{\|f-c-\mathcal A^*\omega\|_\infty+t\|\omega\|_{\rm TV}\right\}.
+ \label{B-s2-D}
+\end{align}
+The constant is free since total incident mass is known. The function $D_f$ is nondecreasing, concave and bounded by the best constant error. The problem is a bias versus measurement-amplification tradeoff in the tradition of optimal recovery and statistical duality \cite{don,jud,pw}. Experimental design for linear functionals also arises with kernel Hilbert space constraints \cite{mk}. Here the norm on the data side is set by the selectable square centers.
+
+\noindent\phantomsection\label{st-B-Proposition-3}\textbf{Proposition B.3 (dual formula).}
+For all $t\ge0$,
+\begin{equation}
+ D_f(t)=\max_{\nu}\{|\nu(f)|:\ \nu(1)=0,\ \|\nu\|_{\rm TV}\le1,\
+                         \|\mathcal A\nu\|_\infty\le t\}.
+ \label{B-s2-dual}
+\end{equation}
+
+For any feasible $\nu$, subtract $c+\mathcal A^*\omega$ and use Fubini. The remainder is bounded by the approximation error and $|\omega(\mathcal A\nu)|\le t\|\omega\|_{\rm TV}$. Conversely $D_{(\cdot)}(t)$ is a symmetric sublinear seminorm bounded by the uniform norm. For a nonzero target, the functional $\lambda f\mapsto\lambda D_f(t)$ on its span is dominated by that seminorm. Hahn--Banach extends it to $C(\mathcal X)$. The Riesz representation gives a measure of variation mass at most one. Testing constants forces zero mass. Testing $Q(p;\cdot)$ using $\omega=\delta_p$ yields $|\mathcal A\nu(p)|\le t$ at every center. This attains the right side, including the zero-seminorm case. The zero target is immediate.
+
+At $t=0$, $D_f(0)$ is half the largest exact target ambiguity by the Jordan argument, padding both parts by the same probability mass if necessary. In particular, $D_f(0)=d_m(f)$ for a finite center set. For an infinite scan $D_f(0)$ is distance to the \emph{closure} of the affine observation span. Zero distance does not require an exact bounded signed-measure decoder. The infimum definition gives $D_f(t)\downarrow D_f(0)$ as $t\downarrow0$ by first selecting a fixed near-minimizer at zero and then reducing $t$. No exchange of limits with an unknown optimal measure is needed.
+
+\subsection{Risk bounds against all adaptive strategies}\label{sec-B.5}
+
+Let $\mathcal R_n(f)$ be the infimum over all policies and estimators of the supremum over $\mu$ of root mean squared error. For clarity, the square root is taken after expectation over all observations and randomization. Let
+\[
+ q_*=\min_{\mathcal P\times\mathcal X}\min(Q,1-Q).
+\]
+The monochromatic intensity is nonnegative, real analytic and normalized. The square and its complement both contain nonempty open sets. If either had zero intensity integral, the intensity would vanish on an open set and hence everywhere. Joint continuity follows directly from the integral representation with bounded variables. Compactness therefore gives $q_*>0$. The constant depends on the scan and the optical setup. Enlarging the scan without bound would destroy this argument.
+
+\noindent\phantomsection\label{st-B-Proposition-4}\textbf{Proposition B.4 (two-sided bound).}
+Put $\lambda_*=\sqrt{q_*(1-q_*)/2}$. Then
+\begin{equation}
+ \frac{\lambda_*}{4} D_f(n^{-1/2})
+ \le\mathcal R_n(f)\le D_f((2\sqrt n)^{-1})\le D_f(n^{-1/2}) .
+ \label{B-s2-risk}
+\end{equation}
+The upper bound uses a nonadaptive randomized design. The lower bound allows arbitrary adaptive choices.
+
+\subsubsection{Achievability and the contribution of design randomness}\label{sec-B.5.1}
+For $\omega\ne0$ put $M=\|\omega\|_{\rm TV}$ and $h=d\omega/d|\omega|$. Choose independent centers with law $|\omega|/M$, so $|h|=1$ almost everywhere. Use
+\begin{equation}
+ \widehat T=c+\tfrac12\omega(\mathcal P)+
+        \frac M n\sum_{i=1}^n h(p_i)(Y_i-\tfrac12).
+ \label{B-s2-est}
+\end{equation}
+Its expectation is $c+\omega(\mathcal A\mu)$, hence the absolute bias is bounded by the uniform approximation error. Each signed and centered summand has squared magnitude $1/4$ including randomness of the center, so the standard deviation is at most $M/(2\sqrt n)$. The triangle inequality in $L^2$ and the infimum over designs give the upper bound. For $\omega=0$ use the constant. Without centering $Y_i$ the safe standard-deviation bound would be $M/\sqrt n$ because randomizing the center adds variability. The offset in Eq.~(\ref{B-s2-est}) recovers the same expectation. This refinement changes no rate statement.
+
+\subsubsection{A lower bound with random centers and arbitrary history}\label{sec-B.5.2}
+Take a feasible $\nu$ at $t=n^{-1/2}$, with Jordan masses $a=\|\nu\|_{\rm TV}/2$. For an arbitrary common probability $\pi_0$ use
+\begin{equation}
+ \mu_\pm=\lambda_*\,\nu^\pm+(1-\lambda_*a)\pi_0.
+\end{equation}
+Both are probabilities. The target gap is $\lambda_*|\nu(f)|$, and the hit means differ by at most $\lambda_*/\sqrt n$ everywhere. For Bernoulli means $p,q\in[q_*,1-q_*]$, the log bound $\log x\le x-1$ yields
+\[
+ {\rm KL}({\rm Bern}(p),{\rm Bern}(q))
+ \le (p-q)^2/[q(1-q)] .
+\]
+At a common history the center selection kernels are identical. They contribute zero conditional divergence even when their marginal distributions under the two sources are different. The chain rule therefore gives
+\begin{equation}
+ {\rm KL}(\mathbb P_+^n,\mathbb P_-^n)\le
+ \frac{n\|\mathcal A(\mu_+-\mu_-)\|_\infty^2}{q_*(1-q_*)}\le\frac12 .
+ \label{B-s2-kl}
+\end{equation}
+Pinsker's inequality gives $d_{\rm TV}\le1/2$. The test selecting the nearer target from an estimator errs with summed probability at least $1-d_{\rm TV}\ge1/2$. In at least one world the error probability is at least $1/4$, and on that event the absolute estimation error is at least half the gap. Taking the root mean square gives at least one quarter of the gap. Maximizing via Eq.~(\ref{B-s2-dual}) proves the left inequality.
+
+\subsubsection{The exact limiting risk}\label{sec-B.5.3}
+For an equal-field pair, the full data laws coincide for every policy by induction on histories. The triangle inequality under this common law bounds the worst-case root risk below by half the target separation. Taking the supremum and combining with the upper bound gives
+\begin{equation}
+ D_f(0)\le\mathcal R_n(f),\qquad \lim_{n\to\infty}\mathcal R_n(f)=D_f(0).
+ \label{B-s2-limit}
+\end{equation}
+This holds for a fixed compact design set, even one with no interior. A finite set thus has a positive limiting risk whenever $f\notin V_m$. For a compact set with interior, \hyperref[st-M-Theorem-1]{Theorem~1} of the main text determines exactly when a continuous spectral target has zero limiting risk. The policy is allowed to change with $n$. Having an increasing number of distinct centers is not by itself a consistency criterion.
+
+\subsection{A slow lower bound on a fixed bounded scan}\label{sec-B.6}
+
+\subsubsection{A uniform polynomial approximation to the optical responses}\label{sec-B.6.1}
+Put $t=(L/s)^2\in[A,1]$, $A=(L/S)^2$, and $v=\sqrt t$ in Eq.~(\ref{B-s2-entire}), now allowing any $x\in K$. Define
+\[
+ R=\max_{p\in\mathcal P,\,y\in D,\,x\in K}\frac{|p+y-x|}{L},\qquad
+ C=\frac{|D|}{(2\pi L)^2}\int_{|\xi|\le1}|H(|\xi|)|\,d\xi .
+\]
+The cosine Taylor polynomial through degree $2m-1$ contains $m$ even terms. After multiplication by $t$, the response is approximated by a polynomial of degree at most $m$ in $t$, uniformly in $p,x$, with absolute error at most
+\begin{equation}
+ E_m=C\,R^{2m}/(2m)! .
+ \label{B-s2-err}
+\end{equation}
+This uses the real Taylor remainder and the unit bound on the real cosine derivatives. For measures matching moments through order $m$ at a common point, the mean difference is at most $2E_m$. More generally, cancellation against $t^j$ times every continuous spatial test is enough, with the bound scaled by the variation mass of the signed difference.
+
+\subsubsection{A pair with exact moment cancellations}\label{sec-B.6.2}
+Fix a known $x_0$ in the admitted support and set
+\[
+ t=\frac{1+A}{2}+\frac{1-A}{2}\cos\theta,\quad 0\le\theta\le\pi,\quad j=m+1 .
+\]
+Push the probabilities $(1\pm\cos j\theta)d\theta/\pi$ to $s=L/\sqrt t$ at $x_0$. They are normalized and nonnegative. Orthogonality matches each polynomial of degree at most $m$ in $t$. This uses the moment-matching principle in a compact optical experiment \cite{wu}. We can compute the separation of a specified moment directly, without a best-approximation asymptotic.
+
+Put $q=(1-\sqrt A)/(1+\sqrt A)=(B-1)/(B+1)\in(0,1)$, $C_0=(1+\sqrt A)^2/4$. Then $t=C_0|1+qe^{i\theta}|^2$. For a real even function with complex Fourier coefficient $c_j$, the difference of expectations equals $2c_j$ by the density normalization. The series for $\log(1+qe^{i\theta})$ gives
+\begin{equation}
+ \Delta T_{\log(s/s_*)}=(-1)^j q^j/j .
+ \label{B-s2-log}
+\end{equation}
+For $\nu=1,3$ put $a=\nu/2$ and $b_k=(a)_k/k!$, using rising factorials. The two binomial series converge absolutely since $q<1$ and give
+\begin{equation}
+ \Delta T_{s^\nu}=2L^\nu C_0^{-a}(-1)^j q^j
+                   \sum_{k\ge0}b_{j+k} b_k q^{2k}.
+ \label{B-s2-nu}
+\end{equation}
+All terms in the sum are positive. By the gamma ratio $b_j\sim j^{a-1}/\Gamma(a)$. For $a=1/2$, $b_{j+k}/b_j\le1$. For $a=3/2$, the ratio is a product of $1+1/[2(j+i)]$ for $1\le i\le k$, bounded by $k+1$. Thus the sum divided by $b_j$ tends by dominated convergence to $(1-q^2)^{-a}$. In particular the three magnitudes have distinct orders
+\[
+ q^j j^{1/2},\qquad q^j j^{-1/2},\qquad q^j j^{-1}
+\]
+for the cubic, linear and logarithmic weights respectively. For any fixed nonconstant linear combination of these and the constant, the first nonzero coefficient in this order dominates. Lower powers cannot cancel it asymptotically. This strengthens the coordinatewise argument without a uniform claim over sequences of changing target weights.
+
+\subsubsection{A bound at a given count and the logarithmic limit}\label{sec-B.6.3}
+The Bernoulli divergence argument gives $d_{\rm TV}(\mathbb P_+^n,\mathbb P_-^n)\le \sqrt{2n}\,E_m/\sqrt{q_*(1-q_*)}$. The midpoint test therefore yields
+\begin{equation}
+ \mathcal R_n(f)\ \ge\ \frac{|\Delta T_f|}{2}
+ \left[\frac12\left(1-\frac{\sqrt{2n}E_m}{\sqrt{q_*(1-q_*)}}\right)_+\right]^{1/2}.
+ \label{B-s2-fin}
+\end{equation}
+The notation $x_+$ means $\max(x,0)$. For $m=\lceil c\log n/\log\log n\rceil$ with $c>1/4$, log divergence is bounded above by $\log n-4m\log m+O(m)$. Hence the divergence tends to zero. Since $j=m+1$, the two-point gaps above imply, for fixed units and any of the stated fixed nonconstant combinations,
+\begin{equation}
+ \limsup_{n\to\infty}
+ \frac{\log(1/\mathcal R_n(f))\log\log n}{\log n}
+ \le\frac14\log\frac{B+1}{B-1}.
+ \label{B-s2-limit-rate}
+\end{equation}
+Indeed the constant is first $c\log(1/q)$ for every $c>1/4$, then one lets $c\downarrow1/4$. The statement rules out every uniform $O(n^{-\epsilon})$ rate for $\epsilon>0$. On an identifiable side Eq.~(\ref{B-s2-limit}) still implies consistency. On a nonidentifiable side the positive limiting risk is stronger. For a known point the full continuous-scan spectrum is identifiable, so the slow bound there is not a consequence of any exact degeneracy.
+
+\subsection{A moving band endpoint near either contact}\label{sec-B.7}
+
+The following consequence concerns a different sequence of experiments. Fix $\rho,L,K,D$ and a compact scan with interior. For the cubic set $S_c=L/\rho$. For the logarithm set $S_c=Lu/\ell$. Consider the raw target on bands with $S\uparrow S_c$ from below. Set
+\begin{equation}
+ A=(L/S)^2,\qquad A_c=(L/S_c)^2,\qquad
+ \delta=\frac{A-A_c}{1-A},\quad \Lambda=\log(1/\delta),\quad
+ H_\delta=\frac{\Lambda^2}{\sqrt\delta}.
+\end{equation}
+
+\noindent\phantomsection\label{st-B-Proposition-5}\textbf{Proposition B.5 (necessary growth near contact).}
+For the indicated target, $\mathcal R_{n(S)}(f)\to0$ on these bands requires
+\begin{equation}
+ \frac{\log n(S)}{H_\delta}\longrightarrow\infty .
+ \label{B-s2-close}
+\end{equation}
+This is a necessary condition only. The minimax class here permits arbitrary joint probabilities, including atoms. There is no known-point restriction in this argument.
+
+\subsubsection{The tail of a contact witness}\label{sec-B.7.1}
+Choose a fixed signed witness on $[L,S_c]$ from \hyperref[st-A-Lemma-3]{Lemma~A.3} or \hyperref[st-A-Lemma-4]{Lemma~A.4} followed by the spatial lift. Its mass and image vanish and its pairing with the target is nonzero. Denote its pushforward to $(t,x)$ by $\sigma$. In these coordinates the omitted strip is $A_c\le t<A$. Given any prescribed finite exponent $\beta>0$, choose the witness using \hyperref[st-A-Lemma-5]{Lemma~A.5} with enough vanishing derivatives. Then
+\[
+ |\sigma|([A_c,A)\times K)=O(\delta^\beta).
+\]
+Indeed the change of coordinates has bounded derivatives and inverse derivatives on the fixed positive band. The finite collection of spatial derivatives of the bump has finite integral norm and the spectral coefficients can vanish to arbitrarily high fixed order. The constant and the nonzero target gap can depend on $\beta$. No estimate uniform in $\beta$ is asserted.
+
+\subsubsection{Preserve the canceled moments by extrapolation}\label{sec-B.7.2}
+Affinely map $[A,1]$ to $[-1,1]$, with $z(t)=(2t-1-A)/(1-A)$. The omitted strip maps to $[-1-2\delta,-1)$. Let $x_i=\cos(i\pi/m)$, $0\le i\le m$, with Lagrange basis $\ell_i$. For each omitted $(t,x)$ replace its signed mass by the combination $\sum_i\ell_i(z(t))\delta_{(t_i,x)}$ at the inverse nodes $t_i$. This defines a finite signed measure by integration of those weights. It keeps the spatial argument exactly fixed and reproduces every polynomial of degree through $m$ in $t$.
+
+For $z<-1$ the signs of $\ell_i(z)$ are $(-1)^{m-i}$ by the product formula. The Chebyshev polynomial satisfies $T_m(x_i)=(-1)^i$. Thus
+\begin{align}
+ \sum_i|\ell_i(z)|&=|T_m(z)|
+ \le\cosh\!\big(m\,{\rm arcosh}(1+2\delta)\big)
+ \le \exp(2m\sqrt\delta) .
+\end{align}
+The final inequality uses $\cosh v\ge1+v^2/2$. Take $m=\lfloor a\Lambda/\sqrt\delta\rfloor$ with $0<a<\beta/2$. The replacement $\sigma_m$ has mass zero, support in the actual band and
+\[
+ \|\sigma_m-\sigma\|_{\rm TV}
+ \le(1+e^{2m\sqrt\delta})O(\delta^\beta)=O(\delta^{\beta-2a})=o(1).
+\]
+Hence the target pairing approaches a nonzero value and the common Jordan mass $\|\sigma_m\|_{\rm TV}/2$ approaches a strictly positive finite number. Normalize the two Jordan parts separately by this common mass. Opposite signed interpolation weights have now become legitimate positive probability laws.
+
+\subsubsection{Divergence and order of quantifiers}\label{sec-B.7.3}
+Because $\sigma$ has zero field and every polynomial coefficient through degree $m$ cancels in $\sigma_m-\sigma$, Eq.~(\ref{B-s2-err}) bounds the probability difference of the normalized pair by $O(E_m)$. All kernel and Bernoulli constants may be taken on the full closed contact band. Equation~(\ref{B-s2-kl}) gives
+\[
+ \log {\rm KL}\le\log n-4m\log m+O(m)
+        =\log n-(2a+o(1))H_\delta .
+\]
+If the ratio in Eq.~(\ref{B-s2-close}) has a bounded subsequence, choose $2a$ strictly above that bound and then $\beta>2a$. Fix this one witness before following the subsequence. The divergence tends to zero but the target gap remains separated from zero, contradicting consistency by the midpoint test. The argument uses a different witness for different candidate bounds. It never assumes a single witness that vanishes to infinite order.
+
+\subsection{Scope of the statistical result}\label{sec-B.8}
+
+The two-sided comparison in Eq.~(\ref{B-s2-risk}) is sharp up to constants for the specified approximation problem. It does not evaluate that problem asymptotically. In particular Eq.~(\ref{B-s2-limit-rate}) gives one side of a logarithmic rate comparison and Eq.~(\ref{B-s2-close}) gives no sufficient count. Both analyses allow the difficult pair to change with the budget. They do not predict the performance of a particular source, calibrated stellar family, or survey. The bounds would need rederivation for unknown gain, measured wavelengths, multiple simultaneous channels or an unbounded scan. The present proofs use no numerical inversion or sampled photons.
+
+\FloatBarrier
+
+\section{Source pairs, numerical checks and the choice of pupil}\label{sec-C}
+
+Here we turn the separation arguments into explicit nonnegative sources. The field equalities follow from algebraic identities. The propagation calculations give the size of a signal when the experiment changes.
+
+\subsection{Two exact fields and the size of the hidden moments}\label{sec-C.1}
+
+Use the notation of the article with $L=1$, spatial radius $R=64$ except in \hyperref[sec-C.5]{Sec.~C.5}, $\rho=1/2$ in the contact examples, $\alpha=\ell^2$, $\beta=u^2$. On the spatial disk set $w=|x|^2/R^2$. Write $d\lambda=ds\,dw\,d\theta/(2\pi)$, where $\theta$ is polar angle. Each example uses $J+1$ radial polynomials and $J+1$ spectral functions. With $p_0=2J+2$, define
+\begin{align}
+ K_j(w)&=(p_0+1)(-4/R^2)^j(w\partial_w^2+\partial_w)^j(1-w)^{p_0},\nonumber\\
+ V(s,w)&=\sum_{j=0}^J f_j(s)K_j(w),\qquad
+ N^2=\int V^2\,d\lambda,\qquad \sigma^2=N^2/(B-1).
+ \label{C-density}
+\end{align}
+Spatial integration corresponds to uniform disk probability. Extend the starting polynomial by zero. Its boundary order permits $J$ Laplacians without boundary distributions. Thus $\int_0^1 K_j\,dw={\bf1}_{j=0}$, and the Fourier transforms of the radial terms equal a common transform times $|k|^{2j}$. We check $\int_1^B f_j(s)\,ds=0$ for each $j$, giving the same spatial marginal. Both densities
+\begin{equation}
+ p_\pm=\frac{0.1+0.45(1\pm V/\sigma)^2}{B-1}
+ \label{C-square}
+\end{equation}
+integrate to one. For any spectral weight $f$ their signed difference in expectation is
+\begin{equation}
+ \Delta T_f=\frac{1.8}{\sqrt{B-1}\,N}\int_1^B f(s) f_0(s)\,ds .
+ \label{C-gap}
+\end{equation}
+The minimum of each density is at least $0.1/(B-1)$. The quadratic term supplies a common baseline that increases where the signed change is large.
+
+\subsubsection{Reducing the zero field to polynomial identities}\label{sec-C.1.1}
+
+For $U=P,C,H$ write $U^*(p)=\int_0^\infty y^{p-1}U(y)\,dy$. Before the common spatial factor, the signed image is proportional to $\sum_j \xi^{2j}\int H(s\xi)f_j(s)\,ds$ at $\xi=|k|$. Its Mellin transform is
+\begin{equation}
+ \sum_j H^*(p+2j)F_j(p),\qquad
+ F_j(p)=\int_1^B s^{-p-2j} f_j(s)\,ds .
+ \label{C-transform}
+\end{equation}
+All integrations are absolutely convergent for $\Re p>0$. Vanishing on a vertical line there gives zero at every positive $\xi$ by Fourier uniqueness in $\log \xi$ and continuity. Continuity gives zero at the origin too. Every translated square therefore has the same mean in both worlds.
+
+Define the following rational rows indexed by $0\le j\le J$,
+\begin{align}
+ q_j(p)&=\frac{P^*(p+2j)}{P^*(p)}
+ =\prod_{i=0}^{j-1}\frac{(p+2i)(p+2i+1)}{(p+2i+2)(p+2i+4)},&
+ t_j(p)&=\rho^{2j+2}q_j(p),\\
+ D(p)&=pC^*(p)=\frac2\pi\int_\alpha^\beta
+ v^{p/2-1}\sqrt{(v-\alpha)(\beta-v)}\,dv .\nonumber
+\end{align}
+The first ratio follows by integrating $P'$ and applying the beta recursion. For $D$, integrate $C'$ and set $v=y^2$. Integrating the derivative of $v^{p/2}[(v-\alpha)(\beta-v)]^{3/2}$ gives
+\begin{equation}
+ (p+6)D(p+4)=(p+3)(\alpha+\beta)D(p+2)-p\alpha\beta D(p).
+ \label{C-rec}
+\end{equation}
+The integral defines an entire continuation of $D$. Write $D(p+2j)=a_j D(p)+b_j D(p+2)$, starting with $(a_0,b_0)=(1,0)$ and $(a_1,b_1)=(0,1)$. Put $(c_j,d_j)=p(a_j,b_j)/(p+2j)$. At regular $p$ the row with entries $(1-\rho^2)H^*(p+2j)$ is
+\[
+ P^*(p)(q+\rho^p t)-\frac2p\{D(p)c+D(p+2)d\}.
+\]
+We multiply this row by the column $F$ in Eq.~(\ref{C-transform}). Rational equalities are checked away from poles. Analyticity of the integral extends the resulting zero identity through removable singularities.
+
+\subsubsection{Cubic contact at $B=2$}\label{sec-C.1.2}
+
+Take $J=6$, $m=14$, $B=1/\rho$, and the rational matrix $C_{jl}$ from \texttt{disk.json}, field \texttt{exact\_coeff}. With $l=0,\ldots,m-1$ set
+\[
+ f_j(s)=s^{2j}\sum_l C_{jl}s^l,\qquad
+ A_j=\sum_l\frac{C_{jl}}{p-l-1},\qquad
+ E_j=\sum_l\frac{C_{jl}\rho^{-l-1}}{p-l-1}.
+\]
+Integration gives $F=A-\rho^p E$. Inserting it into the row formula shows that it suffices to verify the seven identities
+\begin{equation}
+ qA=tE=tA-qE=cA=dA=cE=dE=0.
+ \label{C-disk}
+\end{equation}
+The contractions with $f_0$ against $1,s,s^3,\log s$ are $(0,0,1,0)$. For the last weight the coefficient of $\log B$ and the rational part vanish separately. For the energy weight the unscaled integral in Eq.~(\ref{C-gap}) is
+\[
+ C_{00}\log B+\sum_{l=1}^{m-1} C_{0l}(B^l-1)/l.
+\]
+
+\subsubsection{Logarithmic contact at $B=3$}\label{sec-C.1.3}
+
+Take $J=7$, $m=13$, $B=u/\ell$ and the coefficients in \texttt{mixed.json}. Set $v=\beta/s^2$ and use
+\begin{align}
+ f_j(s)&=\frac4\pi s^{2j-1}\sqrt{(v-\alpha)(\beta-v)}
+                   \sum_{l=0}^{m-1} C_{jl}v^l,\nonumber\\
+ F_j(p)&=u^{-p}\sum_l C_{jl}D(p+2l)
+        =u^{-p}\{A_j D(p)+E_j D(p+2)\}.
+ \label{C-mixed}
+\end{align}
+Here $A_j=\sum_l C_{jl}a_l$ and $E_j=\sum_l C_{jl}b_l$. Separate the disk terms and collect the three products of the two $D$ factors. The identities are
+\begin{equation}
+ qA=qE=tA=tE=cA=dE=cE+dA=0 .
+ \label{C-mixedid}
+\end{equation}
+Both $A_0$ and $E_0$ vanish at $0,-1,-3$. Since $D(0)=\rho^2$ and $D(2)=\rho^2/4$, obtained from $C(0)$ and the semicircle integral, the log coefficient is
+\[
+ -F'_0(0)=-\rho^2\{A'_0(0)+E'_0(0)/4\}=1.
+\]
+This gives $(0,0,0,1)$ in the preceding order. To check each spatial marginal use $F_j(-2j)=u^{2j}\sum_l C_{jl}D(2l-2j)$. Compute the negative even arguments directly from Eq.~(\ref{C-rec}) starting at 0 and 2, avoiding singular rational rows.
+
+For $1/s$ the unscaled integral is $F_0(1)$. A series for the two required values follows by setting $v=\beta-(\beta-\alpha)z$ in the integral for $D$ and expanding $(1-rz)^{k/2-1}$ with $r=1-\alpha/\beta$. For $k=1,3$,
+\begin{equation}
+ D(k)=\frac{(\beta-\alpha)^2\beta^{k/2-1}}4
+ \sum_{n\ge0}\frac{(1-k/2)_n(3/2)_n}{(3)_n n!}r^n .
+ \label{C-energy}
+\end{equation}
+Here $(a)_n$ denotes the rising factorial. The absolute ratio is
+$r|(n+1-k/2)(n+3/2)|/[(n+1)(n+3)]<r$. We retain 1200 terms and include the first omitted term in absolute value divided by $1-r$ as a radius.
+
+\subsubsection{Independent checks of signs and magnitudes}\label{sec-C.1.4}
+
+The coefficient tables were selected within the stated polynomial spaces by minimizing $N^2$ subject to linear cancellations and a unit target response. Feasibility suffices for all reported conclusions. In \texttt{verification/contact\_check.py}, rational polynomial arithmetic clears the denominators in Eqs.~(\ref{C-disk}) and (\ref{C-mixedid}) and tests every coefficient of each result. For the norm, form
+\[
+ N^2=\sum_{i,j}\left(\int_0^1 K_iK_j\,dw\right)
+                      \left(\int_1^B f_i f_j\,ds\right).
+\]
+In the disk case these are polynomial integrals. In the mixed case the square roots multiply to a polynomial in $v$, leaving even Laurent powers of $s$ and the factor $16/\pi^2$. Both rational parts are recomputed exactly. We use 384-bit ball arithmetic \cite{arb} for the remaining constants and Eq.~(\ref{C-energy}). The rounded results satisfy
+\begin{align*}
+ B=2:\quad &\Delta T_3=0.00515643269,\qquad &&\Delta T_E=-0.00090534679,\\
+ B=3:\quad &\Delta T_{\log}=0.00493720714,\qquad &&\Delta T_E=-0.00920927330,
+\end{align*}
+with absolute rounding errors below $5\times10^{-12}$. No finite list of field evaluations is used to infer a zero field.
+
+\subsection{Window propagation and spatial templates}\label{sec-C.2}
+
+We evaluate the midpoint and half-difference separately. The transform of a radial term at $\xi$ uses $J_0(\xi R\sqrt w)$ averaged over $w$. The spectral quadrature is split where $s\xi$ reaches $\ell,u,\rho,1$, with a sine change of variable on each piece to resolve the edges. For a square of side $b$ at $p$ the angular average includes
+\[
+ b^2\cos(k\cdot p)\operatorname{sinc}(k_1 b/2)
+                    \operatorname{sinc}(k_2 b/2),\qquad
+ \operatorname{sinc} z=\sin z/z .
+\]
+The radial Fourier measure is $\xi\,d\xi/(2\pi)$. For side 4, take the 25 centers in $\{-32,-16,0,16,32\}^2$. We also check $(0,0)$, $(8,0)$, $(16,8)$, $(32,0)$ and $(41.5,7.25)$, allowing repetitions. With 62 frequency nodes per piece, 70 spectral nodes per piece, 160 radial nodes and 256 angles, the maximum absolute differences of ordinary probabilities are $3.93\times10^{-17}$ and $8.74\times10^{-17}$. Independent position-space integration of the annular intensity against the positive densities and the square agrees to within $9.85\times10^{-15}$ across 40 readings. These are numerical diagnostics.
+
+For the textured examples we use the balloons and fake-and-real-peppers cubes from CAVE \cite{cave}. Average $4\times4$ blocks of each $512\times512$ layer. Assign the 31 layers at 400--700 nm in 10 nm steps trapezoidal weights, set $s=\lambda/(400\,{\rm nm})$ and divide all entries by their sum. This use of reflectance as a nonnegative source template specifies a synthetic photon law. It supplies no absolute radiometric calibration. The spatial marginal gives translation weights at pitch 4 on a centered $128\times128$ lattice. Its largest translation has norm $254\sqrt2$. For each of the two pairs in Eq.~(\ref{C-square}), mix its translated average with the corresponding cube as in the article.
+
+For each displacement between sites we integrate the inverse radial transform over a side-4 square. The finer calculation uses 42 frequency nodes per piece, 80 spectral nodes per piece, 208 radial nodes, a radial interpolation step of 0.032 and $8\times8$ area nodes. The diagnostic mark is assigned independently at a hit with conditional probability $(s^3-1)/(B^3-1)$ or $\log s/\log B$. The largest differences at the sampled squares are $3.25\times10^{-7}$ and $6.74\times10^{-7}$, respectively. The sums over this finite field are 0.001635 and 0.001716. A sum over a tiling of the full plane would equal the corresponding source difference, 0.001805 and 0.001728, since the normalized response has unit integral.
+
+\subsection{Moving inside the identifiable region}\label{sec-C.3}
+
+For a pair defined at $B_c$ push each photon from $s$ to $1+(B-1)(s-1)/(B_c-1)$ while retaining its location. Recompute the normalized weight for each $B$. Use only the 25 grid positions of \hyperref[sec-C.2]{Sec.~C.2} and allocate equal numbers of incident photons to the positions. Figure~\ref{C-compress} shows why a small increase in bandwidth can change the conditioning even on the identifiable side.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=.99\linewidth]{compressed.pdf}
+\caption{Contracting the two contact pairs. (a) The normalized target gaps tend to nonzero limits as the contraction tends to zero. (b) The largest difference over the scheduled square positions tends to zero. Each line follows one family of pushed-forward probability laws.}
+\label{C-compress}
+\end{figure}
+
+For hit probabilities $p_i,q_i$ in the two hypotheses set
+\[
+ h=-\frac1{25}\sum_i\log\{\sqrt{p_iq_i}+\sqrt{(1-p_i)(1-q_i)}\}.
+\]
+At a total count $n$ divisible by 25 the joint affinity is $\exp(-nh)$. The equal-prior testing error is at least $(1-\sqrt{1-\exp(-2nh)})/2$ by Cauchy--Schwarz applied to the difference of the two likelihoods. An error of at most 0.05 requires $n\ge-\log(0.19)/(2h)$. At $B=1.999$ and 2.999 the computed gaps are 0.005152 and 0.004935. Substitution gives necessary counts of approximately $9.75\times10^{15}$ and $5.73\times10^{16}$ for this test. Quadrature error affects these extrapolations. The calculation uses the model probabilities directly, with no simulated photon stream of that length. It neither optimizes the centers nor supplies a rate for general sources.
+
+\subsection{A known point and a finite list of windows}\label{sec-C.4}
+
+Now set $\rho=2/5$, $B=2$, $b=3$ and put the source at the origin. Use a uniform $d\times d$ grid in $[-6,6]^2$, $d=1,3,5,7,9,11$, taking just the origin for $d=1$. Reflections and coordinate interchange leave $m=1,3,6,10,15,21$ inequivalent responses, respectively. Write $L_j$ for the Legendre polynomial of degree $j$ and put
+\begin{align}
+ A_{ij}&=\int_1^2 Q(p_i;s,0)L_j(2s-3)\,ds,\qquad 1\le j\le m+1,\nonumber\\
+ f_\pm(s)&=1\pm0.9\sum_{j=1}^{m+1} c_j L_j(2s-3),\qquad
+ Ac=0,\quad \|c\|_1=1 .
+ \label{C-legpair}
+\end{align}
+The nonconstant Legendre terms have zero integral and magnitude at most one. Hence both spectra are probabilities bounded below by 0.1. The coefficients are defined by the exact equations. We set the last coordinate to one, solve for the first $m$, then normalize the whole vector.
+
+To enclose $A$, write $r$ for distance from the point. The intensity from the annulus has the Bessel expansion
+\[
+ \frac{1}{16\pi(1-\rho^2)s^2}
+ \left[\sum_{j\ge0}\frac{1-\rho^{2j+2}}{j!(j+1)!}
+               \left(-\frac{r^2}{16s^2}\right)^j\right]^2 .
+\]
+Expand the square and integrate even spatial monomials over the rectangle. For $p_i=(x_i,y_i)$ put $b_i=[(|x_i|+1.5)^2+(|y_i|+1.5)^2]/4$. Since $\sum_j\binom{k}{j}^2\le4^k$ and $s\ge1$, the absolute contribution to any matrix entry from powers $k\ge H$ is bounded by
+\[
+ \frac9{16\pi(1-\rho^2)}
+ \frac{b_i^H}{(H!)^2}\left(1-\frac{b_i}{(H+1)^2}\right)^{-1}.
+\]
+The last factor uses $b_i<(H+1)^2$. The script \texttt{verification/fixed\_check.py} takes $H=156$, adds this radius to each matrix entry and uses 832-bit ball arithmetic. For each grid the determinant interval of the leading block excludes zero. Solving with the tail included and integrating the result against the three weights gives strictly positive absolute gaps. For example,
+\begin{center}
+\begin{tabular}{rrrrr}
+\hline
+Centers & $m$ & $|\Delta E s|$ & $|\Delta T_3|$ & $|\Delta T_{\log}|$\\
+\hline
+9 & 3 & $2.28\times10^{-3}$ & $5.36\times10^{-3}$ & $1.25\times10^{-3}$\\
+25 & 6 & $1.53\times10^{-5}$ & $7.91\times10^{-5}$ & $4.86\times10^{-6}$\\
+81 & 15 & $7.17\times10^{-11}$ & $7.56\times10^{-10}$ & $1.55\times10^{-11}$\\
+\hline
+\end{tabular}
+\end{center}
+The 25-center pair gives a maximum absolute difference of $6.04\times10^{-7}$ over six additional centers listed in \texttt{coefficients.json}. Some lie outside the scan. This last maximum refers only to the six checks. Each grid has its own pair, and the equalities in Eq.~(\ref{C-legpair}) use the exact solution before decimal rounding.
+
+\subsection{Dependence on spatial support}\label{sec-C.5}
+
+\hyperref[st-M-Theorem-1]{Theorem~1} in the article needs only a spatial interior. The magnitude in Eq.~(\ref{C-gap}) also involves the source radius. To quantify the effect for this family, repeat the construction at five radii, keeping $(J,m)$ fixed for each contact and selecting a separate matrix of spectral coefficients for each radius. Every row below uses the same positive floor in Eq.~(\ref{C-square}) and the same short-wavelength energy unit. The script \texttt{radii.py} checks all ten sets of polynomial identities and recomputes the norm and energy integral of each pair.
+
+\begin{table}[htbp]
+\centering
+\caption{Attained absolute differences before the addition of any scene template. The two column groups use different spectral bands.}
+\label{C-radii}
+\begin{tabular}{rrrrr}
+\hline
+ & \multicolumn{2}{c}{$B=2$} & \multicolumn{2}{c}{$B=3$}\\
+$R$ & $|\Delta T_3|$ & $|\Delta T_E|$ & $|\Delta T_{\log}|$ & $|\Delta T_E|$\\
+\hline
+8   & $8.38\times10^{-10}$ & $6.77\times10^{-10}$ & $5.46\times10^{-9}$ & $2.83\times10^{-8}$\\
+16  & $1.76\times10^{-6}$ & $1.52\times10^{-6}$ & $5.49\times10^{-6}$ & $2.35\times10^{-5}$\\
+32  & $6.86\times10^{-4}$ & $3.36\times10^{-4}$ & $1.35\times10^{-3}$ & $2.90\times10^{-3}$\\
+64  & $5.16\times10^{-3}$ & $9.05\times10^{-4}$ & $4.94\times10^{-3}$ & $9.21\times10^{-3}$\\
+128 & $5.70\times10^{-3}$ & $1.00\times10^{-3}$ & $4.56\times10^{-3}$ & $8.52\times10^{-3}$\\
+\hline
+\end{tabular}
+\end{table}
+
+Each $K_j$ carries a factor $R^{-2j}$. Thus the norm cost of high derivatives can dominate at small radii even though the field cancellation remains exact. Table~\ref{C-radii} also shows a decrease in the log gap from $R=64$ to $R=128$. There is no corresponding decrease in the supremum over all allowed sources. Every pair supported on a smaller disk is admissible on a larger disk by inclusion, without rescaling its spatial profile. A construction that fills the new disk with a specified polynomial profile need not retain that advantage.
+
+\subsection{Comparing pupils on the same band and spatial support}\label{sec-C.6}
+
+Here $B=S/L$ and $D_E(\rho)$ is the supremum over equal-field pairs of the absolute difference in $\mathbb E[L/s]$. The two laws in a pair can vary with $\rho$. The outer aperture, source class, square and band stay fixed. Compactness and continuity give a maximum. When $B<\min(1/\rho,u/\ell)$ the four weights $1,s,s^3,\log(s/L)$ have the same means for each such pair. Subtracting any linear combination $p$ shows that $D_E$ is at most the oscillation of $L/s-p$, hence at most twice its uniform norm.
+
+\subsubsection{A fourth-order bound for narrowing bands}\label{sec-C.6.1}
+
+Put $x=2s/(L+S)$, $h=(B-1)/(B+1)$ and $a=1-h$. Thus $1-h\le x\le1+h$ and $L/s=a/x$. The weight
+\[
+ p_0(x)=-\frac89+2x-\frac{x^3}{9}-\frac83\log x
+\]
+belongs to the available span. The error $e(x)=1/x-p_0(x)$ vanishes at 1, with
+\[
+ e'(x)=(x-1)^3\frac{x+3}{3x^2}.
+\]
+The last factor is decreasing and positive. Integrating from 1 in either direction gives $0\le e(x)\le(a+3)h^4/(12a^2)$. The oscillation of $a e$ therefore yields
+\begin{equation}
+ D_E(\rho)\le\frac{3B+5}{24}\left(\frac{B-1}{B+1}\right)^4 .
+ \label{C-quarterror}
+\end{equation}
+The right side is asymptotic to $(B-1)^4/48$. This is an upper bound on the diameter, with no assertion that a pair attains that order. The same argument holds on any compact spatial support.
+
+\subsubsection{A uniform upper bound and a positive lower witness at $B=2$}\label{sec-C.6.2}
+
+Take $L=1$ and $\rho=0.4$. Both additional moments survive. For a sharper numerical bound set $p(s)=a_0+b_0\log s+c_0s+d_0s^3$ using the following decimals as exact rationals,
+\begin{align*}
+ a_0&=0.019700029727366,& b_0&=-1.9102496769082,\\
+ c_0&=1.0058434757896,& d_0&=-0.025965614010728 .
+\end{align*}
+The derivative of $1/s-p(s)$ times $s^2$ is $-1-b_0s-c_0s^2-3d_0s^4$. Its signs at $1,5/4,8/5,2$ alternate and its coefficients have three sign changes. There is exactly one positive root in each intervening interval and no other positive roots. Rational bisection for 112 steps on each interval followed by 512-bit ball evaluation at the enclosed roots and endpoints gives
+\[
+\begin{array}{c|rrrrr}
+ s\ \text{(rounded)}&1&1.11665948&1.43972703&1.82323502&2\\
+ 10^6(1/s-p(s))&422.10849&-422.10849&422.10849&-422.10849&422.10849
+\end{array}
+\]
+with all five absolute errors strictly below $0.00042211$ in the original units. Thus $D_E(0.4)<0.00084422$ regardless of the radius. This certificate only requires a feasible approximant.
+
+Now keep the same band and take $\rho=1/2$ on the radius-64 disk. The first pair of \hyperref[sec-C.1.4]{Sec.~C.1.4} has energy difference of magnitude $0.0009053467897\ldots$, giving $D_E(1/2)>0.00090534$. The strict separation ranks these two pupils even though neither makes the energy unique. In the exact experiment the smallest worst-case absolute error is $D_E/2$. For each observed field the midpoint of the feasible energy interval attains this bound, and any estimate must incur at least half the separation of two compatible values on one of the two sources.
+
+The files \texttt{verification/narrow.py} and \texttt{verification/energy\_bound.py} check the derivative identities and the enclosures. The latter also bounds the variance gap at $\rho=0.4$, $B=2$. The mean agrees, so the gap equals a difference in $\mathbb E s^2$. For the same four basis functions take coefficients
+\[
+ (-2.0474112095335,\ -1.3715460592772,\ 2.8975725100092,\ 0.15044439628384).
+\]
+Multiplying the derivative of $s^2-p$ by $s$ gives $2s^2-b_0-c_0s-3d_0s^3$ with the same isolating intervals. Twice the maximum absolute error is below $0.0012114$. This limits the size of a change that the main article proves can be nonzero.
+
+\FloatBarrier
+
+\begin{backmatter}
+\bmsection{Funding} Pending author confirmation.
+\bmsection{Disclosures} Pending author confirmation.
+\bmsection{Data availability} The review archive includes the rational coefficients, interval checks, computed fields and figure code. The scene templates come from Columbia CAVE \cite{cave}.
+\bmsection{Draft provenance} OpenAI Codex (GPT-6) prepared this internal draft from the project notes and assisted with derivations, computations, code and figures. ImageGen assisted with composition sketches for Fig.~\ref{mechanism}. Its final artwork was redrawn as editable SVG with computed intensity contours. Independent human review is pending.
+\end{backmatter}
+
+\begin{thebibliography}{99}
+\bibitem{one} E. L. O'Neill, \href{https://doi.org/10.1364/JOSA.46.000285}{``Transfer function for an annular aperture,''} J. Opt. Soc. Am. \textbf{46}, 285--288 (1956). See also \href{https://opg.optica.org/josa/abstract.cfm?uri=josa-46-12-1096_1}{erratum}, p. 1096.
+\bibitem{sub} M. Subbarao, \href{https://doi.org/10.1364/AO.29.000554}{``Optical transfer function of a diffraction-limited system for polychromatic illumination,''} Appl. Opt. \textbf{29}, 554--558 (1990).
+\bibitem{fri} B. R. Frieden, \href{https://doi.org/10.1364/JOSA.57.001013}{``Band-unlimited reconstruction of optical objects and spectra,''} J. Opt. Soc. Am. \textbf{57}, 1013--1019 (1967).
+\bibitem{stellar} S. Bonaque-Gonz\'alez, S. R\'ios-Rodr\'iguez, O. de Varona, et al., \href{https://doi.org/10.1051/0004-6361/202557434}{``Diffraction-driven photometry: a novel method for stellar temperature determination,''} Astron. Astrophys. \textbf{708}, A278 (2026).
+\bibitem{lang} M. Langker, H. Greer, B. Pope, and P. Tuthill, \href{https://arxiv.org/abs/2610.41092v1}{``Spectral information content of diffraction-limited images,''} arXiv:2610.41092v1 (2026).
+\bibitem{hoff} N. Nussbaum-Hoffer and T. Michaeli, \href{https://openaccess.thecvf.com/content_ICCVW_2019/papers/PBDL/Hoffer_Multispectral_Reconstruction_From_Reference_Objects_in_the_Scene_ICCVW_2019_paper.pdf}{``Multispectral reconstruction from reference objects in the scene,''} in \emph{IEEE/CVF International Conference on Computer Vision Workshops} (2019).
+\bibitem{arm} G. A. Armstrong, \href{https://www.academia.edu/75272621/A_Characterization_of_Strongly_Identifiable_Linear_Functionals_of_Mixing_Distributions}{``A characterization of strongly identifiable linear functionals of mixing distributions,''} Ph.D. thesis, Oregon State University (1974), Chap.~II.
+\bibitem{esc} J. C. Escanciano, \href{https://doi.org/10.1017/S0266466621000116}{``Semiparametric identification and Fisher information,''} Econom. Theory \textbf{38}, 301--338 (2022).
+\bibitem{le} D. Le, N. Bariletto, A. Rinaldo, and N. Ho, \href{https://arxiv.org/abs/2608.08597v1}{``Partial differential equation barriers to identifiability in infinite mixture models,''} arXiv:2608.08597v1 (2026).
+\bibitem{holz} H. Holzmann, A. Munk, and T. Gneiting, \href{https://doi.org/10.1111/j.1467-9469.2006.00505.x}{``Identifiability of finite mixtures of elliptical distributions,''} Scand. J. Stat. \textbf{33}, 753--763 (2006).
+\bibitem{ng} N. N. Nguyen and X. Nguyen, \href{https://arxiv.org/abs/2611.29836v1}{``Identifiability of infinite location-scale Gaussian mixtures,''} arXiv:2611.29836v1 (2026).
+\bibitem{cave} F. Yasuma, T. Mitsunaga, D. Iso, and S. K. Nayar, \href{https://doi.org/10.1109/TIP.2010.2046811}{\textquotedblleft Generalized assorted pixel camera: postcapture control of resolution, dynamic range, and spectrum,\textquotedblright} IEEE Trans. Image Process. \textbf{19}, 2241--2253 (2010). \href{https://cave.cs.columbia.edu/repository/Multispectral}{Columbia CAVE multispectral image database}.
+\bibitem{wy16} Y. Wu and P. Yang, \href{https://doi.org/10.1109/TIT.2016.2548468}{``Minimax rates of entropy estimation on large alphabets via best polynomial approximation,''} IEEE Trans. Inf. Theory \textbf{62}, 3702--3720 (2016). See \href{https://arxiv.org/pdf/1407.0381}{author version}, Appendix E.
+\bibitem{hjw} Y. Han, J. Jiao, and T. Weissman, \href{https://doi.org/10.1109/JSAIT.2020.3041036}{``Minimax estimation of divergences between discrete distributions,''} IEEE J. Sel. Areas Inf. Theory \textbf{1}, 814--823 (2020). See \href{https://arxiv.org/pdf/1605.09124}{expanded version}, Lemma 14.
+\bibitem{cohen} J. B. Cohen and W. E. Kappauf, \href{https://pubmed.ncbi.nlm.nih.gov/7168455/}{``Metameric color stimuli, fundamental metamers, and Wyszecki's metameric blacks,''} Am. J. Psychol. \textbf{95}, 537--564 (1982).
+\bibitem{zhu} Y. Zhu and G. D. Finlayson, \href{https://doi.org/10.3390/s20236882}{``A mathematical investigation into the design of prefilters that make cameras more colorimetric,''} Sensors \textbf{20}, 6882 (2020).
+\bibitem{koop} S. Koppell and M. Kasevich, \href{https://doi.org/10.1364/OPTICA.412129}{``Information transfer as a framework for optimized phase imaging,''} Optica \textbf{8}, 493--501 (2021).
+\bibitem{don} D. L. Donoho, \href{https://doi.org/10.1214/aos/1176325367}{``Statistical estimation and optimal recovery,''} Ann. Stat. \textbf{22}, 238--270 (1994).
+\bibitem{jud} A. Juditsky and A. Nemirovski, \href{https://doi.org/10.1214/08-AOS654}{``Nonparametric estimation by convex programming,''} Ann. Stat. \textbf{37}, 2278--2300 (2009).
+\bibitem{pw} Y. Polyanskiy and Y. Wu, \href{https://doi.org/10.1214/25-AOS2498}{``Dualizing Le Cam's method for functional estimation I: general theory,''} Ann. Stat. \textbf{54}, 1--24 (2026). See also \href{https://arxiv.org/abs/1902.05616v2}{arXiv:1902.05616v2}, Theorem~1.
+\bibitem{mk} M. Mutny and A. Krause, \href{https://proceedings.neurips.cc/paper_files/paper/2022/hash/7f2223201858b6ff4cc1832d8856459b-Abstract.html}{``Experimental design for linear functionals in reproducing kernel Hilbert spaces,''} Adv. Neural Inf. Process. Syst. \textbf{35} (2022).
+\bibitem{but} C. Butucea and F. Comte, \href{https://doi.org/10.3150/08-BEJ146}{``Adaptive estimation of linear functionals in the convolution model and applications,''} Bernoulli \textbf{15}, 69--98 (2009).
+\bibitem{wu} Y. Wu and P. Yang, \href{https://doi.org/10.1214/17-AOS1665}{``Chebyshev polynomials, moment matching, and optimal estimation of the unseen,''} Ann. Stat. \textbf{47}, 857--883 (2019).
+\bibitem{arb} F. Johansson, \href{https://doi.org/10.1109/TC.2017.2690633}{\textquotedblleft Arb: efficient arbitrary-precision midpoint-radius interval arithmetic,\textquotedblright} IEEE Trans. Comput. \textbf{66}, 1281--1292 (2017).
+\end{thebibliography}
+\end{document}

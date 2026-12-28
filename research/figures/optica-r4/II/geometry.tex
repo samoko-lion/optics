@@ -1,0 +1,234 @@
+% 第二篇图 2。权重与位移的乘积，最优仿射近似的零点和完整残差。
+\documentclass[tikz,border=0pt]{standalone}
+\usepackage{amsmath}
+\usepackage{newtxtext,newtxmath}
+\usepackage{fontspec}
+\setsansfont{texgyreheros-regular.otf}[BoldFont=texgyreheros-bold.otf,ItalicFont=texgyreheros-italic.otf]
+\definecolor{ink}{HTML}{20272B}
+\definecolor{muted}{HTML}{48575D}
+\definecolor{axis}{HTML}{4D5B5E}
+\definecolor{hair}{HTML}{A8B1B3}
+\definecolor{pale}{HTML}{D3DADB}
+\definecolor{thin}{HTML}{E0E5E6}
+\definecolor{sea}{HTML}{00676A}
+\definecolor{ocean}{HTML}{175C79}
+\definecolor{rust}{HTML}{AF5129}
+\definecolor{ash}{HTML}{738288}
+\definecolor{black}{HTML}{20272B}
+\definecolor{tint}{HTML}{DCEEEA}
+\definecolor{mist}{HTML}{F0F4F2}
+\definecolor{buff}{HTML}{F6E8DC}
+\definecolor{seaLight}{HTML}{95BFBB}
+\definecolor{dim}{HTML}{B8C3C4}
+\definecolor{mineral}{HTML}{D7E8EA}
+\definecolor{oceanTint}{HTML}{E7F0F6}
+\definecolor{shift}{HTML}{7F3D31}
+\definecolor{rock}{HTML}{344943}
+\definecolor{coal}{HTML}{364449}
+\definecolor{fog}{HTML}{E6EBEB}
+\begin{document}
+\begin{tikzpicture}[x=1bp,y=1bp,inner sep=0pt,outer sep=0pt,line join=round,line cap=butt]
+\path[use as bounding box] (0,0) rectangle (369,135);
+\node[text=ink,anchor=west,font={\sffamily\bfseries\fontsize{10.3bp}{11.845bp}\selectfont}] at (2,127.25) {a};
+\node[text=ink,anchor=west,font={\sffamily\fontsize{8.75bp}{10.0625bp}\selectfont}] at (16,127) {Displacement coefficient};
+\node[text=ink,anchor=west,font={\sffamily\bfseries\fontsize{10.3bp}{11.845bp}\selectfont}] at (193,127.25) {b};
+\node[text=ink,anchor=west,font={\sffamily\fontsize{8.75bp}{10.0625bp}\selectfont}] at (207,127) {Residual of the affine fit};
+\path[draw=axis,line width=0.5bp] (32,112) -- (32,29) -- (171,29);
+\path[draw=axis,line width=0.48bp] (32,29) -- (32,26.65);
+\node[text=muted,anchor=center,font={\sffamily\fontsize{7.35bp}{8.4525bp}\selectfont}] at (32,20.2) {0.5};
+\path[draw=axis,line width=0.48bp] (59.8,29) -- (59.8,26.65);
+\node[text=muted,anchor=center,font={\sffamily\fontsize{7.35bp}{8.4525bp}\selectfont}] at (59.8,20.2) {0.6};
+\path[draw=axis,line width=0.48bp] (87.6,29) -- (87.6,26.65);
+\node[text=muted,anchor=center,font={\sffamily\fontsize{7.35bp}{8.4525bp}\selectfont}] at (87.6,20.2) {0.7};
+\path[draw=axis,line width=0.48bp] (115.4,29) -- (115.4,26.65);
+\node[text=muted,anchor=center,font={\sffamily\fontsize{7.35bp}{8.4525bp}\selectfont}] at (115.4,20.2) {0.8};
+\path[draw=axis,line width=0.48bp] (143.2,29) -- (143.2,26.65);
+\node[text=muted,anchor=center,font={\sffamily\fontsize{7.35bp}{8.4525bp}\selectfont}] at (143.2,20.2) {0.9};
+\path[draw=axis,line width=0.48bp] (171,29) -- (171,26.65);
+\node[text=muted,anchor=center,font={\sffamily\fontsize{7.35bp}{8.4525bp}\selectfont}] at (171,20.2) {1.0};
+\path[draw=axis,line width=0.48bp] (29.65,34.77391) -- (32,34.77391);
+\node[text=muted,anchor=east,font={\sffamily\fontsize{7.45bp}{8.5675bp}\selectfont}] at (27,34.77391) {0.5};
+\path[draw=axis,line width=0.48bp] (29.65,49.2087) -- (32,49.2087);
+\node[text=muted,anchor=east,font={\sffamily\fontsize{7.45bp}{8.5675bp}\selectfont}] at (27,49.2087) {0.6};
+\path[draw=axis,line width=0.48bp] (29.65,63.64348) -- (32,63.64348);
+\node[text=muted,anchor=east,font={\sffamily\fontsize{7.45bp}{8.5675bp}\selectfont}] at (27,63.64348) {0.7};
+\path[draw=axis,line width=0.48bp] (29.65,78.07826) -- (32,78.07826);
+\node[text=muted,anchor=east,font={\sffamily\fontsize{7.45bp}{8.5675bp}\selectfont}] at (27,78.07826) {0.8};
+\path[draw=axis,line width=0.48bp] (29.65,92.51304) -- (32,92.51304);
+\node[text=muted,anchor=east,font={\sffamily\fontsize{7.45bp}{8.5675bp}\selectfont}] at (27,92.51304) {0.9};
+\path[draw=axis,line width=0.48bp] (29.65,106.94783) -- (32,106.94783);
+\node[text=muted,anchor=east,font={\sffamily\fontsize{7.45bp}{8.5675bp}\selectfont}] at (27,106.94783) {1.0};
+\node[text=ink,anchor=center,font={\sffamily\fontsize{8.64bp}{9.936bp}\selectfont},rotate=90] at (6.9,70.5) {$a(s)\,d_1(s)$};
+\node[text=ink,anchor=center,font={\sffamily\fontsize{8.19bp}{9.4185bp}\selectfont}] at (101.5,5.6) {Reciprocal cutoff  $s$};
+\path[draw=axis,line width=0.5bp] (222.5,112) -- (222.5,29) -- (360.5,29);
+\path[draw=axis,line width=0.48bp] (222.5,29) -- (222.5,26.65);
+\node[text=muted,anchor=center,font={\sffamily\fontsize{7.35bp}{8.4525bp}\selectfont}] at (222.5,20.2) {0.5};
+\path[draw=axis,line width=0.48bp] (250.1,29) -- (250.1,26.65);
+\node[text=muted,anchor=center,font={\sffamily\fontsize{7.35bp}{8.4525bp}\selectfont}] at (250.1,20.2) {0.6};
+\path[draw=axis,line width=0.48bp] (277.7,29) -- (277.7,26.65);
+\node[text=muted,anchor=center,font={\sffamily\fontsize{7.35bp}{8.4525bp}\selectfont}] at (277.7,20.2) {0.7};
+\path[draw=axis,line width=0.48bp] (305.3,29) -- (305.3,26.65);
+\node[text=muted,anchor=center,font={\sffamily\fontsize{7.35bp}{8.4525bp}\selectfont}] at (305.3,20.2) {0.8};
+\path[draw=axis,line width=0.48bp] (332.9,29) -- (332.9,26.65);
+\node[text=muted,anchor=center,font={\sffamily\fontsize{7.35bp}{8.4525bp}\selectfont}] at (332.9,20.2) {0.9};
+\path[draw=axis,line width=0.48bp] (360.5,29) -- (360.5,26.65);
+\node[text=muted,anchor=center,font={\sffamily\fontsize{7.35bp}{8.4525bp}\selectfont}] at (360.5,20.2) {1.0};
+\path[draw=axis,line width=0.48bp] (220.15,39.92105) -- (222.5,39.92105);
+\node[text=muted,anchor=east,font={\sffamily\fontsize{7.45bp}{8.5675bp}\selectfont}] at (217.5,39.92105) {$-12$};
+\path[draw=axis,line width=0.48bp] (220.15,57.39474) -- (222.5,57.39474);
+\node[text=muted,anchor=east,font={\sffamily\fontsize{7.45bp}{8.5675bp}\selectfont}] at (217.5,57.39474) {$-8$};
+\path[draw=axis,line width=0.48bp] (220.15,74.86842) -- (222.5,74.86842);
+\node[text=muted,anchor=east,font={\sffamily\fontsize{7.45bp}{8.5675bp}\selectfont}] at (217.5,74.86842) {$-4$};
+\path[draw=axis,line width=0.48bp] (220.15,92.34211) -- (222.5,92.34211);
+\node[text=muted,anchor=east,font={\sffamily\fontsize{7.45bp}{8.5675bp}\selectfont}] at (217.5,92.34211) {$0$};
+\path[draw=axis,line width=0.48bp] (220.15,109.81579) -- (222.5,109.81579);
+\node[text=muted,anchor=east,font={\sffamily\fontsize{7.45bp}{8.5675bp}\selectfont}] at (217.5,109.81579) {$4$};
+\node[text=ink,anchor=center,font={\sffamily\fontsize{8.64bp}{9.936bp}\selectfont},rotate=90] at (197.4,70.5) {$10^3[\,d_1(s)-\ell_*(s)\,]$};
+\node[text=ink,anchor=center,font={\sffamily\fontsize{8.19bp}{9.4185bp}\selectfont}] at (291.5,5.6) {Reciprocal cutoff  $s$};
+% 曲线标注为归一化的目标人群。任意非零色散向量不与这组特例混同。
+\path[draw=sea,line width=1.19bp] (32,43.53039)
+ .. controls (33.65476,44.1727) and (35.30952,44.80736) .. (36.96429,45.43464)
+ .. controls (38.61905,46.06192) and (40.27381,46.68182) .. (41.92857,47.2946)
+ .. controls (43.58333,47.90737) and (45.2381,48.51303) .. (46.89286,49.1118)
+ .. controls (48.54762,49.71057) and (50.20238,50.30246) .. (51.85714,50.8877)
+ .. controls (53.5119,51.47294) and (55.16667,52.05153) .. (56.82143,52.62369)
+ .. controls (58.47619,53.19586) and (60.13095,53.76159) .. (61.78571,54.32111)
+ .. controls (63.44048,54.88063) and (65.09524,55.43393) .. (66.75,55.98122)
+ .. controls (68.40476,56.52851) and (70.05952,57.06979) .. (71.71429,57.60524)
+ .. controls (73.36905,58.1407) and (75.02381,58.67034) .. (76.67857,59.19434)
+ .. controls (78.33333,59.71834) and (79.9881,60.23671) .. (81.64286,60.74962)
+ .. controls (83.29762,61.26254) and (84.95238,61.77) .. (86.60714,62.27217)
+ .. controls (88.2619,62.77434) and (89.91667,63.27123) .. (91.57143,63.76299)
+ .. controls (93.22619,64.25475) and (94.88095,64.7414) .. (96.53571,65.22307)
+ .. controls (98.19048,65.70475) and (99.84524,66.18146) .. (101.5,66.65336)
+ .. controls (103.15476,67.12526) and (104.80952,67.59234) .. (106.46429,68.05475)
+ .. controls (108.11905,68.51717) and (109.77381,68.97491) .. (111.42857,69.42812)
+ .. controls (113.08333,69.88133) and (114.7381,70.33001) .. (116.39286,70.77429)
+ .. controls (118.04762,71.21857) and (119.70238,71.65845) .. (121.35714,72.09406)
+ .. controls (123.0119,72.52967) and (124.66667,72.96101) .. (126.32143,73.38821)
+ .. controls (127.97619,73.8154) and (129.63095,74.23845) .. (131.28571,74.65747)
+ .. controls (132.94048,75.07648) and (134.59524,75.49147) .. (136.25,75.90255)
+ .. controls (137.90476,76.31362) and (139.55952,76.72078) .. (141.21429,77.12414)
+ .. controls (142.86905,77.5275) and (144.52381,77.92705) .. (146.17857,78.3229)
+ .. controls (147.83333,78.71875) and (149.4881,79.1109) .. (151.14286,79.49946)
+ .. controls (152.79762,79.88801) and (154.45238,80.27297) .. (156.10714,80.65443)
+ .. controls (157.7619,81.03588) and (159.41667,81.41384) .. (161.07143,81.7884)
+ .. controls (162.72619,82.16295) and (164.38095,82.5341) .. (166.03571,82.90193)
+ .. controls (167.69048,83.26977) and (169.34524,83.63429) .. (171,83.99559);
+\path[draw=coal,line width=1.06bp,dash pattern=on 3.85bp off 1.9bp] (32,34.77391) -- (171,106.94783);
+\node[text=coal,anchor=west,font={\sffamily\fontsize{8.05bp}{9.2575bp}\selectfont}] at (52.85,91.21391) {Incident};
+\path[draw=ash,line width=0.43bp] (84.542,91.06957) -- (97.886,91.06957) -- (118.18,81.39826);
+\node[text=sea,anchor=east,font={\sffamily\fontsize{8.05bp}{9.2575bp}\selectfont}] at (163.216,49.49739) {Throughput};
+\path[draw=seaLight,line width=0.49bp] (141.81,56.42609) -- (141.81,62.05565) -- (151.818,76.91518);
+% 保留两侧负残差与正区间的全部数值。两根均按解析式代入。
+\path[fill=fog,draw=none] (222.5,66.71219)
+ .. controls (222.95883,67.40917) and (223.41765,68.09542) .. (223.87648,68.77105)
+ .. controls (224.33531,69.44668) and (224.79413,70.11168) .. (225.25296,70.76617)
+ .. controls (225.71178,71.42065) and (226.17061,72.06461) .. (226.62944,72.69816)
+ .. controls (227.08826,73.33171) and (227.54709,73.95484) .. (228.00592,74.56766)
+ .. controls (228.46474,75.18047) and (228.92357,75.78298) .. (229.3824,76.37526)
+ .. controls (229.84122,76.96755) and (230.30005,77.54963) .. (230.75888,78.12159)
+ .. controls (231.2177,78.69356) and (231.67653,79.2554) .. (232.13535,79.80724)
+ .. controls (232.59418,80.35907) and (233.05301,80.90089) .. (233.51183,81.43279)
+ .. controls (233.97066,81.96469) and (234.42949,82.48667) .. (234.88831,82.99883)
+ .. controls (235.34714,83.51098) and (235.80597,84.01332) .. (236.26479,84.50593)
+ .. controls (236.72362,84.99853) and (237.18245,85.48141) .. (237.64127,85.95466)
+ .. controls (238.1001,86.4279) and (238.55892,86.89151) .. (239.01775,87.34558)
+ .. controls (239.47658,87.79965) and (239.9354,88.24417) .. (240.39423,88.67924)
+ .. controls (240.85306,89.11431) and (241.31188,89.53993) .. (241.77071,89.95619)
+ .. controls (242.22954,90.37245) and (242.68836,90.77935) .. (243.14719,91.17697)
+ .. controls (243.60601,91.57459) and (244.06484,91.96294) .. (244.52367,92.34211) -- (244.52367,92.34211) -- (222.5,92.34211) -- cycle;
+\path[fill=tint,draw=none] (244.52367,92.34211)
+ .. controls (245.8847,93.46683) and (247.24573,94.51073) .. (248.60675,95.47604)
+ .. controls (249.96778,96.44135) and (251.32881,97.32807) .. (252.68984,98.13835)
+ .. controls (254.05087,98.94862) and (255.4119,99.68245) .. (256.77293,100.34191)
+ .. controls (258.13396,101.00136) and (259.49499,101.58644) .. (260.85601,102.09914)
+ .. controls (262.21704,102.61184) and (263.57807,103.05216) .. (264.9391,103.42203)
+ .. controls (266.30013,103.7919) and (267.66116,104.09131) .. (269.02219,104.32213)
+ .. controls (270.38322,104.55295) and (271.74425,104.71517) .. (273.10528,104.81058)
+ .. controls (274.4663,104.906) and (275.82733,104.93461) .. (277.18836,104.89815)
+ .. controls (278.54939,104.86169) and (279.91042,104.76015) .. (281.27145,104.59522)
+ .. controls (282.63248,104.43028) and (283.99351,104.20194) .. (285.35454,103.91181)
+ .. controls (286.71556,103.62169) and (288.07659,103.26977) .. (289.43762,102.85763)
+ .. controls (290.79865,102.44549) and (292.15968,101.97312) .. (293.52071,101.44203)
+ .. controls (294.88174,100.91095) and (296.24277,100.32114) .. (297.6038,99.67407)
+ .. controls (298.96482,99.02701) and (300.32585,98.32268) .. (301.68688,97.5625)
+ .. controls (303.04791,96.80233) and (304.40894,95.9863) .. (305.76997,95.11578)
+ .. controls (307.131,94.24527) and (308.49203,93.32027) .. (309.85306,92.34211) -- (309.85306,92.34211) -- (244.52367,92.34211) -- cycle;
+\path[fill=fog,draw=none] (309.85306,92.34211)
+ .. controls (310.9082,91.58378) and (311.96335,90.7935) .. (313.01849,89.97186)
+ .. controls (314.07363,89.15022) and (315.12878,88.29722) .. (316.18392,87.41345)
+ .. controls (317.23907,86.52969) and (318.29421,85.61514) .. (319.34936,84.67039)
+ .. controls (320.4045,83.72565) and (321.45965,82.75069) .. (322.51479,81.74609)
+ .. controls (323.56994,80.74148) and (324.62508,79.70723) .. (325.68023,78.64386)
+ .. controls (326.73537,77.5805) and (327.79052,76.48802) .. (328.84566,75.36697)
+ .. controls (329.9008,74.24591) and (330.95595,73.09628) .. (332.01109,71.91857)
+ .. controls (333.06624,70.74087) and (334.12138,69.5351) .. (335.17653,68.30176)
+ .. controls (336.23167,67.06843) and (337.28682,65.80753) .. (338.34196,64.51956)
+ .. controls (339.39711,63.23159) and (340.45225,61.91655) .. (341.5074,60.57492)
+ .. controls (342.56254,59.23329) and (343.61769,57.86506) .. (344.67283,56.47071)
+ .. controls (345.72797,55.07636) and (346.78312,53.65588) .. (347.83826,52.20974)
+ .. controls (348.89341,50.76359) and (349.94855,49.29178) .. (351.0037,47.79475)
+ .. controls (352.05884,46.29772) and (353.11399,44.77547) .. (354.16913,43.22843)
+ .. controls (355.22428,41.6814) and (356.27942,40.10957) .. (357.33457,38.5134)
+ .. controls (358.38971,36.91722) and (359.44486,35.29668) .. (360.5,33.6522) -- (360.5,92.34211) -- (309.85306,92.34211) -- cycle;
+\path[draw=axis,line width=0.48bp] (222.5,92.34211) -- (360.5,92.34211);
+\path[draw=sea,line width=1.14bp] (222.5,66.71219)
+ .. controls (223.42,68.10972) and (224.34,69.46411) .. (225.26,70.77621)
+ .. controls (226.18,72.08831) and (227.1,73.35812) .. (228.02,74.58646)
+ .. controls (228.94,75.81481) and (229.86,77.00169) .. (230.78,78.14792)
+ .. controls (231.7,79.29415) and (232.62,80.39972) .. (233.54,81.46543)
+ .. controls (234.46,82.53113) and (235.38,83.55697) .. (236.3,84.54371)
+ .. controls (237.22,85.53045) and (238.14,86.47808) .. (239.06,87.38736)
+ .. controls (239.98,88.29664) and (240.9,89.16757) .. (241.82,90.00087)
+ .. controls (242.74,90.83418) and (243.66,91.62985) .. (244.58,92.38861)
+ .. controls (245.5,93.14737) and (246.42,93.86921) .. (247.34,94.55483)
+ .. controls (248.26,95.24045) and (249.18,95.88985) .. (250.1,96.5037)
+ .. controls (251.02,97.11755) and (251.94,97.69584) .. (252.86,98.23925)
+ .. controls (253.78,98.78266) and (254.7,99.29118) .. (255.62,99.76544)
+ .. controls (256.54,100.23971) and (257.46,100.67973) .. (258.38,101.08613)
+ .. controls (259.3,101.49253) and (260.22,101.8653) .. (261.14,102.20507)
+ .. controls (262.06,102.54483) and (262.98,102.85159) .. (263.9,103.12593)
+ .. controls (264.82,103.40027) and (265.74,103.6422) .. (266.66,103.85229)
+ .. controls (267.58,104.06238) and (268.5,104.24065) .. (269.42,104.38764)
+ .. controls (270.34,104.53464) and (271.26,104.65038) .. (272.18,104.7354)
+ .. controls (273.1,104.82043) and (274.02,104.87475) .. (274.94,104.8989)
+ .. controls (275.86,104.92305) and (276.78,104.91703) .. (277.7,104.88138)
+ .. controls (278.62,104.84573) and (279.54,104.78044) .. (280.46,104.68603)
+ .. controls (281.38,104.59162) and (282.3,104.46808) .. (283.22,104.31594)
+ .. controls (284.14,104.16379) and (285.06,103.98303) .. (285.98,103.77414)
+ .. controls (286.9,103.56526) and (287.82,103.32825) .. (288.74,103.0636)
+ .. controls (289.66,102.79895) and (290.58,102.50666) .. (291.5,102.18721)
+ .. controls (292.42,101.86775) and (293.34,101.52112) .. (294.26,101.14779)
+ .. controls (295.18,100.77445) and (296.1,100.37441) .. (297.02,99.94811)
+ .. controls (297.94,99.52181) and (298.86,99.06925) .. (299.78,98.59087)
+ .. controls (300.7,98.11249) and (301.62,97.60829) .. (302.54,97.07871)
+ .. controls (303.46,96.54912) and (304.38,95.99415) .. (305.3,95.41421)
+ .. controls (306.22,94.83427) and (307.14,94.22936) .. (308.06,93.5999)
+ .. controls (308.98,92.97043) and (309.9,92.31641) .. (310.82,91.63824)
+ .. controls (311.74,90.96007) and (312.66,90.25774) .. (313.58,89.53165)
+ .. controls (314.5,88.80557) and (315.42,88.05572) .. (316.34,87.2825)
+ .. controls (317.26,86.50928) and (318.18,85.71269) .. (319.1,84.8931)
+ .. controls (320.02,84.07351) and (320.94,83.23092) .. (321.86,82.36571)
+ .. controls (322.78,81.50049) and (323.7,80.61264) .. (324.62,79.70253)
+ .. controls (325.54,78.79242) and (326.46,77.86004) .. (327.38,76.90575)
+ .. controls (328.3,75.95146) and (329.22,74.97525) .. (330.14,73.97747)
+ .. controls (331.06,72.9797) and (331.98,71.96036) .. (332.9,70.91979)
+ .. controls (333.82,69.87922) and (334.74,68.81742) .. (335.66,67.73472)
+ .. controls (336.58,66.65202) and (337.5,65.54842) .. (338.42,64.42426)
+ .. controls (339.34,63.30009) and (340.26,62.15535) .. (341.18,60.99036)
+ .. controls (342.1,59.82536) and (343.02,58.64011) .. (343.94,57.43492)
+ .. controls (344.86,56.22973) and (345.78,55.00459) .. (346.7,53.75982)
+ .. controls (347.62,52.51505) and (348.54,51.25064) .. (349.46,49.96689)
+ .. controls (350.38,48.68314) and (351.3,47.38006) .. (352.22,46.05792)
+ .. controls (353.14,44.73579) and (354.06,43.39461) .. (354.98,42.03468)
+ .. controls (355.9,40.67474) and (356.82,39.29605) .. (357.74,37.89887)
+ .. controls (358.66,36.5017) and (359.58,35.08605) .. (360.5,33.6522);
+\path[fill=white,draw=none,line width=0bp] (244.52367,92.34211) circle[radius=2.43bp];
+\path[fill=ink,draw=none,line width=0bp] (244.52367,92.34211) circle[radius=1.65bp];
+\node[text=ink,anchor=center,font={\fontsize{8.72bp}{10.028bp}\selectfont}] at (240.62367,100.34211) {$s_1$};
+\path[fill=white,draw=none,line width=0bp] (309.85306,92.34211) circle[radius=2.43bp];
+\path[fill=ink,draw=none,line width=0bp] (309.85306,92.34211) circle[radius=1.65bp];
+\node[text=ink,anchor=center,font={\fontsize{8.72bp}{10.028bp}\selectfont}] at (313.75306,100.34211) {$s_2$};
+\end{tikzpicture}
+\end{document}

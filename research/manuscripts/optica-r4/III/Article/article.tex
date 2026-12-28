@@ -1,0 +1,304 @@
+\documentclass{optica-article}
+\journal{opticajournal}
+\articletype{Research Article}
+\usepackage{amsmath}
+\usepackage{lineno}
+\ifdefined\XeTeXversion
+\renewcommand{\sfdefault}{lmss}
+\renewcommand{\ttdefault}{lmtt}
+\DeclareFontShape{TU}{lmss}{bx}{sc}{<->ssub*lmss/bx/n}{}
+\fi
+\setlength{\emergencystretch}{1.8em}
+\linenumbers
+\begin{document}
+\pagestyle{plain}
+\hypersetup{pdftitle={Minimum spectral label counts in broadband annular imaging},pdfauthor={Internal research draft},pdfsubject={Mathematical review}}
+\title{Minimum spectral label counts in broadband annular imaging}
+\author{Internal research draft, revision 4}
+\address{For mathematical review only. Authorship and affiliations pending.}
+
+\begin{abstract*}
+Two sources can give the same broadband image and the same total flux at each output of a spectral splitter. Retaining port information at each position can still distinguish them. For a hard annular pupil we determine the fewest hit types needed for exact recovery of the cubic and logarithmic spectral moments. Changing the pupil and bandwidth reverses the ranking of deterministic partitions and analytic routing. A continuous response varying on every scale identifies the full source from two exact scans. As counts grow, finite designs can match its minimax accuracy for each moment up to constant factors.
+\end{abstract*}
+
+\section{Introduction}\label{sec-1}
+
+Two objects give identical broadband images. Send the short wavelengths to one output and the long wavelengths to another. Even the total flux at each output is the same for the two objects. Is there any reason to keep the two images separately?
+
+For a pair constructed below, the answer is visible in a single detector window. Of the photons that reach the central square, 86.15\% arrive at the short-wavelength port for one source and 88.82\% for the other. The overall hit probability in the square is identical. The difference lies in the association between port and position.
+
+Spectral filters have long been used for species discrimination \cite{bia} and for weighted projections in predictive spectroscopy \cite{nel,myr}. Spectral phasor methods use shaped responses to measure Fourier components \cite{tor}, including several components simultaneously in a multichannel camera \cite{wang}. Diffraction adds a spatial dependence to these spectral weights. We ask how many different outcomes a detector must distinguish when every wavelength may have a different source profile.
+
+We choose two averages that ordinary annular imaging generally loses at different bandwidths. One is the third raw moment of wavelength. The other, the mean log wavelength relative to a reference, fixes the geometric mean. We require the same instrument to determine both for every allowed source. For one pupil and band, a sharp split succeeds where every two-port analytic response fails. For another, an analytic response succeeds where every deterministic two-port partition into finitely many intervals fails. We also ask what becomes possible with arbitrarily fine spectral structure and what remains at a finite photon budget.
+
+The proofs and computational details are collected in Appendices A--C of Supplement 1.
+
+\section{What a label measures}\label{sec-2}
+
+Write $s\in[L,S]$, $0<L<S$, for the reciprocal angular spatial-frequency cutoff. At fixed aperture it is proportional to wavelength in our model. A source has any joint probability law $\mu$ of scale $s$ and position $y\in K$, with $K\subset\mathbb R^2$ compact with nonempty interior. The calibrated incoherent hard annulus has radius ratio $0<\rho<1$, unit gain and no chromatic shift. Its normalized transfer is \cite{one}
+\begin{equation}
+ H(v)=\{P(v)+\rho^2 P(v/\rho)-2C(v)\}/(1-\rho^2).
+ \label{kernel}
+\end{equation}
+Here $P,C$ are the overlap areas of disks of radii $(1,1)$ and $(1,\rho)$ at separation $2v$, divided by $\pi$. The equal disks lose overlap at $v=1$. The mixed disks partially overlap for $\ell<v<u$, with $\ell=(1-\rho)/2$ and $u=(1+\rho)/2$.
+
+On each trial we place a square $\mathcal D$ of fixed positive finite side at $p$. A photon misses or hits. Given a hit of scale $s$, its port probabilities are $h_1(s),\ldots,h_m(s)$ and $h_0=1-\sum_{i=1}^m h_i$, all nonnegative. Thus $m=1$ means two distinguishable hit types and one pooled miss (Fig.~\ref{mechanism}). We choose the response before seeing the source. Conditional on $s$ and a hit, the port is independent of the source position and window center. At a given scale all ports share the same spatial optics and registration. We count additional hit types, leaving throughput losses, fabrication complexity and exposure count as separate resources.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=.98\linewidth]{mechanism.png}
+\caption{For a photon from $(s,y)$ let $Q_p$ be the ordinary probability of a hit at the selected square. Conditional on a hit, the probabilities of ports 1 and 0 are $h(s)$ and $1-h(s)$. A miss bypasses routing. The cube denotes a probability rule. Each incident photon gives one record. The ports share the same spatial response.}
+\label{mechanism}
+\end{figure}
+
+Let $Q_p(s,y)$ be the ordinary hit probability. An exact scan gives $F_i(p)=\int h_i Q_p\,d\mu$ for every $p$ in a nonempty open patch. We call $F_i$ a port field. Only intensities enter the probabilities. For a difference $\nu$ of two source laws, equality at port $i$ is equivalent to
+\begin{equation}
+ \int H(s|k|)e^{-ik\cdot y}h_i(s)\,d\nu=0
+ \qquad(k\in\mathbb R^2).
+ \label{port}
+\end{equation}
+Compact frequency support extends equality to the plane, and the square multiplier is nonzero on a dense set. At $k=0$ one reads the port mass. Equivalently, $|\mathcal D|^{-1}\int_{\mathbb R^2}F_i(p)\,dp=\int h_i\,d\mu$ by normalization of the point response. This total is a full-plane quantity. For two ports, the ordinary field and one port field also give the other by subtraction.
+
+\subsection{Equal totals, different spatial distributions}\label{sec-2.1}
+
+Take $\rho=1/2$, $L=1$, $S=3.5$ and split at $s=\sqrt{3.5}$. We combine two ordinary-image ambiguities from Ref.~\cite{p1} with opposite changes in short-port mass. Mixing the pairs in a proportion that cancels those changes yields two positive sources on a disk of radius 64 with identical spatial marginals, ordinary images and port totals. Both spectral moments differ. The common short-port mass is about 0.676418. A square of side 4 centered at the origin has hit probability 0.00450184 for both sources. Its two short-port probabilities per incident photon are 0.00387855 and 0.00399871, giving the conditional fractions in the introduction.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=.99\linewidth]{ports.pdf}
+\caption{One splitter and two sources with the same port totals. (a) Expected count differences, first source minus second, per million incident photons at each window center. The two port differences cancel at every position. (b) Minimum error probability for deciding between these two known sources with equal prior probabilities using only the central window. Points and curve use conditional binomial probabilities.}
+\label{equalports}
+\end{figure}
+
+With equal prior probabilities and only these two candidates, discarding the port makes the error probability $1/2$ at every photon count. Keeping it in the central window gives errors of 19.57\% at $10^5$ incident photons and 0.336\% at $10^6$ (Fig.~\ref{equalports}). Appendix~C.6 gives the construction and the likelihood calculation. Distinguishing this pair at one position is a simpler task than recovering both moments for unknown sources.
+
+\section{Exact cost of routing}\label{sec-3}
+
+Our targets are $\int s^3\,d\mu$ and $\int\log(s/L)\,d\mu$. The ordinary experiment has two thresholds. The inner and outer disk cutoffs first meet at $S/L=1/\rho$. The interval of frequencies where all colors are in partial mixed overlap disappears at $S/L=u/\ell$. In log scale write
+\begin{equation}
+ \begin{aligned}
+ B&=S/L,\quad W=\log B,& d&=-\log\rho,\quad b=\log(u/\ell),\\
+ w_0&=\min(d,b),&w_1&=\max(d,b),\quad D=d+w_0 .
+ \end{aligned}
+ \label{widths}
+\end{equation}
+The ordinary field determines the cubic precisely for $W<d$ and the logarithm precisely for $W<b$ \cite{p1}. At each threshold a bounded density perturbation changes that moment alone among the two. The same perturbation fits any wider band. Appendix~A states the inputs from the companion study and proves the additional cancellations needed here.
+
+\noindent\textbf{Why one total can fail while one label suffices.}
+When both moments are lost, the two perturbations span a plane of ordinary zero-field changes with independent effects on the targets. Any single extra linear reading, such as a fixed port total, has a nonzero kernel vector on this plane. Its positive and negative parts have equal mass and give two probability laws upon normalization. The ordinary image and extra reading agree while at least one target differs. No reconstruction rule can distinguish those candidates from those data. An entire port field supplies many linear readings. In the example of Fig.~\ref{equalports}, each sub-band has ratio $\sqrt{3.5}<2$, below both thresholds. Each field therefore determines both moments on its own sub-band, including the appropriate mass. Adding the two contributions recovers the targets.
+
+\noindent\phantomsection\label{st-M-Theorem-1}\textbf{Theorem 1 (minimum number of additional hit types).}
+The entries below give the exact minimum for simultaneous recovery over all admitted joint laws. The analytic class requires real analyticity on the connected open interval $(L,S)$, with arbitrary legitimate endpoint probabilities. A finite step assignment routes deterministically on each of finitely many interval interiors and assigns each seam and endpoint to one port. The number of intervals is unrestricted but finite. The last class allows arbitrary Borel probabilities.
+\begin{equation}
+\begin{array}{c|c|c|c}
+ \text{Routing class}&m=0&m=1&m=2\\ \hline
+ \text{Analytic}&W<w_0&w_0\le W<w_1\ \text{or}\ W=d=b&
+ W>w_1\ \text{or}\ (W=w_1,\ d\ne b)\\
+ \text{Finite steps}&W<w_0&w_0\le W<D&W\ge D\\
+ \text{Borel}&W<w_0&W\ge w_0&\text{never}
+\end{array}
+\label{cost}
+\end{equation}
+The exceptional point is $\rho=\sqrt2-1$, $S/L=1+\sqrt2$. If the probabilities must continue analytically through both endpoints, the cost there rises to two.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=.97\linewidth]{geometry.pdf}
+\caption{(a) The shaded regions name the routing class requiring fewer additional hit types for both moments. White regions are ties. For $B$ between the two thresholds, include the lower curve and exclude the upper one. The open circle at simultaneous contact is a tie with one extra hit type per class. (b) Exact minima at A and B from Eq.~(\ref{cost}), including the Borel class.}
+\label{counts}
+\end{figure}
+
+\noindent\emph{Reading the two examples in Fig.~\ref{counts}.}
+In A, the ordinary thresholds in band ratio are 2 and 3. The split of Fig.~\ref{equalports} works at $B=3.5$, while no single analytic probability works. In B, $\rho=2/3$ moves the ordinary thresholds to $1.5$ and 5. At $B=3$ the ordinary field still gives the logarithm. The total at a port with the cubic response $g_C$ defined below supplies the missing moment. Every deterministic binary partition into finitely many intervals fails here.
+
+The two normalized weights are
+\[
+ g_C(s)=\frac{s^3-L^3}{S^3-L^3},\qquad g_X(s)=\frac{\log(s/L)}{W}.
+\]
+Either missing moment alone can be supplied by its own probability. If both are missing, $g_C/2$ and $g_X/2$ leave a nonnegative residual. This proves the analytic upper bounds except at simultaneous contact. A lower bound for an entire class must allow an arbitrary response chosen before the source and use its full spatial fields.
+
+\subsection{Why a finite binary assignment has a different boundary}\label{sec-3.1}
+
+For a deterministic assignment, call the set of wavelengths assigned to one port a color class. In log scale $v=\log(s/L)$ cover one class, including its assigned seams, by a finite union $A$ of closed intervals. A sufficient condition for cubic recovery is $A\cap(A+d)=\varnothing$. Then the inner and outer cutoff groups can be isolated in succession. For log recovery it suffices that each connected component of $A$ has width below $b$ (Appendix~A.3.1).
+
+Conversely, two points at distance $d$ in the closures of interval interiors assigned to the same port permit a cubic counterexample even across separate cells (Appendix~A.3.2). At a binary switch both closures meet. No other point of the band can lie at distance $d$ from that switch, so every switch lies in $(W-d,d)$. For $W\ge2d$ none is possible. For $d+b\le W<2d$ an end interval of width $b$ carries a single color, hiding the logarithm. This gives the strict limit $W<D$.
+
+For $W<D$ let the end stripes have width $\max(0,W-d)<c<\min(b,W/2)$. Fill the middle with an even number of equally wide stripes, each narrower than $b$, and alternate colors. Each color has hull width $W-c<d$. For arbitrary width, cycle three colors in stripes of width $d/(3j+3/2)<b$ for some integer $j\ge0$. Same-color differences then avoid $d$, when each seam is assigned to an adjacent stripe. These constructions meet both support tests.
+
+\section{Analytic probabilities and the exceptional point}\label{sec-4}
+
+A finite signed law is flat at $L$ if its variation in $[L,L+t]\times K$ is $O(t^N)$ for every positive integer $N$, and similarly at $S$. For a zero-field law, flatness at either endpoint restores the cubic at $W=d$ and the logarithm at $W=b$. To see the mechanism, consider the disk contact $r_*=1/S=\rho/L$. The two continued outer disk fields agree just left of $r_*$ and are opposite just right of it. Their squares glue analytically across the contact. On one side only a narrow strip at $L$ can support the residual, on the other only a strip at $S$. Flatness forces the analytic square to vanish. At mixed contact the continued fields have opposite signs and can be glued directly after reversing one sign (Appendix~A.4).
+
+At $W=d=b$, set $x=(s-L)/(S-L)$ and take
+\begin{equation}
+ h(s)=\frac{\exp(-1/x)}{\exp(-1/x)+\exp[-1/(1-x)]},
+ \qquad h(L)=0,\quad h(S)=1 .
+ \label{flat}
+\end{equation}
+The tagged law is flat at $L$ and the residual at $S$. Each port therefore recovers both raw moments and summing gives the targets. The endpoint assignments in Eq.~(\ref{flat}) also handle atoms.
+
+\subsection{The analytic lower bound when both moments are missing}\label{sec-4.1}
+
+For every proposed analytic $h$ where two additional hit types are necessary, we must find a difference law invisible in both the ordinary and marked fields that changes a target. Set $V=\operatorname{span}\{1,s,s^3,\log s\}$. When the eight generators of $V,hV$ are independent, a differential operator transfers an ordinary ambiguity into a common zero of both fields. A dependence gives $hB_*=A_*$ with $A_*,B_*\in V$ and $B_*$ nonzero. Relations involving a logarithm require an additional cancellation. Ratios of pure power sums require a Mellin construction that preserves the exact band width. Sections~A.1 and A.2 treat the three cases and positivity, including equality at the larger threshold when $d\ne b$.
+
+\subsection{Two explicit pairs for the opposite rankings}\label{sec-4.2}
+
+Here a whole port image can miss a change. For $L=1$ compare $g_C$ with $h_{\rm step}={\bf1}_{s\le\sqrt{LS}}$. The calculations in Appendix~C.1 give two further positive pairs. Each has a common 15\% uniform background and the same ordinary image within the pair.
+
+\noindent\textbf{A.} With $\rho=1/2$, $B=3.5$ and radius 128, the source difference on $[1,3]$ cancels both the ordinary and cubic-weighted fields. The mean of $g_X$ changes by $2.31\times10^{-6}$. Only the split detects it among these two designs.
+
+\noindent\textbf{B.} With $\rho=2/3$, $B=3$ and radius 64, the difference lies in $[1,1.5]$, entirely below $\sqrt3$. Ordinary cancellation therefore holds at both split outputs. The mean of $g_C$ changes by $2.18\times10^{-4}$ and the cubic probability detects it.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=.98\linewidth]{routing.pdf}
+\caption{A route that misses the change in one example detects it in the other. (a,d) Ordinary hit probabilities for the two pairs after mixing with the beads and flowers templates from CAVE \cite{cave}. (b,e) Difference in the probability of a cubic-port hit. (c,f) Difference at the low-wavelength port of a deterministic split. Within a row the two difference panels share a scale. Equality is established before propagation by the coefficient identities in Appendix~C.1.}
+\label{examples}
+\end{figure}
+
+For Fig.~\ref{examples} we translate each pair using the spatial marginal of a measured template and mix the result with 65\% of that same template. The resulting moment gaps are 0.35 times the original gaps. The peak sampled differences in the separating ports are $5.88\times10^{-7}$ in A and $1.66\times10^{-8}$ in B. These examples test two particular response functions. The lower bounds over their entire classes use Appendix~A.
+
+At simultaneous contact Eq.~(\ref{flat}) separates two further pairs. Peak marked differences over 25 positions are $6.13\times10^{-5}$ for a cubic change and $2.23\times10^{-4}$ for a log change.
+
+\section{One irregular label and the full source}\label{sec-5}
+
+So far the target has been two numbers. What would it take for two images to distinguish \emph{every} change in the source, including a change in the location of a single spectral line? The price in the following sufficient construction is a response with structure on arbitrarily small wavelength intervals. Both port fields must still be known exactly on an open patch.
+
+\noindent\phantomsection\label{st-M-Theorem-2}\textbf{Theorem 2 (full-source identification and its loss).}
+Let $h$ be a Borel probability. Assume there is no open spectral subinterval on which $h$ equals a locally bounded-variation (BV) function Lebesgue-almost everywhere. The two hit fields for $h,1-h$ identify the entire joint law. In the other direction, if $m$ extra probabilities have $C^{8(m+1)}$ representatives almost everywhere on some common open subinterval, the full set of fields admits laws with different spectral marginals. These are sufficient conditions in opposite directions. The intermediate regularities are left open.
+
+A continuous example, written in the normalized spectral coordinate $x=(s-L)/(S-L)$, is
+\begin{equation}
+ \tau(t)=2\,{\rm dist}(t,\mathbb Z),\qquad
+ h(x)=(1-a)\sum_{j\ge0}a^j\tau(2^jx),\qquad 1/2<a<1 .
+ \label{rough}
+\end{equation}
+We use the periodic extension of $h$ for arguments outside $[0,1]$. The variation along dyadic partitions grows without bound on every interval. Continuity excludes even a BV version equal almost everywhere. A binary example is $h=\mathbf1_E$ with $E$ and its complement both of positive length in every open subinterval. Such a set is obtained by reserving two positive-measure nowhere dense compact sets in each successive rational interval, disjoint from all previous choices, and taking the union of the first sets. This proves the Borel upper bound of \hyperref[st-M-Theorem-1]{Theorem~1}.
+
+\subsection{How the two fields separate a measure}\label{sec-5.1}
+
+At inverse frequency $t=1/|k|$ all $s>t$ are extinct. Starting at the low end of the band, use a short interval $[a_0,c)$ with $c/a_0<1/u$. Once earlier colors have been removed, only the outer disk is active there. The two field equations for a difference law reduce to
+\begin{equation}
+ \int_{a_0\le s\le t}(t-s)^{3/2}F(t,s)w(s)\,dm_*(s)=0,
+ \qquad w=1,h,\qquad a_0\le t<c .
+ \label{abel}
+\end{equation}
+Here $m_*$ is the sum of the spectral marginals. The kernel $F$ is the product of an analytic optical factor, nonzero on the diagonal, and the directional Fourier transform of the conditional difference. A half-integral followed by distributional derivatives gives two measures for each successive diagonal Taylor coefficient. They must have BV densities $G,J$ with $J=hG$ almost everywhere. If $G$ is nonzero, $J/G$ gives a local BV representative on an interval, contradicting the hypothesis. Thus each coefficient vanishes, including its singular part. Analyticity and Fourier uniqueness remove the whole interval. The excluded right endpoint becomes the next left endpoint. The last observation interval extends beyond $S$ to detect the terminal atom. The proof in Secs.~B.1--B.2 covers arbitrary finite measures.
+
+For the smooth-label obstruction, use the three optical derivatives and their rational logarithmic derivatives. A product rule gives four linear constraints per weight on an annihilating operator. Taking one more derivative column than constraints gives a nonzero polynomial combination. After the optical edges have been handled, the adjoint produces a bounded perturbation with nonzero spectral marginal and zero port fields (Appendix~B.3). This local argument makes no assertion about which particular moment changes.
+
+\section{What remains after spectral truncation?}\label{sec-6}
+
+Keep the first $N\ge1$ terms of Eq.~(\ref{rough}) and call the result $h_N$. It is affine inside each of $2^N$ dyadic cells, so \hyperref[st-M-Theorem-2]{Theorem~2} excludes full-source recovery at every fixed $N$. The exact truncation error \cite{tak} is
+\begin{equation}
+ 0\le h(x)-h_N(x)=a^N h(2^Nx)\le\tfrac23a^N,\qquad
+ \|h-h_N\|_\infty=\tfrac23a^N .
+ \label{tail}
+\end{equation}
+How fine must a splitter be to retain a prescribed target accuracy? For a compact scan $\mathcal P$ with interior and probability $b_*$ define
+\begin{equation}
+ K_{b_*}(p)=(b_*Q_p,(1-b_*)Q_p,1-Q_p),\qquad
+ A_{b_*}\mu(p)=\int K_{b_*}(p)\,d\mu .
+ \label{cat}
+\end{equation}
+Take the largest absolute component over all centers. For a weakly continuous target $T$, compactness and \hyperref[st-M-Theorem-2]{Theorem~2} give a positive separation for every attainable $\epsilon>0$,
+\begin{equation}
+ \Delta_\epsilon=\min_{\|T(\mu)-T(\nu)\|\ge\epsilon}
+       \|A_h\mu-A_h\nu\|_\infty>0 .
+ \label{Delta}
+\end{equation}
+Truncation reduces each marked probability by an amount in $[0,(2/3)\bar Q a^N]$, where $\bar Q=\max Q_p$. A pair thus loses at most the length of that interval in separation. The residual port changes oppositely and misses are unchanged.
+
+With $M$ centers of covering radius $r$ and routing error at most $\zeta$ relative to $h_N$, a sufficient margin is
+\begin{equation}
+ g=\Delta_\epsilon-\tfrac23\bar Q a^N-2C_pr-2\bar Q\zeta>0,
+ \qquad C_p=|\mathcal D|/(6\pi L^3).
+ \label{budget}
+\end{equation}
+At $\lceil 9\log(6M/\alpha)/(2g^2)\rceil$ independent incident photons per center a minimum-distance fit achieves error below $\epsilon$ with probability at least $1-\alpha$, $0<\alpha<1$. A numerical guarantee requires a lower bound on $\Delta_\epsilon$. Appendix~B.5 gives the argument.
+
+Continuity matters. For the binary example in \hyperref[sec-5]{Sec.~5}, move the spectra of an ordinary indistinguishable pair into the dense set $E$ by arbitrarily small displacements. Every hit has the same label. For either missing moment the gap persists, yet even adaptive $n$-trial data can be made arbitrarily close for each $n$. Thus the binary example identifies the full source exactly but need not permit uniform consistency for missing moments (Appendix~B.4).
+
+\section{Finite designs at a fixed photon count}\label{sec-7}
+
+We now fix a scalar linear target and compare the best achievable error at the same photon count. For a continuous real $f$ let $\mathcal R_{b_*,G,n}$ be the minimax root mean square error for $\int f\,d\mu$ with $n$ incident photons and allowed centers $G\subseteq\mathcal P$. Each center can depend on past observations and randomization. For $t\ge0$ put
+\begin{equation}
+ D_{b_*,G}(t)=\inf_{c,w_i,p_i,j_i}
+ \left[\left\|f-c-\sum_i w_i K_{b_*,j_i}(p_i)\right\|_\infty
+        +t\sum_i |w_i|\right] ,
+ \label{approx}
+\end{equation}
+where the sums are finite, $c,w_i$ are real, $p_i\in G$ and $j_i$ indicates a category. The uniform norm is on the source domain. The constant is free because probabilities have mass one. The first term controls bias and the second controls noise amplification \cite{don,pw}. Equivalently, $2D_{b_*,G}(t)$ is the largest target difference between two sources whose category probabilities differ by at most $2t$ on $G$.
+
+\noindent\phantomsection\label{st-M-Theorem-3}\textbf{Theorem 3 (risk and finite designs).}
+For $b_*=h$ or $h_N$ exactly calibrated and $G$ either the whole scan or any nonempty finite subset, let $q_*=\min\min(Q_p,1-Q_p)>0$ on the full compact product, and $\kappa=q_*\min(a,1-a)$. Then
+\begin{equation}
+ \frac{\sqrt{\kappa/12}}{4}D_{b_*,G}(n^{-1/2})
+ \ \le\ \mathcal R_{b_*,G,n}
+ \ \le\ D_{b_*,G}(1/(2\sqrt n)).
+ \label{risk}
+\end{equation}
+For a fixed rectangular scan there are finite grids $G_n$ for which the risks of $(h_N,G_n)$ and $(h,\mathcal P)$ are within constant factors, uniformly in $n$ and $f$, when
+\begin{equation}
+ N\ge\max\left(1,\left\lceil\frac{\log n}{2\log(1/a)}\right\rceil\right),
+ \qquad |G_n|=O\!\left((\log n/\log\log n)^2\right)
+ \quad(n\to\infty).
+ \label{order}
+\end{equation}
+The number of resolved levels grows only logarithmically with $n$, but the number of cells in their direct representation grows exponentially with the level. The bounds compare the two risks and give no $n^{-1/2}$ rate for the target.
+
+Sampling the terms of Eq.~(\ref{approx}) in proportion to $|w_i|$ gives the upper bound. The dual gives a pair of sources whose fields nearly agree. Mixing both with a common point source at the spectral midpoint protects against zero-probability ports in the testing argument (Appendix~B.6). To limit the number of centers, approximate the response by a polynomial in position with factorially small error and use a stable interpolation formula \cite{tem} on $(2j+1)^2$ points (Appendix~B.7).
+
+For example, take $a=3/4$, $n=10^6$, a rectangular scan of half-diagonal at most $L$ and $|\mathcal D|\le4\pi L^2$. At $N=25$ and $j=7$ the transfer error per unit coefficient is below $5\times10^{-4}$. This uses 225 available centers and $2^{25}$ spectral cells in a direct piecewise implementation. Few output ports can still demand fine spectral structure.
+
+\subsection{Analytic labels with vanishing ambiguity at increasing degree}\label{sec-7.1}
+
+A sharper distinction holds within the analytic class. Retain the odd harmonics of each tent wave \cite{lag} with total frequency below $2^N$ and choose the constant term so the sum $g_N$ vanishes at zero. This gives $0\le g_N\le h_N$ and $\|g_N-h\|_\infty=O(a^N)$ for fixed $a$. Appendix~C.3 shows why sampling only on a dyadic grid can underestimate this error.
+
+Every $g_N$ is nonconstant and periodic, so it cannot be a ratio of elements of $V$. The independent case of Appendix~A.1.3 applies at each ordinary contact separately. Thus \emph{every finite degree in this sequence leaves the ordinary thresholds unchanged}. Yet the largest equal-field gap for each missing moment tends to zero. With degree and grid increasing as in Eq.~(\ref{order}), the minimax risk stays within constant factors of the ideal risk (Appendix~B.8). Exact uniqueness fixes one response for all precisions. The statistical comparison allows the design to change with photon count.
+
+\section{Finite-budget comparisons on a specified test set}\label{sec-8}
+
+We now hold the number of positions fixed and compare errors for individual targets. In both A and B take $K=[-2,2]^2$, a square of side 4 and $9\times9$ available centers in $[-12,12]^2$. This support is much smaller than the disks used in Fig.~\ref{examples}. We approximate Eq.~(\ref{approx}) on a finite training set with $t=1/(2\sqrt n)$, adding constraints where a second collection of point sources has large residuals. Each fit uses its own target, pupil, routing and count. A photon samples a position and a category indicator according to the fitted weights. The actual category probabilities give the bias and variance of this estimator without drawing a sequence of $10^9$ photons.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=.99\linewidth]{finite_risk.pdf}
+\caption{Maximum root mean square error over the test sources of Appendix~C.4. (a) Normalized log target at $(\rho,B)=(1/2,3.5)$. (b) Normalized cubic target at $(2/3,3)$. Cubic and log denote the two graded probabilities $g_C$ and $g_X$. The split is at $\sqrt{LS}$. Markers are separate fits and the lines connect them.}
+\label{empiricalrisk}
+\end{figure}
+
+At $10^9$ incident photons the largest test errors in A were 0.02261 for ordinary hits, 0.02016 for the binary split, 0.00143 for cubic routing and 0.00482 for log routing. In B the corresponding values were 0.11284, 0.07546, 0.00605 and 0.02611. In particular, the cubic probability in A performed well for a log target on this set even though it admits the exact ambiguity constructed in \hyperref[sec-4]{Sec.~4}.
+
+Appendix~C.4.2 gives a two-point reduction for the worst mixture under a fixed randomized estimate. Searching all mixtures of the test atoms gave the same maxima to numerical precision in all 64 fits across the two pupils, two targets, four responses and four budgets. These finite calculations neither evaluate the minimax risk in Eq.~(\ref{risk}) nor bound all positions and colors between test points. A separate six-condition fit reduced sensitivity to the tested calibration offsets at a cost in correctly calibrated error.
+
+\section{Discussion}\label{sec-9}
+
+Two identical port totals can conceal a large enough local difference to allow a two-source decision at a single window. Determining two moments for every source demands stronger evidence. At pupil A, dividing the band places both sub-bands inside the ordinary recovery region. At pupil B, one weighted total supplies the single missing moment. Changing the class of admissible spectral responses can therefore cost an extra port.
+
+This count is an exact constraint on a fixed response. A finite-budget comparison may favor a response that leaves some exact ambiguities. A sequence of finite responses can even approach the statistical performance of a continuous design with structure on every scale. This conclusion concerns calibrated measurements of a chosen linear target. Recovering an arbitrary joint source in \hyperref[st-M-Theorem-2]{Theorem~2} still uses ideal continuous data. Port-dependent aberrations, registration errors, throughput and fabrication constraints would require separate comparisons.
+
+\begin{backmatter}
+\bmsection{Funding} Pending author confirmation.
+\bmsection{Disclosures} Pending author confirmation.
+\bmsection{Data availability} The review archive includes routing coefficients, simulated readings, risk tables and figure code. The scene templates derive from Columbia CAVE \cite{cave}.
+\bmsection{Draft provenance} OpenAI Codex (GPT-6) prepared this internal draft from the project notes and assisted with derivations, computations, code and figures. ImageGen assisted with composition sketches for Fig.~\ref{mechanism}. Its final artwork was redrawn as editable SVG with computed intensity contours. Independent human review is pending.
+\bmsection{Supplemental document} See Supplement 1 for supporting content.
+\end{backmatter}
+
+\begin{thebibliography}{99}
+\bibitem{bia} S. E. Bialkowski, \href{https://doi.org/10.1021/ac00125a043}{``Species discrimination and quantitative estimation using incoherent linear optical signal processing of emission signals,''} Anal. Chem. \textbf{58}, 2561--2563 (1986).
+\bibitem{nel} M. P. Nelson, J. F. Aust, J. A. Dobrowolski, et al., \href{https://doi.org/10.1021/ac970791w}{``Multivariate optical computation for predictive spectroscopy,''} Anal. Chem. \textbf{70}, 73--82 (1998).
+\bibitem{myr} M. L. Myrick, O. Soyemi, J. Karunamuni, et al., \href{https://doi.org/10.1016/S0924-2031(01)00160-6}{``A single-element all-optical approach to chemometric prediction,''} Vib. Spectrosc. \textbf{28}, 73--81 (2002).
+\bibitem{tor} B. Torrado, A. Dvornikov, and E. Gratton, \href{https://doi.org/10.1364/BOE.422236}{``Method of transmission filters to measure emission spectra in strongly scattering media,''} Biomed. Opt. Express \textbf{12}, 3760--3774 (2021).
+\bibitem{wang} P. Wang, M. Kitano, K. Keomanee-Dizon, et al., \href{https://doi.org/10.1016/j.crmeth.2023.100441}{``A single-shot hyperspectral phasor camera for fast, multi-color fluorescence microscopy,''} Cell Rep. Methods \textbf{3}, 100441 (2023).
+\bibitem{one} E. L. O'Neill, \href{https://doi.org/10.1364/JOSA.46.000285}{``Transfer function for an annular aperture,''} J. Opt. Soc. Am. \textbf{46}, 285--288 (1956). See also \href{https://opg.optica.org/josa/abstract.cfm?uri=josa-46-12-1096_1}{erratum}, p. 1096.
+\bibitem{p1} Optics project, ``Two bandwidth thresholds for spectral moments in broadband annular imaging,'' companion manuscript, revision 4, Theorem 1, Appendix~A, Secs.~B.4--B.5 and Sec.~C.1 (unpublished).
+\bibitem{cave} F. Yasuma, T. Mitsunaga, D. Iso, and S. K. Nayar, \href{https://doi.org/10.1109/TIP.2010.2046811}{\textquotedblleft Generalized assorted pixel camera: postcapture control of resolution, dynamic range, and spectrum,\textquotedblright} IEEE Trans. Image Process. \textbf{19}, 2241--2253 (2010). \href{https://cave.cs.columbia.edu/repository/Multispectral}{Columbia CAVE multispectral image database}.
+\bibitem{tak} Y. Mishura and A. Schied, \href{https://doi.org/10.1016/j.jmaa.2018.12.047}{``On (signed) Takagi--Landsberg functions: $p$th variation, maximum, and modulus of continuity,''} J. Math. Anal. Appl. \textbf{473}, 258--272 (2019). See \href{https://arxiv.org/abs/1806.05702}{author version}, Theorem~2.5.
+\bibitem{don} D. L. Donoho, \href{https://doi.org/10.1214/aos/1176325367}{``Statistical estimation and optimal recovery,''} Ann. Stat. \textbf{22}, 238--270 (1994).
+\bibitem{pw} Y. Polyanskiy and Y. Wu, \href{https://doi.org/10.1214/25-AOS2498}{``Dualizing Le Cam's method for functional estimation I: general theory,''} Ann. Stat. \textbf{54}, 1--24 (2026). See also \href{https://arxiv.org/abs/1902.05616v2}{arXiv:1902.05616v2}, Theorem~1.
+\bibitem{tem} V. N. Temlyakov, \href{https://arxiv.org/abs/2201.00415v1}{``On universal sampling representation,''} arXiv:2201.00415v1 (2022), Sec.~2.
+\bibitem{lag} J. C. Lagarias, \href{https://arxiv.org/abs/1112.4205}{``The Takagi function and its properties,''} RIMS K\^oky\^uroku Bessatsu \textbf{B34}, 153--189 (2012), Sec.~6.
+\end{thebibliography}
+\end{document}

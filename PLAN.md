@@ -14,4 +14,4 @@
 
 [人审清单](research/reviews/general/editorial/foundations/AUTHOR_HUMAN_LED_REPRODUCIBILITY_SIGNOFF_CHECKLIST.md) · [文献](research/literature/AUTHOR_20261227_FINITE_SCALE_MIXING_AND_EARLY_PHOTOMETRY.md) · [研究总览](research/README.md)
 
-新普通文件按研究用途直接提交私有 main，阶段里程碑更新具体研究目录和 Git 提交。历史出处、旧版目录和恢复记录单独放在 docs/provenance；backups 为冻结的旧快照，不再新增内容。
+新普通文件按研究用途提交到公开仓库的 `main` 分支，阶段里程碑更新具体研究目录和 Git 提交。历史出处、旧版目录和恢复记录单独放在 docs/provenance；backups 为冻结的旧快照，不再新增内容。

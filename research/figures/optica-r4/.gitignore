@@ -1,0 +1,8 @@
+rebuilt/
+drafts/
+__pycache__/
+*.pyc
+*.aux
+*.log
+*.out
+*.xdv

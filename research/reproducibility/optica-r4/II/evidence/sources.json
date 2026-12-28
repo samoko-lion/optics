@@ -1,0 +1,105 @@
+{
+  "pairs.json": {
+    "source": "S3_pair.json",
+    "source_sha256": "db81629d4491167040ef7c8ad7f401bbe04070fa2ca92b684250ee63884eab26",
+    "file_sha256": "db81629d4491167040ef7c8ad7f401bbe04070fa2ca92b684250ee63884eab26"
+  },
+  "crosscheck.csv": {
+    "source": "S3_加密实空间.csv",
+    "source_sha256": "d43cb73fd8caa50b4e956b72e45831346a7b234a4b7d10f088a33568acf36a08",
+    "file_sha256": "d43cb73fd8caa50b4e956b72e45831346a7b234a4b7d10f088a33568acf36a08"
+  },
+  "field_check.json": {
+    "source": "S3_field.json",
+    "source_sha256": "216b59354ce263d917358de59357559100c8c17c55e7361d90895acce0564a64",
+    "file_sha256": "216b59354ce263d917358de59357559100c8c17c55e7361d90895acce0564a64"
+  },
+  "mismatch.csv": {
+    "source": "S3_失配.csv",
+    "source_sha256": "5be2effd78ab9bc77cd02211b8c02207ec8c561fc1a62bb1c8ec487c9e225e53",
+    "file_sha256": "5be2effd78ab9bc77cd02211b8c02207ec8c561fc1a62bb1c8ec487c9e225e53"
+  },
+  "counts.csv": {
+    "source": "S3_二点计数.csv",
+    "source_sha256": "7c52956d22a0b453bc454a87a399fdb5a54bdf1b8d04adb746f625399f4b2b9a",
+    "file_sha256": "7c52956d22a0b453bc454a87a399fdb5a54bdf1b8d04adb746f625399f4b2b9a"
+  },
+  "moments.csv": {
+    "source": "S3_正性和矩.csv",
+    "source_sha256": "8fa29737116f5043b2191d692575b9239830dd45c933ad9e8e2048e30dfe4cd7",
+    "file_sha256": "8fa29737116f5043b2191d692575b9239830dd45c933ad9e8e2048e30dfe4cd7"
+  },
+  "gap.csv": {
+    "source": "S3_缩小谱隙.csv",
+    "source_sha256": "b59a33b1865091cd15e46b727e3a811efe9833e998534f1a716c6c2fa172afbd",
+    "file_sha256": "b59a33b1865091cd15e46b727e3a811efe9833e998534f1a716c6c2fa172afbd"
+  },
+  "exterior.csv": {
+    "source": "S3_外部矩约束.csv",
+    "source_sha256": "b66638688a284343f7afcd57c06b9b45679e4ab3dc621254cbe397d761901186",
+    "file_sha256": "b66638688a284343f7afcd57c06b9b45679e4ab3dc621254cbe397d761901186"
+  },
+  "exterior_moments.csv": {
+    "source": "S3_外部矩检验.csv",
+    "source_sha256": "191f54cbcdabb5deeb818a3b7171d3479c1d46991f7881308eb9e4fe6284e734",
+    "file_sha256": "191f54cbcdabb5deeb818a3b7171d3479c1d46991f7881308eb9e4fe6284e734"
+  },
+  "predictions.csv": {
+    "source": "S3_入射协方差恢复.csv",
+    "source_sha256": "72b29fc01f8918a28e6c243899c00068f9c3356dedb786e05f949982b1125e4e",
+    "file_sha256": "72b29fc01f8918a28e6c243899c00068f9c3356dedb786e05f949982b1125e4e"
+  },
+  "frequency_convergence.csv": {
+    "source": "S3_入射恢复求积.csv",
+    "source_sha256": "049bd175b115a22bde4883f543d481577cf90c1626584cfe7f7bffb1cac22a5d",
+    "file_sha256": "049bd175b115a22bde4883f543d481577cf90c1626584cfe7f7bffb1cac22a5d"
+  },
+  "sample.csv": {
+    "source": "S3_全焦面直接计数.csv",
+    "source_sha256": "59b0f0c663a12ada5b2163229d3a44f9d866a3e4e694c111d1fa839314117854",
+    "file_sha256": "59b0f0c663a12ada5b2163229d3a44f9d866a3e4e694c111d1fa839314117854"
+  },
+  "full_plane.json": {
+    "source": "S3_fullplane.json",
+    "source_sha256": "9f5fc6f578081fd1febe30594decd4c1628af34bf7dc77197d8194623b86ecaf",
+    "file_sha256": "9f5fc6f578081fd1febe30594decd4c1628af34bf7dc77197d8194623b86ecaf"
+  },
+  "replicates.npz": {
+    "source": "S3_全焦面读出.npz",
+    "source_sha256": "a835c87b01fb4f7256d7a8ebfc9911b113bf217316e79dfcdd64afe21f2a1387",
+    "file_sha256": "a835c87b01fb4f7256d7a8ebfc9911b113bf217316e79dfcdd64afe21f2a1387"
+  },
+  "cutoff.csv": {
+    "source": "S3_截止求积.csv",
+    "source_sha256": "cea4ae1515a3d5d6da70de151ea2454389dfb1188e33b762c47dd5cd2f7a1018",
+    "file_sha256": "cea4ae1515a3d5d6da70de151ea2454389dfb1188e33b762c47dd5cd2f7a1018"
+  },
+  "source.npz": {
+    "source": {
+      "S3_源图": {
+        "prefix": "",
+        "keys": "x uniform throughput_delta templates galaxy",
+        "source_sha256": "9e415a7a947590a1735494bab338517fdb92ad68d0dfecf18cb33ba6b45cd4c9"
+      }
+    },
+    "file_sha256": "ea7d96d1df70f29171d8b5b8f76d037d9c5e3405a37a82a5856eb1438f399801"
+  },
+  "field.npz": {
+    "source": {
+      "S3_焦面": {
+        "prefix": "",
+        "keys": "axis plain plus minus signed_gap tag_delta noshift gain0.01 shift0.01",
+        "source_sha256": "f51037605b91522e0ddfb71be6e861304ce477fc3d40eb8b96ffaa61dc34d20f"
+      }
+    },
+    "file_sha256": "31661f7f94eefeba68941af28b00f1f48fa31553cd1824472a6140207b8130df"
+  },
+  "directional.csv": {
+    "source": "R3 新增，verification/propagate.py",
+    "file_sha256": "e9d2f01630e8ec0a238bcb246cb6c11f421c29351a8669cada6b638f433f6dca"
+  },
+  "directional.npz": {
+    "source": "R3 新增，verification/propagate.py",
+    "file_sha256": "859eecc5ebf606e0022936099bd44e2201709aaa6564dbb3bbb7e38a4d9c2c11"
+  }
+}

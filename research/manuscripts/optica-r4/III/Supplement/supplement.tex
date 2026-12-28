@@ -1,0 +1,1189 @@
+\documentclass[9pt]{osa-supplemental-document}
+\setboolean{shortarticle}{false}
+\setboolean{displaycopyright}{false}
+\setlength{\emergencystretch}{1.8em}
+\ifdefined\XeTeXversion
+\renewcommand{\sfdefault}{lmss}
+\renewcommand{\ttdefault}{lmtt}
+\renewcommand\Authfont{\normalfont\sffamily\bfseries}
+\fi
+\title{Minimum spectral label counts in broadband annular imaging\par\smallskip\large Supplemental document}
+\author{}
+\date{}
+\begin{abstract}
+We establish the lower bounds for analytic and piecewise constant routing and the exception at simultaneous optical contact. We then prove the identification and statistical results for a response that varies at all scales. The final part gives reproducible source pairs and the decision rule for the central-window experiment.
+\end{abstract}
+\usepackage{placeins}
+\begin{document}
+\hypersetup{pdftitle={Minimum spectral label counts in broadband annular imaging | Supplement 1},pdfsubject={Supporting proofs and calculations},pdfauthor={},linkcolor=black,citecolor=black}
+\maketitle
+
+
+\appendix
+\renewcommand{\thesection}{Appendix~\Alph{section}}
+\renewcommand{\thesubsection}{\Alph{section}.\arabic{subsection}}
+\renewcommand{\thesubsubsection}{\thesubsection.\arabic{subsubsection}}
+\renewcommand{\theHsection}{support.\Alph{section}}
+\renewcommand{\theHsubsection}{support.\Alph{section}.\arabic{subsection}}
+\renewcommand{\theHsubsubsection}{\theHsubsection.\arabic{subsubsection}}
+
+\section{Minimum label counts and the exceptional pupil}\phantomsection\label{sec-A}
+
+The lower bound in Theorem 1 requires a source pair that defeats both outputs of a proposed splitter. We specify what is used from the ordinary-image classification, then treat analytic responses, deterministic partitions and simultaneous contact.
+
+\noindent\textbf{Model and obstruction.}
+Let $s\in[L,S]\subset(0,\infty)$, $0<\rho<1$, $\ell=(1-\rho)/2$, $u=(1+\rho)/2$, $W=\log(S/L)$, $d=-\log\rho$, $b=\log(u/\ell)$ and $w_1=\max(d,b)$. Let $P,C$ denote the overlaps of disks of radii $(1,1)$ and $(1,\rho)$ at separation $2y$, divided by $\pi$. Put
+\[
+ H(y)=\frac{P(y)+\rho^2P(y/\rho)-2C(y)}{1-\rho^2},
+ \qquad V=\operatorname{span}\{1,s,s^3,\log s\}.
+\]
+We use a fixed unit for $s$. For an analytic port probability $h$ on the open band we prove failure of two-target recovery if $W>w_1$ or if $W=w_1$ and $d\ne b$. The proof also applies at $W=d=b$ if $h$ extends analytically across both endpoints. The desired counterexample may depend on the chosen $h$.
+
+Write $r=|k|$, $z=r^2$. We seek a real polynomial $F(s,z)=\sum_j f_j(s)z^j$ with bounded spectral coefficients such that
+\begin{equation}
+ \int H(rs)F(s,r^2)\,ds=\int h(s)H(rs)F(s,r^2)\,ds=0
+ \quad(r\ge0),
+ \label{A-two}
+\end{equation}
+where $f_0$ changes at least one of $s^3,\log s$ upon integration. The first equality alone defines an \emph{ordinary null polynomial}. For a smooth unit bump $\chi$ interior to the allowed spatial set, put
+\begin{equation}
+ v(s,x)=\sum_j f_j(s)(-\Delta_x)^j\chi(x).
+ \label{A-lift}
+\end{equation}
+Its Fourier transform in $x$ is $F(s,|k|^2)\widehat\chi(k)$. Its spectral marginal is $f_0$, with zero mass by Eq.~(\ref{A-two}) at $r=0$. The two equations give a zero total field and a zero tagged field, hence a zero residual field and equal miss probabilities. A product baseline $p_0$ uniform on the band and on an interior disk containing the bump gives probability densities $p_0\pm\epsilon v$ for $0<\epsilon<\operatorname*{ess\,inf}_{\operatorname{supp}v}p_0/\|v\|_\infty$. The gap for a scalar weight $f$ is $2\epsilon\int f f_0$. Density constructions need no convention for $h$ at isolated seams or endpoints.
+
+\noindent\textbf{Inputs from the companion classification.}
+We use Theorem~1 and Appendix~A of Ref.~\cite{p1}. The following list states the required versions, including the regularity at equality.
+\begin{enumerate}
+\item For any finite signed field difference, a zero ordinary field separates into a zero spatial marginal, a zero sum of the two clipped disk fields and a zero mixed field (Lemma~A.2 there). On separated log intervals use Sec.~A.7 there. We recall the relevant continuations in \hyperref[sec-A.3]{Secs.~A.3} and \hyperref[sec-A.4]{A.4} below.
+\item For $E=s\partial_s$ the polynomial differential operator $\mathcal L_z$ of Sec.~A.3 there has order four, annihilates the clipped $H(rs)$ weakly and satisfies
+\begin{equation}
+ \mathcal L_0=-3(\rho^{-2}-1)E^2(E-1)(E-3),\qquad \ker\mathcal L_0=V .
+ \label{A-L0}
+\end{equation}
+\item On a closed band of log width $d$ there is an ordinary null polynomial whose marginal annihilates $1,s,\log s$ and pairs nontrivially with $s^3$ (Sec.~A.4, Lemma~A.3 of Ref.~\cite{p1}). On a closed band of width $b$ another annihilates $1,s,s^3$ and pairs nontrivially with $\log s$ (Sec.~A.5, Lemma~A.4 of Ref.~\cite{p1}). For each prescribed finite $k$, both sets of coefficients can be chosen $C^k$ after zero extension with all traces through $k$ zero (Sec.~A.6, Lemma~A.5 of Ref.~\cite{p1}).
+\end{enumerate}
+For the analytic lower bound we need more than ordinary failure. The \emph{same} perturbation must satisfy both equations in Eq.~(\ref{A-two}). Let $V,hV$ denote the list of four displayed generators and their four products by $h$. A dependence has the form $hB=A$ with $A,B\in V$, $B$ nonzero as a function. A constant $h$ on the interior repeats the ordinary experiment for the witnesses above. Every other dependence either contains a logarithmic term or gives a ratio of power sums. In the former case \hyperref[sec-A.1]{Sec.~A.1} supplies an extra order of cancellation. The latter case is covered by \hyperref[sec-A.2]{Sec.~A.2}. These cases exhaust the possibilities.
+
+
+
+\subsection{Separating an analytic probability from the optical branches}\phantomsection\label{sec-A.1}
+
+Take a positive closed interval $I$ on which $h$ is analytic in a neighborhood. Derivatives in $s$ always hold $z$ fixed. Write $q=zs^2$ and $f_o=P(rs), f_i=P(rs/\rho), f_c=C(rs)$. The entries $f_j$ in this section denote primitives of the three branches, separate from the coefficients of Eq.~(\ref{A-lift}).
+
+\noindent\textbf{Separation identity.}
+For $f=1,f_o,f_i,f_c$ there is a common finite-order operator $Q_z$, polynomial in $z$ with smooth coefficients in $s$, and a polynomial $R$ independent of $s$, such that
+\begin{equation}
+ Q_z f=0,\qquad Q_z(hf)=z^\delta R(z)f,\qquad Q_0 V=0,\quad R(0)=1 .
+ \label{A-sep}
+\end{equation}
+Take $\delta=0$ for eight independent generators. Take $\delta=1$ for a nonconstant ratio $hB=A$ containing a logarithm. In this second case the analytic numerator and denominator have removable common zeros wherever the ratio is bounded. This gives an analytic extension on a neighborhood of the closed band, using the interior limits at the two endpoints. The given endpoint values need not be these limits for a density construction.
+
+\subsubsection{Rank at zero frequency}\phantomsection\label{sec-A.1.1}
+
+\noindent\textbf{Normalized rows.}
+On each active primitive use $g_j=Ef_j$. Work separately with its analytic continuation. There need not be a frequency where all three branches are simultaneously active. Take the eight columns $1,h,(f_j,hf_j)_{j=o,i,c}$ and all rows $E^n$, $n\ge0$. Set
+\begin{align}
+ a_n&=E^n1,\quad c_n=E^n h,\quad p_{jn}=(E^n f_j-f_j a_n)/g_j,\nonumber\\
+ t_{jn}&=\{E^n(hf_j)-hE^n f_j-f_j c_n+hf_j a_n\}/g_j .
+ \label{A-norm}
+\end{align}
+These are column operations performed \emph{after} differentiation. The rows $v_n=(a_n,c_n,(p_{jn},t_{jn})_j)$ start at $(1,h,0,\ldots,0)$ and obey
+\begin{align}
+ p_{j,n+1}&=(E+\lambda_j)p_{jn}+a_n,\nonumber\\
+ t_{j,n+1}&=(E+\lambda_j)t_{jn}+(Eh)p_{jn}+c_n-ha_n,\qquad
+ \lambda_j=Eg_j/g_j .
+ \label{A-rows}
+\end{align}
+The logarithmic derivatives are $\lambda_j=1-q/(R_j^2-q)$ for $R_o=1,R_i=\rho$, and $\lambda_c=-q/(u^2-q)+q/(q-\ell^2)$. Thus the normalized rows are rational in $z$. A row combination giving $z^\delta R e_h$, $e_h=(0,1,0,\ldots,0)$, gives the first two identities of Eq.~(\ref{A-sep}) on active pieces by Eq.~(\ref{A-norm}).
+
+\noindent\textbf{Separating the disk columns at zero.}
+Only for the minor calculation replace the inner pair by the inner minus outer pair divided by $q$. This is regular at zero. Indeed Eq.~(\ref{A-rows}) gives identical inner and outer pairs there at every order. The change fixes $e_h$. To evaluate any eight-row determinant compare with the original primitive columns replaced by
+\begin{align}
+ U_1&=(f_o-1)/(-4r/\pi)=s-zs^3/6+O(z^2),\nonumber\\
+ U_3&=\frac{\rho(f_i-1)-(f_o-1)}{[2/(3\pi)](\rho^{-2}-1)r^3}
+  =s^3+\tfrac3{20}(1+\rho^{-2})zs^5+O(z^2),\nonumber\\
+ U_L&=(f_c-c_\ell\log r-c_0)/c_\ell
+  =\log s-\tfrac14(u^{-2}+\ell^{-2})zs^2+O(z^2),
+ \label{A-U}
+\end{align}
+and their $h$ multiples. In the mixed expansion use a continuation of the partial-overlap derivative to $0<rs<\ell$, where $c_\ell\ne0$ is the coefficient of the logarithm and $c_0$ is constant. Equivalently normalize the half-difference of its two continuations. The constant columns permit all subtractions in Eq.~(\ref{A-U}).
+
+The normalization in Eq.~(\ref{A-norm}) and the disk difference divide each original determinant by $q^2g_o^2g_i^2g_c^2$. Here $q^2$ has order four in $r$, each disk square has order two, and $g_c$ has a nonzero continued limit. Equation~(\ref{A-U}) divides it by a nonzero constant times $r^8$. The two determinants differ by a factor regular and nonzero at $z=0$. If the eight generators are independent, at each $s_0\in I$ their full derivative matrix has rank eight. A constant dependence among all derivatives at a point would give a zero analytic germ and hence a global relation on the connected interval. The finite set of selected derivative orders may depend on $s_0$. A single consecutive Wronskian need not work at every point \cite{bost}.
+
+\noindent\textbf{One logarithmic relation.}
+Form $A_z,B_z$ by replacing $s,s^3,\log s$ by $U_1,U_3,U_L$ in $A,B$. Multiplication of the limiting columns by $B$ preserves independence as germs even if $B(s_0)=0$. It gives the span $BV+AV$. For this rank calculation only, an invertible constant change of the pair $(A,B)$ puts the logarithm in $A$ alone. This keeps the span and multiplies $A\dot B-B\dot A$ by a nonzero constant. A dot denotes $\partial_z$ at zero. We now have $A=P+\lambda\log s$ with $\lambda\ne0$ and $B$ in $\mathcal U=\operatorname{span}\{1,s,s^3\}$.
+
+In $BX+AY=0$ with $X,Y\in V$, the coefficient of $(\log s)^2$ forces $Y\in\mathcal U$, and the logarithmic coefficient then makes $Y$ proportional to $B$. This leaves precisely one relation. The coefficient comparison is legitimate since powers of $s$ times distinct powers of $\log s$ become independent exponential polynomials in $\log s$. The first correction for $hB_z-A_z$, after multiplication by the original denominator, is
+\begin{equation}
+ A\dot B-B\dot A .
+ \label{A-corr}
+\end{equation}
+If $B$ contains $s^3$, Eq.~(\ref{A-corr}) has a nonzero $s^5\log s$ term absent from $BV+AV$. Otherwise $\dot B$ is proportional to $s^3$. Subtracting $A\dot B$ and the $Bs^3$ contribution leaves $B$ times a combination of $s^5$ and $s^2$ with nonzero $s^2$ coefficient. Any polynomial element of $BV+AV$ belongs to $B\mathcal U$. Indeed the same logarithmic comparison forces $Y$ to be a constant multiple of $B$ and the logarithmic terms cancel. Thus the correction lies outside the span in both cases.
+
+In the original columns replace one column appearing with nonzero coefficient in the relation by $hB_z-A_z$, then divide that column by $z$. The limiting germs are independent. At every $s_0$ some minor of the disk-difference rows therefore has order exactly one in $z$. Both cases give a local minor of order $\delta$.
+
+\subsubsection{Removing denominators that move with color}\phantomsection\label{sec-A.1.2}
+
+\noindent\textbf{The problem.}
+A nonzero minor only supplies a multiplier depending on $s,z$. To insert a known ordinary null polynomial into Eq.~(\ref{A-two}) we must produce a multiplier independent of $s$. Dividing by an arbitrary minor could introduce poles in $z$ and destroy the polynomial spatial lift.
+
+\noindent\textbf{Returning to the original normalized rows.}
+Let $\mathbb F$ be the fraction field of the ring of real analytic functions on a connected neighborhood of $I$. Inside $\mathbb F(z)^8$ take the $\mathbb F[z]$-module $\mathcal M$ spanned by the $v_n$ of Eq.~(\ref{A-norm}) \emph{before} the inner minus outer operation. For convenience treat coordinate lists as columns. Equation~(\ref{A-rows}) has the form $v_{n+1}=\nabla v_n$ with $\nabla=E+\Gamma$. Since $E$ differentiates coefficients holding $z$ fixed, $\nabla$ preserves $\mathcal M$ by the product rule. Only diagonal entries of $\Gamma$ have poles in $z$. They come from the functions $\lambda_j$.
+
+For the distinct radii $\beta\in\{1,\rho,\ell,u\}$ define
+\begin{equation}
+ T_\beta=z-\beta^2/s^2,\qquad ET_\beta=2\beta^2/s^2,\qquad
+ H_0=\prod_{\beta\ {\rm distinct}}T_\beta .
+ \label{A-poles}
+\end{equation}
+At $T=T_\beta$ each diagonal entry has principal part $\delta_i(ET)/T$ with $\delta_i\in\{0,1/2\}$. Indeed $-q/(\beta^2-q)=1+(ET)/(2T)$ and $q/(q-\beta^2)$ has the same expression. Even when $\rho=\ell$, the two singularities belong to different branch coordinates. The off-diagonal entries use only $h,Eh$ and constants. Hence $H_0\Gamma$ is polynomial in $z$.
+
+\noindent\textbf{A common polynomial over the fraction field.}
+For the eight coordinate vectors $e_i$ consider the ideal
+\[
+ \mathfrak a=\{P\in\mathbb F[z]: P e_i\in\mathcal M\ \text{for every }i\}.
+\]
+It is nonzero by the rational rank proved in \hyperref[sec-A.1.1]{Sec.~A.1.1} and clearing denominators in a finite inverse matrix. Take its monic generator $P$. For each $i$ the vector $H_0\nabla(Pe_i)$ belongs to $\mathcal M$. Subtract the polynomial combination $H_0\Gamma(Pe_i)$ of the $P e_j$. This puts $(H_0 EP)e_i$ in the module for every $i$, proving $P\mid H_0 EP$.
+
+If a monic irreducible factor $\pi_0$ of $P$ does not divide $H_0$, write $P=\pi_0^m U$ with $\pi_0\nmid U$. Reduction after canceling $\pi_0^{m-1}$ shows $\pi_0\mid E\pi_0$. Monicity forces $\deg_z E\pi_0<\deg_z\pi_0$ unless $E\pi_0=0$. Thus the coefficients are real constants, as a meromorphic real germ on this connected interval with zero derivative is constant.
+
+Suppose $T=T_\beta$ divides $P$ to order $m\ge1$, and put $P=T^mU$. For each $i$ apply $(H_0/T)\nabla$ to $Pe_i$ and remove the off-diagonal multiples of $Pe_j$. The remaining vector is $B_i e_i$, with
+\begin{align}
+ B_i&=(H_0/T)(EP+\Gamma_{ii}P)\in\mathbb F[z],\nonumber\\
+ B_i&\equiv (H_0/T)\,T^{m-1} U(ET)(m+\delta_i)\pmod {T^m}.
+ \label{A-res}
+\end{align}
+Every factor other than $T^{m-1}$ is a unit at $T$, in particular $m+\delta_i>0$. Therefore $\gcd(B_i,P)$ divides $P/T$. B\'ezout's identity with $P e_i$ gives $(P/T)e_i\in\mathcal M$. The argument works for every coordinate, contradicting minimality of $P$. It follows that $P\in\mathbb R[z]$.
+
+\noindent\textbf{Removing poles in the spectral coordinate.}
+The finite representations of $P e_i$ may still have coefficients with poles at $s_0\in I$. Use a common order $k$ so that $x^k P e_i$, $x=s-s_0$, have local representations with coefficients analytic in $s$ and polynomial in $z$. We show simultaneously for all coordinates that the same holds for
+\[
+ W_j e_i,\qquad W_j=x^{k-j}H_0^jP,\qquad 0\le j\le k .
+\]
+Inductively apply $H_0\nabla$. For $j<k$ the result is
+\begin{equation}
+ H_0\nabla(W_j e_i)
+ =(k-j)s W_{j+1} e_i+j(EH_0) W_j e_i+
+ H_0\Gamma W_j e_i .
+ \label{A-clear}
+\end{equation}
+The last two terms are local polynomial combinations of all current coordinates. Subtract them. The factor $(k-j)s$ is locally invertible because $s_0>0$. This proves the next step, using the product rule also on the coefficients of the row representations.
+
+The difference $H_0(s_0,z)-H_0(s,z)$ is divisible by $x$ with analytic polynomial quotient. The binomial formula expresses $H_0(s_0,z)^k P e_i$ in terms of the layers just found. These new multipliers have constant coefficients in $s$. On a finite cover of $I$, take the product of all frozen factors and multiply by $P$ once. Multiply the local representations by the missing factors and patch with a smooth partition of unity. This gives one polynomial $P_*(z)$ with smooth representations of all $P_* e_i$. Patching is by left multiplication of the differential coefficients, with no differentiation of the partition.
+
+\noindent\textbf{Restoring the correct order at zero.}
+At each $s_0$ the minor of \hyperref[sec-A.1.1]{Sec.~A.1.1} gives a representation of $z^\delta D(s,z)e_h$ with $D(s,0)\ne0$ locally. To see this, use the adjugate on the rows with the disk difference and then undo that change on the right. It fixes $e_h$. The entries of the changed rows are rational and regular at $z=0$, so their cleared denominators are units there. Write $P_*=z^mR_0$ with $R_0(0)\ne0$. If $m>\delta$, take the Taylor polynomial of $1/D$ through degree $m-\delta-1$, called $J$. Then $JD=1+z^{m-\delta}B_*$ with $B_*$ polynomial. In the local module,
+\[
+ R_0J(z^\delta D e_h)-B_*P_*e_h=z^\delta R_0 e_h .
+\]
+If $m\le\delta$ multiply the existing representation by $z^{\delta-m}$. Patch once more and divide by $R_0(0)$. The resulting finite row combination $\sum_n c_n(s,z)v_n$ gives $z^\delta R(z)e_h$ with $R(0)=1$. Set $Q_z=\sum_n c_n(s,z)E^n$ with coefficients to the left.
+
+\noindent\textbf{The clipped transfer.}
+On active branches Eq.~(\ref{A-norm}) proves Eq.~(\ref{A-sep}). On constant pieces its first two columns suffice. The algebraic identities also hold on analytic continuations of the active primitives. At zero the three limits in Eq.~(\ref{A-U}), together with the constant, imply $Q_0V=0$.
+
+It remains to exclude distributions at physical edges. Locally each clipped primitive is a constant plus $x_+^{3/2}$ times a smooth function in an inward coordinate $x$. The constant part already satisfies the identity. If the residual of the other part is supported at zero, expand it as a finite sum of derivatives $\partial_x^j[x_+^{3/2}b_j(x)]$ by product rules. Integrate from the zero side $m>\max j$ times. Each term becomes $x_+^{3/2+m-j}$ times a smooth function, by substitution in the integration formula. A distribution supported at a point of order at most $\max j$ would instead give a polynomial on $x>0$ of degree at most $m-1$, extended by zero to $x<0$. Factoring the smallest half-integer power from the first expression shows these can agree only for the zero polynomial. If the smooth factor is flat, the polynomial would also be flat. Differentiation back gives zero residual. Apply this reasoning to each primitive separately, including coincident edges. This proves the weak identities needed for adjoints.
+
+\subsubsection{Converting separation into a positive pair}\phantomsection\label{sec-A.1.3}
+
+\noindent\textbf{Order and sign of the ordinary witnesses.}
+Let $q_*$ be the finite differential order of the patched $Q_z$. Choose the contact witnesses only now, requiring their zero extensions to have at least $q_*+4$ continuous derivatives. For the cubic example one prescribes four endpoint jets of a potential for $\mathcal L_z^*$. Additional zero traces for the resulting density are solved successively with leading coefficient $-3(\rho^{-2}-1)s^4$ at $z=0$. Clearing denominators by a common polynomial normalized to one there preserves the pairing. Hermite interpolation then fixes the potential.
+
+For the logarithm, let $h_*$ denote the integer vanishing exponent of the companion construction, independent of the label $h$. With $\theta=\rho^2$, $\alpha=\ell^2$, $\beta=u^2$, Sec.~A.5 of Ref.~\cite{p1} gives
+\begin{equation}
+ -F'_0(0)=-3\theta(-\alpha\beta)^{h_*}S_1(0),\qquad S_1(0)>0 ,
+ \label{A-sign}
+\end{equation}
+where $F_0$ is the Mellin transform of the zeroth coefficient in the convention of \hyperref[sec-A.2]{Sec.~A.2}. The sign is $(-1)^{h_*+1}$. Increasing $h_*$ preserves nonvanishing. Use an odd $h_*\ge q_*+11$ for a positive sign, or interchange the two laws. The residual inward power is at least $h_*-13/2$ after all derivatives in that construction. These choices give any specified finite order of vanishing. We never assume infinite flatness of a single contact witness.
+
+\noindent\textbf{Independent case.}
+If $W>w_1$, or $W=w_1$ with unequal thresholds, a contact interval of the smaller width lies strictly inside the full band. Independence persists on it by analytic continuation. At simultaneous contact with endpoint analyticity take the whole band. Use the corresponding ordinary null polynomial $F$. Denote the $ds$ adjoint by a star, so $E^*=-E-1$. Define
+\begin{equation}
+ \widetilde F=R F-Q_z^*(h F) .
+ \label{A-ind}
+\end{equation}
+In the ordinary pairing the adjoint term vanishes by $Q_z H=0$. In the tagged pairing it equals $R\int hHF$ because $\delta=0$, exactly canceling the first term. At $z=0$ the pairing with every $f\in V$ equals the old one because $R(0)=1$ and $Q_0 f=0$. Thus one target changes.
+
+\noindent\textbf{Logarithmic relation.}
+Here both ordinary contacts fit, possibly with equality. At least one $f\in\{s^3,\log s\}$ lies outside $\operatorname{span}\{1,s,h,sh\}$. Otherwise that span equals $V$, and $h,sh\in V$ force $h$ constant by comparison of $s^2,s^4,s\log s$ terms. Choose a real $g\in C_c^\infty(L,S)$ annihilating the four listed functions and pairing nontrivially with $f$. If this were impossible, the linear functional defined by $f$ on tests would factor through their four integrals, giving the excluded relation as distributions. In particular both $g$ and $hg$ annihilate $1,s$.
+
+We explain why each such smooth marginal $g_0$ can be attained by an ordinary null polynomial on this band. Linearly combine the two contact witnesses to match its pairings with $s^3,\log s$ independently. Subtract their marginal from $g_0$ to get $k$ annihilating $V$. Solve $\mathcal L_0^* b_*=k$ with zero jets through order three at the left end. The equation is regular by Eq.~(\ref{A-L0}). Integration against the four fundamental solutions in $V$ makes the four boundary pairings at the right end zero. The Green matrix is triangular up to reversal with nonzero diagonal, and the solution jet matrix is invertible by uniqueness of the initial-value problem. Thus all four right jets also vanish. The equation recursively supplies further zero traces from those of $k$. Add $\mathcal L_z^* b_*$ to the chosen ordinary witness combination. Its marginal is now exactly $g_0$. This argument includes internal endpoints of smaller contact intervals because the input zero extensions were chosen sufficiently regular.
+
+Let $F,T$ have the resulting constant coefficients $g,hg$, respectively. Their equality $T(s,0)=h(s)F(s,0)$ holds pointwise with the chosen representative. Hence
+\begin{equation}
+ J=(T-hF)/z,\qquad \widetilde F=R F+Q_z^*J
+ \label{A-dep}
+\end{equation}
+are polynomials. Matching four integrals alone would not justify the division. The ordinary pairing of $\widetilde F$ vanishes by Eq.~(\ref{A-sep}). The tagged pairing is
+\[
+ R\int H(hF+zJ)\,ds=R\int HT\,ds=0
+\]
+because $\delta=1$. The $f$ pairing at zero remains $\int fg\ne0$.
+
+All adjoints in this section can be paired after zero extension, using smooth compact approximation through the finite order of the operator. Indeed all multiplying tests have the needed zero traces, and each weak pairing with a bounded primitive is continuous in the finitely many derivatives used. The resulting coefficients are bounded functions. Apply Eq.~(\ref{A-lift}) and choose the positive amplitude only after these operations. This proves both cases of \hyperref[sec-A.1]{Sec.~A.1}.
+
+\subsection{Ratios of finite sums of powers}\phantomsection\label{sec-A.2}
+
+Consider $hB=A$ with nonconstant $h$ and $A,B\in\operatorname{span}\{1,s,s^3\}$. Multiply both sides by the reciprocal of one power appearing in $B$ so the shifted denominator has constant coefficient $B_0\ne0$. Reuse $A,B$ for these shifted sums. Write $\mathcal B$ for the distinct powers appearing in the two sums, including zero, and $k_*=|\mathcal B|-1$. Here $k_*\le2$ and the shifts are integers between $-3$ and $3$. We construct a polynomial density whose optical response vanishes under multiplication by every $s^c$, $c\in\mathcal B$. After multiplication by $B$ it will have a nonzero log pairing. The construction works as soon as $W\ge b$, including equality.
+
+\noindent\textbf{Which Mellin equations are required?}
+For a physical pupil function $G$ and coefficient densities $f_j$ write
+\[
+ G^*(p)=\int_0^\infty y^{p-1}G(y)\,dy,\qquad
+ F_j(p)=\int_L^S s^{-p-2j} f_j(s)\,ds .
+\]
+Take the transform of the response weighted by $s^c$ at the argument $p+c$. Its vanishing is equivalent to
+\begin{equation}
+ \sum_j H^*(p+c+2j) F_j(p)=0,\qquad c\in\mathcal B .
+ \label{A-weight}
+\end{equation}
+The shift of the transform argument removes $c$ from the coefficient transforms. Work first on a right half-plane where all shifted arguments have positive real part. Absolute integrability follows from $L>0$, the upper cutoff and the finite number of terms. Conversely Fourier uniqueness on a vertical line in $\log r$ and continuity give zero at every $r$, including zero.
+
+Put $\theta=\rho^2$, $\alpha=\ell^2$, $\beta=u^2$ and $Q(v)=(v-\alpha)(\beta-v)$. This $Q$ denotes a polynomial, distinct from the operator in \hyperref[sec-A.1]{Sec.~A.1}. Integration of the clipped derivatives gives
+\begin{align}
+ P^*(p)&=\frac{2}{\pi p}{\rm B}((p+1)/2,3/2),&
+ P^*(p+2m)&=P^*(p)\frac{p\,r_m(p)}{p+2m},\nonumber\\
+ r_m(p)&=\prod_{i=0}^{m-1}\frac{p+2i+1}{p+2i+4},&
+ D(p)&=p C^*(p)=\frac2\pi\int_\alpha^\beta v^{p/2-1}\sqrt Q\,dv .
+ \label{A-mellin}
+\end{align}
+Here $D$ extends to an entire function as $\alpha>0$. The derivative of $v^{p/2}Q^{3/2}$ integrates to zero on $[\alpha,\beta]$. Expanding $pQ+3vQ'$ gives
+\begin{equation}
+ (p+6)D(p+4)=(p+3)(\alpha+\beta)D(p+2)-p\alpha\beta D(p).
+ \label{A-rec}
+\end{equation}
+The second disk has Mellin multiplier $\rho^{p+c+2j+2}$ relative to the first. We cancel the disk and mixed terms separately.
+
+\noindent\textbf{Finite rows and integer offsets.}
+Choose $J_0\ge1$ with $2J_0+c>0$ for all $c\in\mathcal B$ (here $J_0=2$ suffices). Retain offsets $m=0$ or $m\ge J_0$. Define
+\[
+ W_m(p)=\prod_{c\in\mathcal B}(p+c+2m),\qquad
+ L_c(p,m)=W_m(p)/(p+c+2m).
+\]
+For $c\ne0$ let $x=p+c+2J_0$ and use rational functions
+\begin{align}
+ R_m^c&=P^*(p+c+2m)/P^*(x),\nonumber\\
+ D(p+c+2m)&=A_m^c D(x)+B_m^c D(x+2)
+ \label{A-coeff}
+\end{align}
+obtained from Eq.~(\ref{A-mellin}) and forward or backward recurrence in Eq.~(\ref{A-rec}). In a column of offset $m$ take the following $n_*=2+4k_*$ rows, suppressing $p,m$ on $L_c$,
+\begin{equation}
+ L_0 r_m,\quad \theta^m L_0 r_m,\qquad
+ \left(W_mR_m^c,\ \theta^m W_mR_m^c,\ L_c A_m^c,\ L_c B_m^c\right)_{c\ne0}.
+ \label{A-base}
+\end{equation}
+The additional row is $L_0(p,m)D(p+2m)$. It represents the uncanceled zero-power mixed term. The first $n_*$ entries are rational and the added entry entire. All are regular at $p=0$. For high offsets the reference arguments are positive. For the backward disk ratio at $m=0$, the possible denominator factors are $p+c$ and the distinct $p+c+2i+1$ for $0\le i<J_0$. For the backward mixed recurrence they are the distinct $p+c+2i$ for $0\le i<J_0$. Each possible pole at zero is simple within the individual ratio or recurrence coefficient. It is canceled by the factor $p$ in $W_0$ or in $L_c(p,0)$ for $c\ne0$. The $c=0$ rows were normalized separately. We use continued identities here, without integrating the original pupil at a divergent argument.
+
+\subsubsection{Rank of the offset rows}\phantomsection\label{sec-A.2.1}
+
+A second sequence obeying Eq.~(\ref{A-rec}) at positive arguments is $\widetilde D(p)=p\widetilde C^*(p)$, where
+\[
+ \widetilde C(y)=\int_y^\ell
+ \frac4{\pi t}\sqrt{(u^2-t^2)(\ell^2-t^2)}\,dt
+ \quad(0<y<\ell),\qquad \widetilde C(y)=0\quad(y\ge\ell).
+\]
+Indeed its moment formula uses $\sqrt{-Q}$ on $[0,\alpha]$. Integrate the derivative of $v^{p/2}(-Q)^{3/2}$ on that interval. For real $p>0$ the ratio $\widetilde D(p+2)/\widetilde D(p)$ is a strict weighted average of $v$ below $\alpha$, whereas $D(p+2)/D(p)$ is strictly above $\alpha$. Thus the two initial-value vectors at $x,x+2$ are linearly independent for $p=0$ and $c\ne0$.
+
+In the high-offset columns divide by $W_m(0)\ne0$. The first two rows become moments of $P(y)$ and $P(y/\rho)$ of argument $2m$, since $r_m(0)/(2m)=P^*(2m)$. The additional row becomes $C^*(2m)$. For $c\ne0$, invertible row changes using Eq.~(\ref{A-coeff}) and the second sequence just found produce moments of $y^c P(y), y^cP(y/\rho), y^c C(y), y^c\widetilde C(y)$. The inner disk normalizations differ only by nonzero constants. In total the augmented rows reduce to the moment sequences of the following functions,
+\begin{equation}
+ \{y^c P(y),y^c P(y/\rho),y^c C(y):c\in\mathcal B\}
+ \ \cup\ \{y^c\widetilde C(y):c\in\mathcal B\setminus\{0\}\}.
+ \label{A-rankfamily}
+\end{equation}
+
+If a linear combination $G$ had zero moments at all $2m$ for $m\ge J_0$, the signed measure $y^{2J_0-1}G(y)\,dy$ on $[0,1]$ would annihilate the polynomials in $y^2$. It is finite, including any logarithmic singularity at zero. Polynomial density and injectivity of $y\mapsto y^2$ give $G=0$ almost everywhere, hence throughout each open piece by continuity.
+
+On $(u,1)$ only the outer disk can remain. Its finite power sum is zero there, hence identically. On $(\max(\ell,\rho),u)$ the same argument removes $C$. If $\rho\ne\ell$, distinct upper cutoffs separate the final two functions. When $\rho=\ell$ their ratio $\widetilde C(y)/P(y/\rho)$ has logarithmic growth at zero. A ratio of nonzero finite power sums has leading behavior equal to a nonzero constant times a real power. Thus the two sums also vanish separately in this case. This proves full augmented rank $n_*+1$ on the high offsets, and rank $n_*$ for the base rows. Existence of a finite invertible submatrix follows since the row dimension is finite.
+
+\subsubsection{Preserving the exact support width}\phantomsection\label{sec-A.2.2}
+
+\noindent\textbf{Choosing two column sets.}
+Let $K_0$ consist of zero and $n_*$ high offsets of full base rank at $p=0$. Let $K_1$ consist of $n_*+1$ high offsets of full augmented rank there. Each set contains $n_*+1$ columns. For each of the first $n_*$ rows clear its rational denominators across both finite sets by a common row factor nonzero at zero. The signed maximal minors $A_m^K(p)$ are now polynomials. Their column vector annihilates the original base rows as rational identities. The cofactor at offset zero in $K_0$ is nonzero at zero. The contraction of the $K_1$ vector with the extra row is nonzero there by the augmented determinant.
+
+For each column set $K$ and any polynomial input $B_*(v)$ define $a_j^K$ and $S_K$ by
+\begin{align}
+ \sum_j a_j^K(p)v^j&=\sum_{m\in K}v^m A_m^K(p+2D_v)B_*(v),\qquad D_v=v\partial_v,\nonumber\\
+ S_K(p)&=\sum_j L_0(p,j)a_j^K(p)D(p+2j).
+ \label{A-columns}
+\end{align}
+On a monomial $v^t$ the new offset is $j=m+t$ and the argument is $p'=p+2t$. Then $W_{m+t}(p)=W_m(p')$ and $L_c(p,m+t)=L_c(p',m)$. To check the cancellation, insert the column $W_j a_j^K$ into Eq.~(\ref{A-weight}). For $c=0$ the outer disk factor is $P^*(p')p'$ times the first row in Eq.~(\ref{A-base}) at $p'$, and the inner disk acquires the common factor $\rho^{p'+2}$ and the row factor $\theta^m$. For $c\ne0$, the two disk factors use the common $P^*(p'+c+2J_0)$ and the two mixed factors use the common $D(x'),D(x'+2)$, $x'=p'+c+2J_0$. These are precisely the other rows at $p'$. Thus by linearity the only uncanceled term is the zero-power mixed contraction $S_K$, up to its optical prefactor.
+
+\noindent\textbf{Choosing inputs that vanish at both edges.}
+Let
+\begin{equation}
+ M=k_*+\max_{K,m}\deg A_m^K,\qquad N=3M+2+k_* .
+ \label{A-degree}
+\end{equation}
+Ignore any identically zero minor in the maximum. The contraction can be written in grouped form
+\begin{align}
+ S_K(p)&=\frac2\pi\int_\alpha^\beta v^{p/2-1}\sqrt Q\,[\mathcal T_{K,p}B_*](v)\,dv,\nonumber\\
+ \mathcal T_{K,p}B_*&=
+ \prod_{c\ne0}(p+c+2D_v)
+ \left[\sum_{m\in K}v^m A_m^K(p+2D_v)B_*(v)\right].
+ \label{A-group}
+\end{align}
+Here and below products over $c\ne0$ use $\mathcal B$. The outer product differentiates the factors $v^m$ as well. Both the order in $v$ and degree in $p$ are at most $M$.
+
+At $p=0$, transpose $\mathcal T_{K_1,0}$ onto the zero extension of $2\sqrt Q/(\pi v)$ from $[\alpha,\beta]$, calling the distribution $\Lambda$. Testing against the constant polynomial one gives the nonzero augmented determinant contraction. Thus $\Lambda\ne0$. It cannot be supported only at the endpoints. Near either endpoint its terms are derivatives of inward powers $x_+^{1/2}$ times analytic factors. Taking $M+1$ causal primitives gives $x_+^{3/2}$ times an analytic factor. If the original expression were supported at that endpoint, the primitives would be polynomial in the inward variable, hence zero by the half-integer power. This is the same local argument as in \hyperref[sec-A.1.2]{Sec.~A.1.2}.
+
+Multiplication by $Q^N$ now gives a nonzero integrable density. Indeed, integrating derivatives against $Q^N$ times a smooth test kills all boundary terms and leaves powers at least $N-M+1/2$. The interior is unchanged up to a strictly positive factor. Polynomial density gives a real polynomial $P_1$ with $\langle\Lambda,Q^NP_1\rangle\ne0$. Use input $Q^NP_1$ on $K_1$ and $Q^N$ on $K_0$. Write $a_{\nu,j},S_\nu$ for the resulting objects, $\nu=0,1$. We have
+\[
+ S_1(0)\ne0,\qquad a_{1,0}\equiv0,\qquad
+ a_{0,0}(0)=A_0^{K_0}(0)(-\alpha\beta)^N\ne0 .
+\]
+
+\noindent\textbf{Canceling the last row without losing the logarithm.}
+Choose
+\begin{equation}
+ F_j(p)=W_j(p)\big[a_{0,j}(p)S_1(p)-a_{1,j}(p)S_0(p)\big]
+              \prod_{c\ne0}\left(\frac{p+c}{c}\right).
+ \label{A-finalF}
+\end{equation}
+The remaining mixed row is proportional to $S_0S_1-S_1S_0=0$. The last product is common to all $j$. At $j=0$, $W_0$ has a simple zero at zero. The bracket is nonzero there. Hence $F_0(0)=0$, $F'_0(0)\ne0$. At every $-c$, $c\ne0$, $W_0$ and the last product supply two zeros, giving $F_0(-c)=F'_0(-c)=0$.
+
+\noindent\textbf{Transform support and regularity.}
+In Eq.~(\ref{A-group}) put $w=-\tfrac12\log v$. Then $S_K$ is the bilateral Laplace transform on $J=[-\log u,-\log\ell]$ of the grouped integrand
+\[
+ \frac4\pi\sqrt{Q(e^{-2w})}\,[\mathcal T_{K,p}B_*](e^{-2w})
+\]
+with each power $p^j$ interpreted as a $j$th derivative in $w$. Before interpreting those powers, each coefficient vanishes at the endpoints with inward power at least $N-M+1/2$, since $Q$ has simple endpoint zeros and at most $M$ differentiations have hit the input. Estimating separate monomials before grouping would lose this vanishing.
+
+The polynomial degree in $p$ inside $S_K$ is at most $M$. The outside factor $W_j a_{\nu,j}$ costs at most $(k_*+1)+(M-k_*)=M+1$ derivatives. The final product costs $k_*$ more. Therefore the remaining inward exponent after zero extension is at least
+\begin{equation}
+ N-M+\tfrac12-M-(M+1)-k_*=\tfrac32 .
+ \label{A-power}
+\end{equation}
+All inverse transforms are $C^1$ densities. There is no endpoint delta. Each summand of Eq.~(\ref{A-finalF}) contains \emph{one} compact transform times polynomials. The product $S_0S_1$ appears only when checking cancellation. No convolution of two compact interval densities is used to manufacture a coefficient.
+
+The length of $J$ is $b$. Translate all inverse densities by the same amount so they lie in $[\log L,\log S]$, possible at equality. This multiplies every $F_j$ by a common exponential in $p$ and preserves the zeros, as well as $F'_0(0)$ because $F_0(0)=0$. For these translated densities $g_j$ set $f_j(s)=s^{2j-1}g_j(\log s)$. Direct substitution gives the prescribed transforms. Equation~(\ref{A-weight}) proves the required zero response for each indicated power.
+
+Finally multiply the entire radial polynomial by $B(s)$. Its ordinary response vanishes by the powers in $B$ and its tagged response by $hB=A$. Its log pairing is $-\sum_c B_c F'_0(-c)=-B_0 F'_0(0)\ne0$. Its mass is zero so $\log(s/L)$ gives the same pairing. We have never divided a source by $B$. Equation~(\ref{A-lift}) gives the two positive laws. This concludes the analytic lower bound.
+
+\subsection{Finite deterministic assignments}\phantomsection\label{sec-A.3}
+
+Use log scale $v=\log(s/L)\in[0,W]$. Each port is assigned a finite union of interval interiors, and each seam including the endpoints is assigned once. A port field is simply the ordinary field of the law restricted to its color. We work with arbitrary signed differences, including atoms.
+
+\subsubsection{Support tests and arbitrary seam atoms}\phantomsection\label{sec-A.3.1}
+
+For a port let $A$ be a finite union of closed intervals covering its actual support in log scale. Singleton intervals are allowed. Let $\Phi_t(x)=\exp(-it e\cdot x)$ for fixed unit $e$, and write $\nu$ for the signed difference on that port. If its field is zero, the separation in Lemma~A.2 of Ref.~\cite{p1} gives
+\begin{align}
+ G(t)&=\int\Phi_t\,d\nu=0,\nonumber\\
+ 0&=\int [P(st)+\rho^2P(st/\rho)]\Phi_t\,d\nu
+    =\int C(st)\Phi_t\,d\nu \quad(t>0).
+ \label{A-split}
+\end{align}
+One obtains this by continuing the small-frequency disk primitive on both rays. Its nonconstant terms are odd, so averaging the two germs with a common spatial phase gives $G$. Continuation of the resulting disk sum into the two half-planes and boundary averaging recovers the clipped disk sum. Subtracting it from the ordinary field gives the mixed identity.
+
+\noindent\textbf{Cubic test.}
+If $A\cap(A+d)=\varnothing$, the two families of log cutoffs $-\log L-A$ and $-\log L-d-A$ are disjoint. Group them by connected components. Each component has only one disk type. On an open interval between the two highest components of log cutoff, every disk in the highest component is active and all remaining disks are extinct. The corresponding analytic primitive thus has a zero integral on an open interval. Continue to both half-planes. At real arguments above cutoff the two boundary derivatives are opposite and the primitive is zero at the edge, so the boundary average gives exactly its full clipped field. This field can be removed. Repeat the argument, using an interval below the lowest remaining edge in the last step. At a fixed positive frequency the boundary values are uniformly bounded in $s$, so all averages commute with the integrals.
+
+We obtain separate zero germs $A_o(t),A_i(t)$ of the outer and unweighted inner disks. The combination $\rho A_i-A_o-(\rho-1)G$ has neither constant nor linear optical term. Its cubic coefficient is $2(\rho^{-2}-1)\int s^3\,d\nu/(3\pi)$, since $P(y)=1-4y/\pi+2y^3/(3\pi)+O(y^5)$ near zero on the positive branch. The common phase cannot introduce a lower-order term. Thus the cubic is determined.
+
+\noindent\textbf{Logarithmic test.}
+Suppose the covering intervals are strictly separated and each has log width less than $b$. In the original $s$ coordinate take the lowest remaining hull $[a,c]$ and the next start $a'>c$. For $\max(\ell/a,u/a')<t<u/c$ only this first group contributes to the mixed identity and it lies entirely in partial overlap. Omit $u/a'$ for the last group. Continue the mixed primitive $C$ from partial overlap. Its two boundary values $C^\pm$ have average equal to the clipped $C$ because the derivatives are opposite outside the active interval and the endpoint values are the physical constants. This proves zero clipped mixed field for the group. At sufficiently low frequency that field is $\rho^2$ times the group's spatial characteristic function, which is therefore zero. The continued derivative below $\ell$ gives
+\begin{equation}
+ \frac{C^+(y)-C^-(y)}{2i}
+ =c_*-\frac{4u\ell}{\pi}\log y+O(y^2)\qquad(y\downarrow0).
+ \label{A-log}
+\end{equation}
+Indeed differentiating the left side gives $-4\sqrt{(u^2-y^2)(\ell^2-y^2)}/(\pi y)$. In the continued integral the constant and $\log t$ terms vanish against the group's spatial characteristic function. Take $t\downarrow0$ to recover the raw log pairing. Remove the group and continue. Both tests work with closed covering intervals and thus with endpoint atoms.
+
+\subsubsection{Why contact across two different cells still obstructs the cubic}\phantomsection\label{sec-A.3.2}
+
+For a lower bound let $K_i$ be the union of the closures of nondegenerate cells of color $i$. Isolated seam assignments need not belong to $K_i$. We claim that recovery requires $K_i\cap(K_i+d)=\varnothing$ for every $i$. If two points differ by $d$, their original coordinates are $a=\rho U$. When a single solid cell covers $[a,U]$, the ordinary cubic witness applies directly. Otherwise take disjoint one-sided subintervals of that color ending or starting at the matched points. They may point in either direction. Since only density witnesses are used, all seam values are immaterial.
+
+For clarity, the endpoint functionals from Ref.~\cite{p1}, Sec.~A.4 are recalled here. Write $\partial=\partial_s$, $\Delta_\rho=\rho^{-2}-1$ and
+\[
+ g_o=\sqrt{1-zs^2},\quad g_i=\sqrt{1-zs^2/\rho^2},\quad
+ g_c=s^{-1}\sqrt{(1-zs^2/\ell^2)(1-zs^2/u^2)} .
+\]
+Let $M_j\phi={\rm Wr}(g_j,g_c,\phi)/(g_jg_c)$, $j=o,i$, with derivative rows $0,1,2$. Define $zA(z)=(M_ig_o/g_o)|_U$, $zB(z)=(M_og_i/g_i)|_a$ and
+\[
+ T_U f=B(z)M_i\partial f|_U,\qquad T_a f=A(z)M_o\partial f|_a/\rho .
+\]
+These are rational with removable poles at zero. At zero $M_j=-\partial^2/s-2\partial/s^2$, $A(0)=-3\Delta_\rho/U$, $B(0)=3\Delta_\rho/a$. This follows by expanding $g_o-g_i=\Delta_\rho z s^2/2+O(z^2)$. At generic $r$, the unwanted disk and the mixed derivative are killed at each endpoint. The remaining weighted disk derivatives are proportional to $g_o(U)=g_i(a)$ with the same active indicator. The factor $1/\rho$ cancels the inner derivative's extra factor $\rho$. Hence $T_aH=T_UH$.
+
+To realize the signed form $T_a-T_U$ by an ordinary density, write $\mathcal L_z=\sum_{j=0}^4 c_j\partial^j$. Its Green form
+\[
+ \mathcal C(f,b_*)=\sum_{j=1}^4\sum_{i=0}^{j-1}
+ (-1)^i\partial^i(c_jb_*)\,\partial^{j-1-i}f
+\]
+satisfies $\int (b_*\mathcal L_z f-f\mathcal L_z^* b_*)=[\mathcal C(f,b_*)]_{\rm left}^{\rm right}$. The map from the first four jets of $b_*$ to the coefficients of $f''',f'',f',f$ has alternating diagonal $\pm c_4$ with $c_4(s,0)=-3\Delta_\rho s^4$. At an interval's left endpoint the adjoint pairing with a solution gives $+\mathcal C$ and at its right endpoint it gives $-\mathcal C$. Prescribe the sign accordingly at each matched end and zero jets at both remote ends. Clear all denominators by the same polynomial normalized to one at zero, then interpolate the jets separately by Hermite polynomials on each subinterval. Form $\mathcal L_z^* b_*$ on each piece \emph{before} extending the density by zero.
+
+The smooth endpoint computation and the interior weak identity give a zero ordinary pairing at generic frequencies. Continuity of the final integral fills the excluded frequencies. At zero $T_a-T_U$ applied to $s^3$ gives $54\Delta_\rho(1+\rho^{-1})/(aU)\ne0$. This construction is supported in the chosen color up to finitely many points. Equation~(\ref{A-lift}) proves failure of recovery, even when the two contacts are only in the cell closures.
+
+\subsubsection{Exact binary obstruction and a three-color construction}\phantomsection\label{sec-A.3.3}
+
+At a genuine change of color between adjacent open cells of a binary assignment, both closures contain the seam $v$. If $v+d$ or $v-d$ lies in $[0,W]$, some cell closure contains that second point. Its color contradicts the necessary cubic condition. All genuine changes therefore lie in $(W-d,d)$. At $W\ge2d$ there is no such switch. A single color then covers the band up to isolated points and loses the cubic. At $W<2d$ but $W\ge d+b$ the first wing of length $W-d$ is covered by a single color up to isolated points and contains a solid log contact. The logarithmic density witness applies. Taken together these cases require $W<d+\min(d,b)$.
+
+Conversely, for $W<d+\min(d,b)$ choose $\max(0,W-d)<c<\min(b,W/2)$. Such a choice follows from both $W<d+b$ and $W<2d$. Put equal end stripes of width $c$ and divide the middle into an even positive number of equal stripes narrow enough to have width below $b$. Alternate two colors and assign each seam to one neighbor. The end colors differ. Each color's hull has width at most $W-c<d$ and its separate stripes have widths below $b$. The support tests give both targets.
+
+At any finite width take $y=d/(3n+3/2)<b$ for some integer $n\ge0$. Cycle three colors on stripes of width $y$, truncating the last. Assign seams to adjacent cells. Same-color differences lie within $y$ of $3y\mathbb Z$, and $d$ is at distance $3y/2$ from that lattice. Same-color stripes are separated and narrower than $b$. The two tests again apply. This proves the finite deterministic row including all boundary conventions.
+
+\subsection{Why opposite endpoint flatness changes simultaneous contact}\phantomsection\label{sec-A.4}
+
+For a finite signed zero-field measure $\nu$ say it is flat at $L$ if $|\nu|([L,L+t]\times K)=O(t^N)$ for every positive integer $N$. Use the analogous condition at $S$. The following arguments need flatness at only one end for each port.
+
+\subsubsection{Disk contact}\phantomsection\label{sec-A.4.1}
+
+Let $W=d$ and $r_*=1/S=\rho/L$. Fix the directional phase as in Eq.~(\ref{A-split}). Continue the outer disk integral from small frequencies into both half-planes. Its boundary values $A_o^\pm$ coincide immediately left of $r_*$. Immediately right the inner disk is extinct, so the clipped outer integral is zero by Eq.~(\ref{A-split}). The two continuations there are opposite. Their squares agree on both intervals. The squares glue into a holomorphic function on a punctured disk by continuity and Morera's theorem, and boundedness removes the center singularity.
+
+On the left $A_o^\pm$ equal the negative of the weighted surviving inner integral, whose support is within $O(|r-r_*|)$ of $L$. The primitive there is $O(|r-r_*|^{3/2})$. On the right the difference from the zero clipped integral is confined to an analogous outer strip at $S$ and obeys the same power estimate. Thus flatness at either end forces the glued analytic square to vanish to all orders from the corresponding side. It is identically zero. Continuing back to small frequency gives a zero outer germ and hence a zero inner germ. \hyperref[sec-A.3.1]{Section~A.3.1} then gives the cubic.
+
+\subsubsection{Mixed contact}\phantomsection\label{sec-A.4.2}
+
+Let $W=b$, $r_*=\ell/L=u/S$. The two continued mixed integrals are opposite throughout the positive axis since their average is the zero clipped mixed field. Glue the upper value to the negative of the lower one. This is analytic across a neighborhood of $r_*$ by the same boundary argument. Left of $r_*$ the difference from the physical field is confined to a strip at $L$ below partial overlap. Right of it the corresponding strip is at $S$ above partial overlap. The difference from the endpoint constant is of order $3/2$ at either edge. One-sided flatness again gives a zero germ. Equation~(\ref{A-log}) now gives the logarithm.
+
+At $W=d=b$ the probability in the main text is flat at $L$ and its complement at $S$, including their specified endpoint values. Multiplying an arbitrary finite signed difference by either probability yields the required variation estimate on that side. Apply both arguments to each port and sum the two raw moments. This also explains why endpoint values for positive spectral atoms matter in the upper bound.
+
+\FloatBarrier
+
+\section{Source identification and finite spectral resolution}\phantomsection\label{sec-B}
+
+For Theorem 2 the target is the entire joint source. We keep spectral atoms in the inversion argument. We then derive the finite-resolution and photon bounds for individual targets in Theorem 3.
+
+\subsection{Two port fields and two examples}\phantomsection\label{sec-B.1}
+
+The source is an arbitrary probability on $\mathcal X=[L,S]\times K$, where $0<L<S$ and $K\subset\mathbb R^2$ is compact with interior. The normalized hard annulus has $0<\rho<1$, $\ell=(1-\rho)/2$, $u=(1+\rho)/2$. Its transfer $H$ is
+\[
+ H(y)=\{P(y)+\rho^2P(y/\rho)-2C(y)\}/(1-\rho^2),
+\]
+with $P,C$ the disk overlaps in the main text. For any bounded Borel probability $h$ we know a tagged and a residual field on an open set of square translations. By summing the fields and using compact frequency support and the dense nonzero set of the square multiplier, equality is equivalent to
+\begin{equation}
+ \int_{\mathcal X}H(s|k|)\exp(-ik\cdot y)w(s)\,d\nu(s,y)=0
+ \quad(k\in\mathbb R^2,\ w=1,h).
+ \label{B-fields}
+\end{equation}
+Here $\nu$ is the difference of the two laws, $y$ is spatial position and the normalized spectral coordinate below is $x$. The detector gain is one and there is no chromatic displacement.
+
+\noindent\textbf{Irregularity condition.}
+On no open subinterval of $(L,S)$ does $h$ agree Lebesgue-almost everywhere with a locally bounded-variation (BV) function. The following examples satisfy this condition. The actual Borel representative is retained in every measurement, including on spectral atoms.
+
+\noindent\textbf{A continuous probability.} Let $x=(s-L)/(S-L)$, $\tau(t)=2\,{\rm dist}(t,\mathbb Z)$ and $1/2<a<1$. Set
+\begin{equation}
+ h=(1-a)\sum_{j=0}^{\infty}a^j\tau(2^jx).
+ \label{B-rough}
+\end{equation}
+The series converges uniformly and takes values in $[0,1]$ by the geometric series. On any dyadic subinterval group adjacent steps of a sufficiently fine $2^{-n}$ grid in pairs. Lower layers are affine on the pair, higher layers vanish at its nodes and level $n-1$ contributes opposite increments $\pm(1-a)a^{n-1}$. The variation on the grid grows at least as a positive multiple of $(2a)^{n-1}$. Continuity lets any finite partition be approximated by points of a full-measure set, excluding even an almost-everywhere BV representative.
+
+\noindent\textbf{A binary probability.} Enumerate the rational subintervals. Inside each choose two disjoint nowhere dense compact sets of positive length avoiding all earlier choices, possible by placing two fat Cantor sets in a remaining open interval. Let $E$ be the union of the first sets, $h={\bf1}_E$. Every open interval contains both colors in positive measure. A BV representative has a continuity point on every compact subinterval of positive length after the usual one-sided choice of values. Approaching that point along both colors outside the exceptional null set would give two different limits. Thus even an almost-everywhere local BV representative is impossible.
+
+For the continuous example the lower bound on grid variation follows pair by pair. The pair increments are $b+c$ and $b-c$ with $c=(1-a)a^{n-1}$ and a common contribution $b$ from the lower layers. Their absolute sum is at least $2c$. Every open interval contains a dyadic interval, so the failure of the BV condition holds on every interval. In what follows the letter $a$ in Eq.~(\ref{B-rough}) is a series parameter. The left endpoint in the next lemma is independent of it.
+
+\subsection{An Abel uniqueness lemma for finite measures}\phantomsection\label{sec-B.2}
+
+\noindent\phantomsection\label{st-B-Lemma-1}\textbf{Lemma B.1.} Let $m$ denote a finite positive Borel measure on $[L,S]$, $I=[a,c)\cap[L,S]$ with $L\le a\le S$ and $c>a$, and $m_I$ its restriction, extended by zero. Let $h$ satisfy the irregularity condition of \hyperref[sec-B.1]{Sec.~B.1}. Suppose the complex-valued $F(t,s)$ is measurable, smooth in $t$ on $s\le t<c$, real analytic across $t=s$, with the kernel and each $t$ derivative uniformly bounded for $s\in I$, $s\le t\le r<c$ at each fixed $r$. Assume
+\begin{equation}
+ \int_{s\le t}(t-s)^{3/2}F(t,s)w(s)\,dm_I(s)=0
+ \quad(a\le t<c,\ \ w=1,h).
+ \label{B-abel}
+\end{equation}
+Then for $m_I$-almost every $s$, the germ $F(\cdot,s)$ at $s$ vanishes. No conclusion is possible at $c\le S$. Indeed $m=\delta_c$, $F=1$ is invisible even if the original integral is also measured at $t=c$.
+
+Extend the integrals by zero for $t<a$ and differentiate on $(-\infty,c)$, across $a$. Suppose the first $n$ Taylor coefficients vanish $m_I$-almost everywhere, initially an empty condition. Write
+\[
+ F(t,s)=(t-s)^n[g_n(s)+(t-s)D_n(t,s)],\qquad
+ g_n=\partial_t^n F(s,s)/n! .
+\]
+Work outside the common $m_I$-null set of exceptional $s$ from the earlier steps and set the remainder to zero there. The integral Taylor formula gives the same local derivative bounds for $D_n$. Put $\mu_*=n+5/2$ and $p=n+3$. Convolve with $t_+^{-1/2}$ from the left. Fubini's theorem applies by local boundedness and integrability of the square-root singularity. The leading kernel becomes $\mathrm{B}(\mu_*,1/2)(t-s)_+^{p-1}$ and the remainder becomes $(t-s)_+^p E_n(t,s)$, where
+\[
+ E_n(t,s)=\int_0^1(1-v)^{-1/2}v^{\mu_*}D_n(s+v(t-s),s)\,dv .
+\]
+After $p$ weak derivatives the leading term is a measure, since $\partial_t^p(t-s)_+^{p-1}=(p-1)!\delta_s$. The remainder has all lower traces zero. Thus with $C_n=(p-1)!\,{\rm B}(\mu_*,1/2)$,
+\begin{equation}
+ C_n w g_n m_I=-R_w(t)\,dt,\qquad
+ R_w(t)=\int_{s<t}\partial_t^p[(t-s)^p E_n(t,s)]w(s)\,dm_I(s).
+ \label{B-density}
+\end{equation}
+This retains the possible mass at $a$. For $w=1$, the entire singular part of $g_n m_I$ must vanish, including any singular continuous component. The integrand kernel and its next derivative are locally bounded. One further derivative of $R_w$ adds only the locally finite diagonal measure $p!E_n(t,t)w(t)\,dm_I(t)$ and a locally bounded density. Hence $G=-R_1/C_n$ and $J=-R_h/C_n$ have locally BV representatives.
+
+The equalities above are equalities of measures. Multiplication by bounded Borel $h$ is legitimate before choosing any Lebesgue density. Only now use $J=hG$ Lebesgue-almost everywhere on $I$. If $G$ is nonzero on a positive-measure set, a right-continuous BV representative has a nonzero continuity point in the interior. On a smaller interval $|G|$ is bounded below and $J/G$ is locally BV, also for complex values. This contradicts the hypothesis. If $I$ is a singleton, absolute continuity already suffices. Thus $g_n m_I=0$. A countable union of null sets and analyticity complete the induction.
+
+\subsubsection{Recovering consecutive spectral intervals}\phantomsection\label{sec-B.2.1}
+
+Let $\nu$ be a signed difference giving zero fields for $1,h$. Disintegrate $d\nu=dm(s)d\nu_s(y)$ against the sum of the two spectral marginals, so $\|\nu_s\|_{\rm TV}\le1$. Choose $1<\lambda<1/u$, $a_j=\lambda^j L$ and the first $N$ with $a_N>S$. Suppose $\nu_s=0$ almost everywhere below $a=a_j$. Put $c=a_{j+1}$ and $t=1/|k|\in[a,c)$. Only $a\le s\le t$ can remain. Since $s/t>1/\lambda>u>\rho$, the outer disk alone contributes. Factoring its transfer gives
+\[
+ \frac{P(s/t)}{1-\rho^2}=(t-s)^{3/2}B(t,s),\quad
+ B(t,s)=\frac{4t^{-3/2}}{\pi(1-\rho^2)}
+ \int_0^1 v^{1/2}\sqrt{2-(1-s/t)v}\,dv .
+\]
+Here $B(s,s)>0$. For each unit direction $e$, take $F=B(t,s)\int\exp(-ie\cdot y/t)\,d\nu_s(y)$. Compact spatial support and $t\ge L$ give the derivative bounds. Both fields give Eq.~(\ref{B-abel}), including $S<t<c$ in the last step. A vanishing germ implies that the directional Fourier transform vanishes on a frequency interval, hence everywhere by entire continuation. Take a countable dense set of directions first, then use continuity and Fourier uniqueness. This proves the induction on $[a,c)\cap[L,S]$. Each seam atom enters at the next left endpoint. If $a_{N-1}=S$ the last interval contains only that atom and the observations beyond $S$ resolve it.
+
+\subsubsection{Why singular laws require the measure formulation}\phantomsection\label{sec-B.2.2}
+
+For a spectral line at a left endpoint, differentiating only on the open interval to its right would miss the atom in the leading term of Eq.~(\ref{B-density}). For a line at the excluded right endpoint there is no leading atom in this step. Extending the observation in $t$ past the last spectral point and moving each earlier seam to the following step addresses both cases. The BV quotient is applied to two Lebesgue densities only after Eq.~(\ref{B-density}) has forced the singular part of the first measure to vanish. No absolute continuity, continuity in $s$ of the conditional laws or absence of lines is required. This proves the full-source assertion of Theorem~2 in the main text.
+
+\subsection{Every fixed finite truncation has invisible spectral changes}\phantomsection\label{sec-B.3}
+
+We first give a general obstruction for several ports. It needs less structure than the analytic lower bound for two prescribed moments. The two results have different targets.
+
+\noindent\phantomsection\label{st-B-Proposition-1}\textbf{Proposition B.1.}
+Let $h_1,\ldots,h_m$ be the extra routing probabilities. If they have $C^{8(m+1)}$ representatives almost everywhere on a common nonempty open spectral interval, there exist two different spectral marginals of joint probability laws with all port fields equal. This is a sufficient smoothness condition for failure of full-source uniqueness. No minimal differentiability threshold is asserted.
+
+\noindent\textbf{Proof.}
+Use $w_0=1$ for the total field and $w_i=h_i$, $1\le i\le m$. Subtraction recovers the residual field. Restrict to the common open interval. We can use the smooth representatives because all perturbations will have spectral densities. Put $d_*=4(m+1)$, $z=r^2$, $q=zs^2$, $E=s\partial_s$. Let $F_j$ denote $P(rs),P(rs/\rho),C(rs)$ on their active branches. Their Euler derivatives are constant multiples of
+\[
+ rs\sqrt{1-q},\qquad rs\sqrt{\rho^2-q},\qquad
+ \sqrt{(u^2-q)(q-\ell^2)} .
+\]
+For $g_j=EF_j$ the logarithmic derivative $\lambda_j=Eg_j/g_j$ is $1-q/(R^2-q)$ for a disk radius $R\in\{1,\rho\}$ and $-q/(u^2-q)+q/(q-\ell^2)$ for the mixed term. Put $R_{j,0}=1$ and $R_{j,k+1}=(2q\partial_q+\lambda_j)R_{j,k}$. Then
+\begin{equation}
+ E^n(w_i F_j)=F_j E^n w_i+
+ g_j\sum_{k=1}^n\binom nk (E^{n-k}w_i)R_{j,k-1}.
+ \label{B-Leibniz}
+\end{equation}
+For each $i$, form four rows consisting of $E^n w_i$ and the three sums, indexed by columns $0\le n\le d_*$. The sums are empty for $n=0$. These give $d_*$ rows in $d_*+1$ columns. Constant optical pieces require only the first row for each $i$.
+
+Clear row denominators to obtain a polynomial matrix in $z$ with $C^{d_*}$ coefficients in $s$, since the labels have $2d_*$ derivatives. Take the maximum rank $k_*$ over the open interval and real $z$. Fix a nonzero minor of that size at a point. Append an additional column and take signed $k_*$-row cofactors on these $k_*+1$ columns, extending the vector by zero elsewhere. This vector is nonzero as a polynomial vector of functions of $s$. Its pairing with every other row is a $(k_*+1)$-minor, hence identically zero. No division by a minor depending on $s$ occurs. Divide every component by the highest common power of $z$ that vanishes identically in all components. Denote the result by $c_n(s,z)$. The polynomial identities persist also at zero.
+
+The operator $Q_z=\sum_{n=0}^{d_*}c_n(s,z)E^n$ is nonzero at $z=0$ as a differential operator, since $s>0$ and the Euler powers are triangular in the ordinary derivatives. On every open optical piece $Q_z(w_iH)=0$. At $r=0$ the pupil is constant. The first row for each label gives $Q_0w_i=0$ by the polynomial identity. At $r>0$ the remaining distributions are supported at the finitely many edge points and have order at most $d_*$. Define
+\begin{equation}
+ \mathcal L_z=\left[\prod_{\beta\in\{1,\rho,\ell,u\}_{\rm distinct}}
+    (1-q/\beta^2)^{d_*+1}\right]Q_z .
+ \label{B-edge}
+\end{equation}
+The prefactor kills all these point distributions and equals one at $z=0$. The $C^{d_*}$ regularity suffices to multiply distributions of this order arising by differentiation of bounded functions. Thus the physical clipped identities hold on the open interval.
+
+Choose a real smooth test $\psi$ compactly supported inside the interval with $\mathcal L_0^*\psi\ne0$. Such a test exists since a nonzero differential operator acts nontrivially on some prescribed finite jet, and the output can be paired with a same-sign local test. The formal adjoint is in $ds$, with $E^*=-E-1$. Write $\mathcal L_z^*\psi=\sum_j f_j(s)z^j$. All coefficients are bounded and compactly supported in that interval. For a smooth unit bump $\chi$ in the interior of $K$ the density
+\[
+ v(s,y)=\sum_j f_j(s)(-\Delta_y)^j\chi(y)
+\]
+has all the required zero fields by Fourier transformation and the weak identities. It has nonzero spectral marginal $f_0$, but zero total mass by the ordinary equation at zero. Small opposite additions to a product baseline bounded below on its support produce the desired positive pair. This use of an adjoint is related to differential obstructions for infinite mixtures \cite{le}. It is local and does not use the moving-pole argument of \hyperref[sec-A]{Appendix~A}.
+
+\subsubsection{A shorter operator on an affine piece}\phantomsection\label{sec-B.3.1}
+
+For an affine label it suffices to cancel $H$ and $sH$. Put $B=E(E-1)$. For each active primitive $F_j$,
+\[
+ BF_j=(\lambda_j-1)g_j,\qquad B(sF_j)=s(\lambda_j+1)g_j .
+\]
+For the first sequence of Euler derivatives divide by $g_j$, for the second by $s g_j$. Their initial values are $\lambda_j-1,\lambda_j+1$ and their recursions are $2q\partial_q+\lambda_j$ and $2q\partial_q+\lambda_j+1$. Six rows with columns $0,\ldots,6$ have a nonzero rational right null vector. Clear denominators and divide the vector by its common power of $q$. If its components define $M(q,E)$ with coefficients placed to the left, $M(0,E)E(E-1)$ is nonzero. Use $M(q,E)B$ in Eq.~(\ref{B-edge}) with $d_*=8$. The same lift gives a distinct marginal with the same data.
+
+Every $N$-term truncation $h_N=(1-a)\sum_{j=0}^{N-1}a^j\tau(2^j x)$, $N\ge1$, is affine inside each of $2^N$ equal dyadic cells. The result applies to $h_N$ and to every admissible constant shift. The proof does not require a change in either of the two specific moments of the main count theorem. In particular a finite piecewise affine probability is a different design class from a deterministic finite assignment.
+
+\subsection{A sharp truncation error and two statistical behaviors}\phantomsection\label{sec-B.4}
+
+Return to the continuous probability in Eq.~(\ref{B-rough}), extended with period one in the normalized variable $x$. Its maximum is the Takagi--Landsberg maximum of Mishura and Schied \cite{tak} after setting $a=2^{-H_*}$, $0<H_*<1$, and rescaling their triangular wave by $2(1-a)$. We give a direct argument to keep the normalization explicit.
+
+\noindent\phantomsection\label{st-B-Proposition-2}\textbf{Proposition B.2.}
+For $N\ge1$,
+\begin{equation}
+ 0\le h(x)-h_N(x)=a^Nh(2^Nx)\le\tfrac23a^N,\qquad
+ \|h-h_N\|_\infty=\tfrac23a^N .
+ \label{B-tail}
+\end{equation}
+The best constant shift in uniform norm is $h_N^\circ=h_N+a^N/3$, with error $a^N/3$. This is still a probability.
+
+\noindent\textbf{Proof.}
+Write $t_j=\tau(2^jx)$. The tent recursion is $t_{j+1}=2\min(t_j,1-t_j)$, hence $t_j+t_{j+1}/2\le1$. Put
+\[
+ b_{-1}=0,\qquad b_j=\frac{a^{j+1}-(-1/2)^{j+1}}{a+1/2}\quad(j\ge0).
+\]
+The coefficients are nonnegative, $b_j+b_{j-1}/2=a^j$, and $\sum b_j=2/[3(1-a)]$. Therefore
+\[
+ \sum_{j\ge0}a^jt_j=\sum_{j\ge0}b_j(t_j+t_{j+1}/2)\le 2/[3(1-a)].
+\]
+At $x=1/3$ the orbit alternates between $1/3$ and $2/3$ and $t_j=2/3$ throughout. Factoring out $a^N$ gives Eq.~(\ref{B-tail}), with equality at $x=1/(3\cdot2^N)$. The error is zero at $x=0$ so its range has midpoint $a^N/3$. No other constant does better. Since $0\le h_N\le 2/3$ and $a^N<1$, the shifted label lies in $[0,1]$. The exact two-field information is unchanged by the shift because one can add or subtract the known multiple of the total. Its finite-sample probabilities do change.
+
+\subsubsection{The continuous and the binary examples}\phantomsection\label{sec-B.4.1}
+
+Fix a compact set of permitted square centers $\mathcal P$ with interior. Write $Q_p(s,y)$ for the normalized hit probability before routing and $\bar Q=\max_{p,s,y}Q_p(s,y)$. For any probability label $b$ let
+\begin{equation}
+ K_b(p)=\big(bQ_p,(1-b)Q_p,1-Q_p\big),\qquad
+ A_b\mu(p)=\int K_b(p)\,d\mu .
+ \label{B-kernel}
+\end{equation}
+The order is tagged hit, residual hit, miss. The field norm is the supremum of absolute components over centers and categories. At a single center the three components of a difference sum to zero, so its largest absolute component equals the total variation distance of the two categorical laws. For more than three categories this identity would require modification.
+
+For continuous $h$, the map $\mu\mapsto A_h\mu$ is continuous from the weak topology to the field norm by uniform continuity on the compact product. \hyperref[sec-B.2]{Section~B.2} gives injectivity. Thus its inverse on its image is continuous by compactness. For a fixed weakly continuous target $T$ in a normed space and an attainable positive separation $\epsilon$, let
+\begin{equation}
+ \Delta_\epsilon=\min_{\|T(\mu)-T(\nu)\|\ge\epsilon}
+       \|A_h\mu-A_h\nu\|_\infty .
+ \label{B-delta}
+\end{equation}
+Then $\Delta_\epsilon>0$. Below we exhibit finite designs with a uniform error guarantee.
+
+For the binary set $E$ of \hyperref[sec-B.1]{Sec.~B.1} the exact uniqueness proof still applies but this consistency conclusion can fail. Suppose two laws have the same ordinary field and differ by $\delta>0$ in a fixed continuous scalar target. Such laws exist for at least one target from the main paper when $W=\log(S/L)\ge w_0=\min(-\log\rho,\log(u/\ell))$ by Ref.~\cite{p1}. For each $n$ map every spectral point in both laws to a nearby point of a finite net in $E$, leaving positions unchanged. A Borel map exists by a finite interval partition and density of $E$. Both resulting laws send every hit to a single port. Uniform continuity of $Q_p$ on the compact product lets the mesh shrink fast enough that the categorical laws differ by $o(1/n)$ uniformly in $p$. The target gap stays above $\delta/2$ eventually. Coupling the next center and observation at common histories bounds the total variation of adaptive $n$-trial laws by $n$ times this single-trial bound, hence by $o(1)$. No estimator is uniformly consistent for that target. This is a worst-case result on a source class allowing atoms. The difficult pair can change with $n$.
+
+\subsection{A sufficient design for prescribed target accuracy}\phantomsection\label{sec-B.5}
+
+For every source the tagged field lost upon truncation belongs to $[0,(2/3)\bar Q a^N]$. The residual field changes by the opposite amount and the miss is unchanged. Thus two sources lose at most the \emph{length} of this interval in separation, with no factor of two. In particular
+\begin{equation}
+ \|A_{h_N}\mu-A_{h_N}\nu\|_\infty
+ \ge\Delta_\epsilon-\tfrac23\bar Q a^N
+ \quad\text{if }\|T(\mu)-T(\nu)\|\ge\epsilon .
+ \label{B-trunc}
+\end{equation}
+
+Let $\mathcal D$ denote the square centered at the origin, with area $|\mathcal D|$. In the Fourier convention with inverse factor $(2\pi)^{-2}$,
+\begin{equation}
+ Q_p(s,y)=\frac{1}{(2\pi)^2}
+    \int_{|k|\le1/s}H(s|k|)\widehat{\mathbf1_{\mathcal D}}(k)
+       \exp(ik\cdot(p-y))\,dk .
+ \label{B-Fourier}
+\end{equation}
+The square is symmetric. Its transform is bounded by its area, and $|H|\le1$ by normalization. Taking a directional derivative in $p$ and integrating $|k|$ over the disk gives a common Lipschitz constant
+\begin{equation}
+ C_p=\frac{|\mathcal D|}{6\pi L^3}
+ \label{B-Cp}
+\end{equation}
+for every category and every admissible label. Therefore replacing the full scan by $M$ centers of covering radius $r$ costs at most $2C_pr$ in the pairwise separation. For a square scan of side $D_p$, divide each side into $\max(1,\lceil D_p/(\sqrt2 r)\rceil)$ equal parts and take the small-square centers, provided $r>0$.
+
+Allow the true label $\widetilde h_N$ to differ from the known nominal $h_N$ by at most $\zeta$ uniformly. The conditional spatial response must remain the same. Each category then differs by at most $\bar Q\zeta$ for each source. Let $0<\alpha<1$ and define
+\begin{equation}
+ g=\Delta_\epsilon-\tfrac23\bar Q a^N-2C_pr-2\bar Q\zeta .
+ \label{B-gap}
+\end{equation}
+If $g>0$, take independent trials at each center, with counts
+\begin{equation}
+ n_0=\left\lceil\frac{9}{2g^2}\log\frac{6M}{\alpha}\right\rceil,\qquad
+ n=Mn_0 .
+ \label{B-budget}
+\end{equation}
+Minimize the sup-norm distance from the three empirical proportions on the grid to the nominal fields of admissible laws. A minimizer exists by compactness and continuity of the nominal label. There are finitely many frequency tables at the fixed counts, so a measurable choice can be made in advance.
+
+Hoeffding's inequality \cite{hoe} and a union bound give simultaneous empirical errors from the true probabilities of at most $g/3$ with probability at least $1-\alpha$. On this event the nominal field of the true source has residual at most $g/3+\bar Q\zeta$, and the minimizer does at least as well. The nominal fields of the two sources differ by at most $2g/3+2\bar Q\zeta$, strictly less than the minimum $g+2\bar Q\zeta$ for a target gap of $\epsilon$. Thus the target error is below $\epsilon$ uniformly in the source. This is a sufficient budget. To compute a number for a specific accuracy one still needs $\Delta_\epsilon$ or a lower bound on it.
+
+\subsection{A two-sided risk comparison for linear targets}\phantomsection\label{sec-B.6}
+
+For $f\in C(\mathcal X;\mathbb R)$ set $T_f(\mu)=\mu(f)$. Use either $b=h$ or $b=h_N$ exactly, and let $G$ be the entire compact scan or a nonempty finite subset of it. For $n$ independent incident photons the center may be selected using all previous outcomes and independent randomization. Write
+\[
+ \mathcal R_{b,G,n}=\inf_{\rm strategies}\sup_{\mu}
+  \big(\mathbb E_\mu|\widehat T-\mu(f)|^2\big)^{1/2}.
+\]
+The strategy includes an estimator. The admissible source class is the entire set of probability laws on $\mathcal X$. We now compare experiments without evaluating $\Delta_\epsilon$.
+
+\subsubsection{A penalized approximation and its exact modulus}\phantomsection\label{sec-B.6.1}
+
+Let $K_{b,j}(p)$ be a scalar component of Eq.~(\ref{B-kernel}) as a function of $(s,y)$. For any finite set of real weights $w_i$, positions $p_i\in G$, categories $j_i$ and real constant $c$ put
+\begin{align}
+ e&=\left\|f-c-\sum_i w_i K_{b,j_i}(p_i)\right\|_\infty,\qquad
+ A=\sum_i |w_i|,\nonumber\\
+ D_{b,G}(t)&=\inf\{e+tA\},\qquad t\ge0 .
+ \label{B-cost}
+\end{align}
+The constant is free since mass is one. The function of $t$ is finite, nonnegative, nondecreasing and concave. It is the infimum of affine functions with nonnegative slopes. This use of approximation and testing is related to optimal recovery and minimax duality \cite{don,jud,pw} and to the Bernoulli argument in the companion study \cite{p1}. Both the selectable centers and the possible zero port probabilities matter here.
+
+For a signed measure let $\|\nu\|_{\rm TV}=|\nu|(\mathcal X)$ denote variation mass, distinct from the half-norm convention for distances between laws. Then
+\begin{align}
+ D_{b,G}(t)&=\sup\{|\nu(f)|:\nu(1)=0,\ \|\nu\|_{\rm TV}\le1,\
+      \sup_{p\in G,j}|\nu(K_{b,j}(p))|\le t\},\label{B-dual}\\
+ 2D_{b,G}(t)&=\max_{\mu_1,\mu_2}
+ \{|\mu_1(f)-\mu_2(f)|:\|A_b\mu_1-A_b\mu_2\|_{\infty,G}\le2t\}.
+ \label{B-mod}
+\end{align}
+For Eq.~(\ref{B-dual}), pairing with any finite approximation proves the upper bound on the supremum. Conversely the approximation functional is a seminorm in $f$, bounded by the uniform norm. Hahn--Banach gives a dominated linear functional attaining it at $f$. Riesz representation gives the signed measure. Testing against constants, arbitrary unit functions and single categories yields precisely the three constraints. For Eq.~(\ref{B-mod}) half a difference is feasible in Eq.~(\ref{B-dual}). Conversely $2\nu^\pm$ have the same mass at most one. Add an identical filler to make both probabilities. Compactness gives attainment.
+
+In particular for $b=h$, $G=\mathcal P$ and a scalar linear target with attainable separation,
+\begin{equation}
+ \Delta_\epsilon=2\min\{t\ge0:2D_{h,\mathcal P}(t)\ge\epsilon\}.
+ \label{B-exactdelta}
+\end{equation}
+The equality follows in both directions using maximizing pairs in Eq.~(\ref{B-mod}) and a minimizing pair in Eq.~(\ref{B-delta}). Every finite approximation with $2e<\epsilon$ and $A>0$ gives the direct certificate $\Delta_\epsilon\ge(\epsilon-2e)/A$. Exact injectivity implies $D_{h,\mathcal P}(0)=0$ by Eq.~(\ref{B-mod}), so such approximations exist for every positive attainable separation. No bound on their coefficient sum is assumed.
+
+\subsubsection{Upper bound with one categorical observation per incident photon}\phantomsection\label{sec-B.6.2}
+
+Define
+\[
+ q_*=\min_{p\in\mathcal P,\,(s,y)\in\mathcal X}\min(Q_p(s,y),1-Q_p(s,y)),
+ \qquad \kappa=q_*\min(a,1-a),\qquad \lambda=\sqrt{\kappa/12}.
+\]
+The monochromatic intensity is nonnegative, normalized and real analytic in position. A finite square and its complement both contain open sets, so $0<Q_p<1$. Continuity on the compact product yields $q_*>0$. We claim
+\begin{equation}
+ \boxed{\qquad
+ \frac{\lambda}{4}D_{b,G}(n^{-1/2})\le\mathcal R_{b,G,n}
+ \le D_{b,G}(1/(2\sqrt n)).\qquad}
+ \label{B-risk}
+\end{equation}
+The constants are independent of $N$, $n$ and $|G|$.
+
+For an approximation with $A>0$ select index $i$ with probability $|w_i|/A$ and use its center. From the single observed category $J$ form $A\,\operatorname{sign}(w_i)(\mathbf1_{\{J=j_i\}}-1/2)$. Average independent repetitions and add $c+\sum_i w_i/2$. The expectation equals the desired finite approximation integrated against $\mu$, so the absolute bias is at most $e$. Each centered indicator in the displayed statistic has magnitude $1/2$. The standard deviation of the average is at most $A/(2\sqrt n)$. For $A=0$ use the constant. Taking the infimum yields the upper bound. This procedure uses signed coefficients in the estimator only. Every physical trial uses a legitimate center and routing probability.
+
+\subsubsection{Lower bound that allows zero-probability ports}\phantomsection\label{sec-B.6.3}
+
+It would be incorrect to use a uniform lower bound on each port probability at each spectrum. For instance $h_N$ vanishes at the left endpoint. Choose a signed measure in Eq.~(\ref{B-dual}) at $t=n^{-1/2}$ attaining the supremum, and let $\pi_*$ be a point mass at the spectral midpoint $x=1/2$ and any allowed position. There $h_N=h=1-a$ for all $N\ge1$. The three probabilities of $\pi_*$ are thus at least $\kappa$ at every center. Define
+\begin{equation}
+ \mu_\pm=\lambda\nu^\pm+
+       \left(1-\lambda\|\nu\|_{\rm TV}/2\right)\pi_* .
+ \label{B-mix}
+\end{equation}
+The two laws have mass one and target gap $\lambda D_{b,G}(t)$. Every category has probability at least $\kappa/2$ in these two laws, and corresponding probabilities differ by at most $\lambda/\sqrt n$.
+
+For categorical distributions $p,q$ with $q_j>0$ the divergence is at most $\sum_j(p_j-q_j)^2/q_j$. Conditional on a common history the center-selection rule is identical in both experiments. The chain rule bounds the full divergence by $6\lambda^2/\kappa=1/2$ even for adaptive designs. Pinsker's inequality bounds the total variation distance of the data laws by $1/2$. Testing by the nearer target makes any error cost at least half the gap. The equal-prior probability of error is at least $1/4$, so the worst-case root mean square error is at least one quarter of the gap. This proves Eq.~(\ref{B-risk}). The common point mass is used for the proof of a lower bound only.
+
+\subsection{How many spectral levels and allowed centers suffice?}\phantomsection\label{sec-B.7}
+
+Let $t_n=n^{-1/2}$. Multiplying the argument of $D$ by a fixed factor $C\ge1$ increases it by at most that factor, since $D$ is concave and $D(0)\ge0$. Thus if approximants transfer in both directions with their coefficient cost changed by a bounded factor and an added uniform error of $O(t_n)$ per unit coefficient, the two minimax risks in Eq.~(\ref{B-risk}) are within constant factors. We give explicit transfers.
+
+\subsubsection{Nearest centers on a compact scan}\phantomsection\label{sec-B.7.1}
+
+Let $G\subset\mathcal P$ have covering radius $r$ and put
+\[
+ d_N=\bar Q a^N/3+C_p r .
+\]
+The label differences for the three categories lie respectively in $[0,2\bar Q a^N/3]$, $[-2\bar Q a^N/3,0]$ and $\{0\}$ for the ideal field minus the truncated one. Subtracting the midpoint of each range costs nothing in Eq.~(\ref{B-cost}) because the constant is free. Move a center to a nearest element of $G$ at the cost in Eq.~(\ref{B-Cp}). In the reverse direction the same grid point is already present. Termwise transfer gives
+\begin{align}
+ D_{h_N,G}(t)&\le D_{h,\mathcal P}(t+d_N),\nonumber\\
+ D_{h,\mathcal P}(t)&\le D_{h_N,G}(t+\bar Q a^N/3).
+ \label{B-transfer}
+\end{align}
+If $d_N\le C t_n$, the risks at the same count differ by at most the factor $4(1+C)/\lambda$ in either direction. A sufficient choice is
+\begin{equation}
+ N\ge\max\left(1,\left\lceil\frac{\log n}{2\log(1/a)}\right\rceil\right),
+ \qquad C_p r=O(n^{-1/2}).
+ \label{B-levels}
+\end{equation}
+If only consistency is sought, $n,N\to\infty$ and $r\to0$ suffice. In fact $D_{h,\mathcal P}(t)\to0$ as $t\downarrow0$ by using one fixed finite approximation at each desired uniform accuracy and then reducing $t$.
+
+\subsubsection{A smaller set of centers on a rectangle}\phantomsection\label{sec-B.7.2}
+
+A rectangular scan permits a stronger bound. Write its center as $p_c$ and half-side lengths as $R_1,R_2>0$. Define
+\begin{equation}
+ R=\sqrt{R_1^2+R_2^2}/L,\qquad
+ C_0=|\mathcal D|/(4\pi L^2),\qquad
+ \xi_m=10 C_0 R^{m+1}/(m+1)! .
+ \label{B-xim}
+\end{equation}
+Here $m\ge1$ is a polynomial degree, independent of the hit-type count. For each axis take the distinct values of $\cos(2\pi j/(4m))$, $0\le j<4m$, rescaled to the corresponding interval. Their product $G_m$ has $(2m+1)^2$ centers. We prove
+\begin{align}
+ D_{h_N,G_m}(t)&\le D_{h,\mathcal P}(9t+\bar Q a^N/3+\xi_m),
+ \nonumber\\
+ D_{h,\mathcal P}(t)&\le D_{h_N,G_m}(t+\bar Q a^N/3).
+ \label{B-improved}
+\end{align}
+
+\noindent\textbf{A uniform polynomial approximation in position.}
+Keep $s,y$ fixed in Eq.~(\ref{B-Fourier}) and expand $\exp(ik\cdot(p-p_c))$ through degree $m$ in the real scalar $k\cdot(p-p_c)$. The integral form of the Taylor remainder bounds its modulus by $R^{m+1}/(m+1)!$ since the exponential on the real line has modulus one. The area of the frequency disk and the square multiplier give the uniform error $C_0 R^{m+1}/(m+1)!$ for a polynomial of total degree at most $m$ in position. The same estimate holds in all three categories, including the constant in the miss, uniformly in the label and the source point. Real parts can be taken.
+
+\noindent\textbf{A bounded linear combination of the detector centers.}
+For completeness we use the classical de la Vall\'ee Poussin kernel \cite{tem} in a discrete formula. On the circle put
+\[
+ F_j(\theta)=\frac1j\left|\sum_{k=0}^{j-1}e^{ik\theta}\right|^2,\qquad
+ V_m=2F_{2m}-F_m,\qquad \theta_l=2\pi l/(4m).
+\]
+The Fourier coefficient of $F_j$ at $k$ is $(1-|k|/j)_+$. Thus $V_m$ has degree $2m-1$ and coefficient one for $|k|\le m$. The operator
+\begin{equation}
+ (\mathcal V_m f)(\theta)=\frac1{4m}\sum_{l=0}^{4m-1}
+        V_m(\theta-\theta_l)f(\theta_l)
+ \label{B-Vp}
+\end{equation}
+reproduces trigonometric polynomials of degree at most $m$. For a single mode the difference of frequencies in the discrete sum is at most $3m-1<4m$ in absolute value, so discrete orthogonality selects exactly the same mode. The coefficients in Eq.~(\ref{B-Vp}) have absolute sum at most three. Indeed each nonnegative $F_j$ for $j=m,2m$ has discrete average one at every translated grid by the same orthogonality.
+
+Map each coordinate to $p_i=p_{c,i}+R_i\cos\theta_i$. A polynomial of degree at most $m$ in each coordinate is now a trigonometric polynomial of degree at most $m$ in each angle. The tensor product of Eq.~(\ref{B-Vp}) reproduces it with coefficient sum in absolute value at most nine. Repeated cosine nodes can be combined, preserving this bound. The coefficients depend only on the requested center and the grid. They work simultaneously for every $s,y$. Applying the combination to a kernel and subtracting its polynomial approximation gives error at most $(1+9)C_0R^{m+1}/(m+1)!=\xi_m$.
+
+First replace an ideal response at its original location by its truncated counterpart and an allowed constant at cost $\bar Q a^N/3$. Then transfer this truncated response to $G_m$ at cost $\xi_m$ and coefficient sum at most nine. This order avoids multiplying the spectral error by nine. Apply the argument to every term in Eq.~(\ref{B-cost}) to get the first inequality of Eq.~(\ref{B-improved}). The reverse uses the same points and the midpoint correction alone.
+
+\subsubsection{Consequences and an explicit scale calculation}\phantomsection\label{sec-B.7.3}
+
+If $\xi_m+\bar Q a^N/3\le C t_n$, Eqs.~(\ref{B-risk}) and (\ref{B-improved}) compare the two risks within a factor at most $4(9+C)/\lambda$. For fixed optical parameters, $m=\lceil\log n/\log\log n\rceil$ works for all sufficiently large $n$. Indeed $(m+1)!\ge((m+1)/e)^{m+1}$ gives $\log \xi_m\le-(1+o(1))\log n$. With Eq.~(\ref{B-levels}) for $N$, the number of \emph{available} centers needed for this comparison is therefore
+\begin{equation}
+ |G_m|=O\!\left((\log n/\log\log n)^2\right).
+ \label{B-centers}
+\end{equation}
+This is a sufficient number of locations for the randomized sampling procedure, with no claim of optimality. The risk rate for $f$ still depends on its approximation by the optical kernels.
+
+For a concrete arithmetic example, take $a=3/4$, $n=10^6$, $R\le1$ and $C_0\le1$. Since $(3/4)^{25}<10^{-3}<(3/4)^{24}$, take $N=25$. The exact uniform tail is below $5.02\times10^{-4}$. The dyadic representation has $2^{25}=33\,554\,432$ spectral cells. For the spatial grid take $m=7$, giving $225$ allowed centers. Then
+\[
+ \xi_m+\bar Q a^N/3\le 10/8!+(3/4)^{25}/3<5\times10^{-4}.
+\]
+This comparison is for the same fixed linear target and an exactly calibrated finite response. The count $10^6$ is an illustrative input. A forecast for a specified error still requires a target-dependent bound. The dyadic cells count a direct piecewise representation, with no claim about physical layers or a minimum fabrication resolution. \hyperref[sec-B.5]{Section~B.5} instead uses equal repetitions at all selected centers and an explicit accuracy threshold. Its budget and the randomized strategy have different quantifiers.
+
+\subsection{Finite analytic labels and the exact count}\phantomsection\label{sec-B.8}
+
+Write $d=-\log\rho$ and $b=\log(u/\ell)$ for the two ordinary contact widths, with $W=\log(S/L)$. The dyadic truncations of \hyperref[sec-B.3]{Sec.~B.3} are continuous and piecewise affine. We now give a sequence in the analytic class of Theorem~1. This permits a direct comparison between an exact lower bound for a fixed design and a risk guarantee for designs chosen as a function of photon count.
+
+\noindent\phantomsection\label{st-B-Corollary-1}\textbf{Corollary B.1.}
+Let $x=(s-L)/(S-L)$ and define the real trigonometric polynomial
+\begin{equation}
+ g_N(x)=\frac{4(1-a)}{\pi^2}
+ \sum_{j=0}^{N-1} a^j
+ \sum_{\substack{k\ge1\ {\rm odd}\\ k2^j<2^N}}
+        \frac{1-\cos(2\pi k2^j x)}{k^2},\qquad N\ge1 .
+ \label{B-trig}
+\end{equation}
+It is an admissible analytic routing probability through both endpoints. For each fixed $N$, the cubic is identifiable with this port exactly for $W<d$, and the logarithm exactly for $W<b$. Nevertheless, on the full compact scan the maximal equal-field gap at this port tends to zero for every continuous linear target as $N\to\infty$. With the levels in Eq.~(\ref{B-levels}) and the rectangular grids of \hyperref[sec-B.7.2]{Sec.~B.7.2} the risks for $(g_N,G_m)$ and $(h,\mathcal P)$ are within constant factors depending only on the fixed design parameters.
+
+\subsubsection{A one-sided approximation that stays in the probability interval}\phantomsection\label{sec-B.8.1}
+
+The tent Fourier series used in the classical Takagi calculation \cite{lag} gives, in our normalization,
+\begin{equation}
+ \tau(x)=\frac4{\pi^2}\sum_{k\ge1\ {\rm odd}}\frac{1-\cos(2\pi kx)}{k^2}.
+ \label{B-tent}
+\end{equation}
+For example, integration on the two linear pieces gives complex coefficient $-2/(\pi^2 k^2)$ for odd $k\ne0$ and zero for even $k\ne0$. The series is absolutely convergent and the value at zero fixes the constant term. Every summand on the right is nonnegative. Hence $0\le g_N\le h_N\le h\le2/3$. For even $K\ge2$,
+\[
+ \sum_{k>K,\ k\ {\rm odd}}\frac1{k^2}
+ \le\frac12\int_K^\infty u^{-2}\,du=\frac1{2K},
+\]
+by convexity on $[k-1,k+1]$. Since $1-\cos u\le2$, the discarded terms of the tent series contribute at most $4/(\pi^2K)$. Set $K_j=2^{N-j}$ and $F_N=\sum_{j<N}a^j/K_j=(a^N-2^{-N})/(2a-1)$. Equation~(\ref{B-tail}) gives
+\begin{align}
+ 0\le h-g_N
+ &\le \tfrac23 a^N+\tfrac{4(1-a)}{\pi^2}F_N
+ \le C_a a^N,\nonumber\\
+ C_a&=\tfrac23+\frac{4(1-a)}{\pi^2(2a-1)} .
+ \label{B-trigerr}
+\end{align}
+At $x=1/(3\cdot2^N)$ the ideal tail is $(2/3)a^N$. In layer $j<N$ the tent is $2/(3K_j)$. Using $1-\cos u\le u^2/2$ on the $K_j/2$ retained odd harmonics gives at most $4/(9K_j)$ for the partial tent. Thus the uniform error is at least $(2/3)a^N+2(1-a)F_N/9$.
+
+This order in harmonic degree cannot be improved for uniform approximation of this particular $h$ by trigonometric polynomials. Write $H_*=\log(1/a)/\log 2$. At frequency $2^j$, Eq.~(\ref{B-tent}) and the unique odd-times-power-of-two factorization give
+\[
+ \widehat h(2^j)=-2(1-a)a^j/\pi^2 .
+\]
+For degree $D\ge1$ choose the first $2^j>D$. A trigonometric polynomial of degree at most $D$ has zero coefficient there. The error in uniform norm is at least $|\widehat h(2^j)|$, bounded below by a positive constant times $D^{-H_*}$. Conversely take $N=\lfloor\log_2(D+1)\rfloor$ in Eq.~(\ref{B-trigerr}). The degree of $g_N$ is $2^N-1\le D$ and its error is at most a constant times $D^{-H_*}$. The constants here may depend on $a$. This optimal order refers to uniform approximation of $h$ within the trigonometric class. It supplies no necessary frequency for estimating a given target.
+
+\subsubsection{Which individual moments fail at a fixed degree?}\phantomsection\label{sec-B.8.2}
+
+For each $N$, $g_N$ is bounded, nonconstant and periodic in $s$ on the real axis, with period $S-L$. For $V=\operatorname{span}\{1,s,s^3,\log s\}$, the eight generators $V,g_NV$ are independent on every open subinterval. Indeed a dependence would imply $B(s)g_N(s)=A(s)$ with $A,B\in V$ and $B$ nonzero as a function. Real analytic continuation would extend the equality to all $s>0$. A nonzero element of $V$ has a dominant asymptotic term among $s^3,s,\log s,1$ as $s\to\infty$ and is eventually nonzero. Thus $A/B$ either has a finite limit or grows without bound in magnitude. Both alternatives contradict bounded nonconstant periodicity.
+
+For $W\ge d$ take a closed disk-contact band. The independent case of \hyperref[sec-A.1.1]{Secs.~A.1.1}--\hyperref[sec-A.1.3]{A.1.3} applies there, even at the endpoints, and preserves the ordinary witness's nonzero cubic response. For $W\ge b$ repeat with the log-contact band and its nonzero log response. This argument uses each contact separately. It does not need $W$ to exceed both thresholds. Conversely, summing both ports recovers the ordinary field, so both positive results below the individual thresholds follow from Ref.~\cite{p1}. Thus this specific analytic sequence leaves the ordinary exact thresholds unchanged at every finite degree.
+
+\subsubsection{How the exact gaps can shrink to zero}\phantomsection\label{sec-B.8.3}
+
+Let $e_N=\bar Q C_a a^N/2$. By Eq.~(\ref{B-trigerr}) and the constant midpoint argument of \hyperref[sec-B.7.1]{Sec.~B.7.1}, replacing $h$ by $g_N$ or conversely costs at most $e_N$ per unit coefficient at each fixed center. Thus on the full scan the exact equal-field diameter of $T_f$ satisfies
+\begin{equation}
+ 2D_{g_N,\mathcal P}(0)\le 2D_{h,\mathcal P}(e_N)
+ \ \longrightarrow\ 0.
+ \label{B-shrink}
+\end{equation}
+The left side is strictly positive at every finite $N$ for each moment beyond or at its own ordinary contact. The same approximation bound simultaneously controls any fixed finite list of continuous linear targets by applying Eq.~(\ref{B-shrink}) to each coordinate. Small positive ambiguity and exact uniqueness are different assertions.
+
+For the risk comparison, $g_N(1/2)\ge8(1-a)/\pi^2$ from the first harmonic, and $g_N(1/2)\le h(1/2)=1-a$. The shared midpoint argument works with $\kappa'=q_*\min(a,8(1-a)/\pi^2)$ independently of $N$. The upper estimator is unchanged. Use Eq.~(\ref{B-improved}) in both directions with $e_N$ in place of $\bar Q a^N/3$. Since $e_N=O(n^{-1/2})$ for the stated levels, the claimed risk comparison follows. The optical design changes with $n$. No fixed analytic port in this sequence recovers either lost scalar exactly.
+
+\FloatBarrier
+
+\section{Port comparisons, approximation and photon counts}\phantomsection\label{sec-C}
+
+We distinguish two failures. For some pairs even the two separate port images agree under one design. For the pair in the opening experiment the port totals agree while the port images differ. The last section gives that pair and its finite-count decision rule.
+
+\subsection{Two specified designs}\phantomsection\label{sec-C.1}
+
+Set $L=1$ and write
+\[
+ g_C(s)=\frac{s^3-1}{B^3-1},\qquad
+ g_X(s)=\frac{\log s}{\log B},\qquad
+ h_{\rm step}(s)={\bf1}_{s\le\sqrt B}.
+\]
+The two targets in the numerical results are the means of $g_C,g_X$. \hyperref[sec-C.6]{Section~C.6} treats the equal-total pair of the opening example in the main article. For any probability $h$, the three categories have kernels $hQ_p,(1-h)Q_p,1-Q_p$. Equality of the ordinary field and the first field implies equality of all three. Table~\ref{C-pairs} distinguishes the nominal spectral band $[1,B]$ from the smaller interval $[1,B_0]$ on which the two sources differ.
+\begin{table}[htbp]
+\centering
+\caption{Parameters of the two signed changes before adding common backgrounds. The symbol $\delta$ is an integer shift of the spectral powers.}
+\label{C-pairs}
+\begin{tabular}{lrrrrrrrc}
+\hline
+Case & $\rho$ & $B$ & $B_0$ & $R$ & $J$ & $m$ & $\delta$ & Identical ports\\
+\hline
+A & $1/2$ & 3.5 & 3 & 128 & 14 & 25 & 12 & $g_C,1-g_C$\\
+B & $2/3$ & 3 & 1.5 & 64 & 6 & 14 & 0 & $h_{\rm step},1-h_{\rm step}$\\
+\hline
+\end{tabular}
+\end{table}
+In the coefficient tables of this appendix only, $m$ counts powers in a spectral polynomial. Both designs in Table~\ref{C-pairs} have one additional hit type.
+
+\subsubsection{Making the sources positive without changing which ports agree}\phantomsection\label{sec-C.1.1}
+
+On the disk of radius $R$ use $w=|y|^2/R^2$ and $d\lambda=ds\,dw\,d\theta/(2\pi)$. Put $p_0=2J+2$ and set
+\begin{align}
+ K_j(w)&=(p_0+1)(-4/R^2)^j(w\partial_w^2+\partial_w)^j(1-w)^{p_0},\nonumber\\
+ V(s,w)&=\sum_{j=0}^J f_j(s)K_j(w),\qquad
+ \sigma^2=\frac{\int V^2\,d\lambda}{B_0-1},\nonumber\\
+ p_\pm(s,w)&=\frac{0.1+0.45(1\pm V/\sigma)^2}{B_0-1}.
+ \label{C-positive}
+\end{align}
+Here $p_\pm$ are core densities on $[1,B_0]$. The high order of vanishing at $w=1$ permits extension by zero and $J$ spatial Laplacians without boundary measures. Thus $\int_0^1K_j(w)\,dw={\bf1}_{j=0}$, and the spatial transforms of $K_j$ are the transform of $K_0$ times $|k|^{2j}$. Each $\int f_j(s)\,ds$ vanishes. Consequently the two densities are normalized, strictly positive on the core and have identical spatial marginals. Their difference is proportional to $V$.
+
+For both cases mix each core with 15\% of the same uniform law on the full band and disk. Since the signed core is normalized to have unit pairing with $\log s$ in A and with $s^3$ in B, the respective normalized target gaps are
+\begin{equation}
+ \frac{0.85\cdot1.8}{\sqrt{B_0-1}\,\|V\|_2}
+ \begin{cases}
+  1/\log B,&\text{A},\\
+  1/(B^3-1),&\text{B}.
+ \end{cases}
+ \label{C-size}
+\end{equation}
+We obtain $2.31052608\times10^{-6}$ and $2.17542203\times10^{-4}$. The common background populates the whole nominal band. Neither gap is optimized over arbitrary joint sources.
+
+\subsubsection{A simultaneous cancellation for cubic routing}\phantomsection\label{sec-C.1.2}
+
+Here we give details of the explicit finite calculations. The general lower bounds in \hyperref[sec-A]{Appendix~A} use separate arguments for all possible designs. Write $\alpha=\ell^2$, $\beta=u^2$ and let a star denote Mellin transformation, $U^*(p)=\int_0^\infty U(t)t^{p-1}dt$. Removing the common spatial factor gives the zero-field condition
+\begin{equation}
+ \sum_{j=0}^J H^*(p+2j)F_j(p)=0,\qquad
+ F_j(p)=\int_1^{B_0} s^{-p-2j} f_j(s)\,ds .
+ \label{C-zero}
+\end{equation}
+The implication to the full field follows by Fourier uniqueness in log radial frequency on a line $\Re p>0$, then by continuity. The compactly supported transfer and finite spectral interval justify exchanging the integrals. The following rows, also used in the companion construction \cite{p1}, separate the disk and mixed overlaps,
+\begin{align}
+ q_j(p)&=\prod_{i=0}^{j-1}\frac{(p+2i)(p+2i+1)}{(p+2i+2)(p+2i+4)},\qquad
+ t_j(p)=\rho^{2j+2}q_j(p),\nonumber\\
+ D(p)&=pC^*(p)=\frac2\pi\int_\alpha^\beta v^{p/2-1}\sqrt{(v-\alpha)(\beta-v)}\,dv,\nonumber\\
+ (p+6)D(p+4)&=(p+3)(\alpha+\beta)D(p+2)-p\alpha\beta D(p).
+ \label{C-rec}
+\end{align}
+The ratio $P^*(p+2j)/P^*(p)=q_j$ follows by the beta integral. Integrating the mixed derivative gives $D$, and integrating the derivative of $v^{p/2}[(v-\alpha)(\beta-v)]^{3/2}$ gives its recursion. In these formulas $D(p)$ denotes a transform. Write
+\[
+ D(p+2i)=a_i(p)D(p)+b_i(p)D(p+2),\qquad
+ (c_j,d_j)=\frac{p}{p+2j}(a_j,b_j).
+\]
+Start with coefficient pairs $(1,0)$ and $(0,1)$ at $i=0,1$. Equation~(\ref{C-rec}) allows both directions of recursion. All rational identities may be checked away from poles and then continued in the original integral. The row of $(1-\rho^2)H^*(p+2j)$ equals
+\[
+ P^*(p)(q+\rho^p t)-\frac2p\{D(p)c+D(p+2)d\}.
+\]
+
+In A put $v=\beta/s^2$ and use the matrix $C_{ji}$ from \texttt{analytic.json}, field \texttt{exact\_coeff}, in
+\[
+ f_j(s)=\frac4\pi s^{2j-1}\sqrt{(v-\alpha)(\beta-v)}
+                      \sum_{i=0}^{m-1} C_{ji} v^{i-\delta}.
+\]
+Then $F=u^{-p}\{A D(p)+E D(p+2)\}$ where $(A_j,E_j)=\sum_i C_{ji}(a_{i-\delta},b_{i-\delta})$. The seven ordinary contractions
+\begin{equation}
+ qA=qE=tA=tE=cA=dE=cE+dA=0
+ \label{C-ordinary}
+\end{equation}
+imply Eq.~(\ref{C-zero}). A cubic mark replaces $F_j(p)$ by $F_j(p-3)$. Changing variables shows that the eight further identities
+\begin{equation}
+ v_*(p+3)A(p)=v_*(p+3)E(p)=0,\qquad v_*\in\{q,t,c,d\},
+ \label{C-tagged}
+\end{equation}
+suffice. Thus both a raw cubic and the normalized probability $g_C$ give equal fields. The target pairing $-F'_0(0)=1$ follows using $A_0(0)=E_0(0)=0$, $D(0)=\rho^2$ and $D(2)=\rho^2/4$. The finite offset $\delta=12$ was selected after comparing several polynomial spaces.
+
+\subsubsection{A deterministic assignment}\phantomsection\label{sec-C.1.3}
+
+In B use \texttt{step.json} and write
+\[
+ f_j(s)=s^{2j}\sum_{i=0}^{m-1}C_{ji}s^i,\qquad
+ A_j=\sum_i\frac{C_{ji}}{p-i-1},\qquad E_j=\sum_i\frac{C_{ji}\rho^{-i-1}}{p-i-1}.
+\]
+Since $B_0=1/\rho$, $F=A-\rho^p E$. The seven contractions are
+\begin{equation}
+ qA=tE=tA-qE=cA=dA=cE=dE=0 .
+ \label{C-disk}
+\end{equation}
+The first three collect the coefficients of $1,\rho^p,\rho^{2p}$ in the disk contribution. The remaining four remove the mixed term. Ordinary cancellation already suffices because the whole signed change is below $\sqrt B$. The integral of $s^3 f_0$ is one.
+
+The script \texttt{contact\_check.py} checks all 15 and 7 polynomial identities after clearing denominators. It recomputes each spatial marginal by integrating all $f_j$ separately. For the mixed case this evaluates $F_j(-2j)$ from Eq.~(\ref{C-rec}) at even arguments. The norms in Eq.~(\ref{C-size}) come from integrating the products $K_iK_j$ and $f_if_j$. These are polynomial or even Laurent polynomial integrals, with a common $16/\pi^2$ removed for the mixed case. The script uses exact rational arithmetic for these quantities and ball arithmetic \cite{arb} for the remaining scalar constants.
+
+\subsection{Window fields and the exceptional probability}\phantomsection\label{sec-C.2}
+
+The propagation integrates the annular transfer in radial frequency using the transform $J_0(|k|R\sqrt w)$, with spectral pieces split at $\ell,u,\rho,1$ in $s|k|$ and at the routing seam. Multiply by the Fourier transform of a square of side 4. Use 25 centers $(iR/4,jR/4)$ with $-2\le i,j\le2$ integral and five additional entries $(0,0)$, $(8,0)$, $(16,8)$, $(32,0)$ and $(41.5,7.25)$. The last set can repeat grid entries. With 64 frequency nodes per piece, 92 spectral nodes per piece, 220 radial nodes and 256 angles, the largest signed changes in absolute value are
+\begin{center}
+\begin{tabular}{lrrr}
+\hline
+Pair & Ordinary & Cubic port & Deterministic low port\\
+\hline
+A & $8.55\times10^{-16}$ & $4.73\times10^{-16}$ & $1.29\times10^{-5}$\\
+B & $3.46\times10^{-17}$ & $3.72\times10^{-7}$ & $3.46\times10^{-17}$\\
+\hline
+\end{tabular}
+\end{center}
+The entries predicted to vanish are numerical residuals. A separate integration of the annular intensity in position space at the first three additional entries agrees with the signed differences within $2.47\times10^{-16}$ for the finer rule, including an additional log-port check.
+
+For the scene panels in the article, let $C_0$ be a normalized CAVE cube \cite{cave} and $T$ its spatial marginal. Use beads for A and flowers for B. Average the measured layers in $4\times4$ blocks, weight their 31 wavelengths by the trapezoidal rule from 400 to 700 nm in 10 nm increments, set $s=\lambda/(400\,{\rm nm})$ and normalize to one. With $\mu_\pm$ the laws already including the 15\% background, form
+\[
+ \nu_\pm=0.65 C_0+0.35(T*_y\mu_\pm).
+\]
+The spatial convolution commutes with each port image and preserves the spectral marginal. The same ports agree, and the remaining normalized target differences are $8.09\times10^{-7}$ and $7.61\times10^{-5}$. The common reflectance data define a synthetic background and shifts. The $128\times128$ sites have pitch 4 with side-4 square integration. The support radii are at most $R+254\sqrt2$, requiring larger spatial domains than the original disks. At the separating ports the sampled maxima are $5.88\times10^{-7}$ and $1.66\times10^{-8}$. Refining the spectral, radial and window quadratures changes the mean or signed field at any sampled site by less than $1.6\times10^{-17}$ for these two scenes.
+
+For simultaneous contact choose $\rho=\sqrt2-1$, $B=1+\sqrt2$. We use the ordinary identities in Eqs.~(\ref{C-disk}) and (\ref{C-ordinary}) on the full band with $(J,m)=(6,14)$ and $(7,13)$, respectively, $R=64$, $\delta=0$ and no extra 15\% background. The files \texttt{double\_disk.json} and \texttt{double\_log.json} store each coefficient as a rational pair representing $a+b\sqrt2$. The script \texttt{double\_check.py} verifies the field identities over this field. Multiplying the optical rows by $\prod_{i=1}^{J+1}(p+2i)^2$ clears their poles. The spectral denominator has degree at most $m$ and all entries are bounded at infinity. Thus a cleared identity has degree at most $2(J+1)+m$. The script checks $2(J+1)+m+4$ distinct regular points $p=i+1/3$, starting at $i=0$. It also verifies the unit target responses and the norms.
+
+The two normalized gaps are 0.00150507 and 0.00456877. At 25 grid positions with pitch 16 the largest ordinary residuals are $5.14\times10^{-17}$ and $1.62\times10^{-16}$. The flat probability of Sec.~4 of the main text produces peak absolute differences of $6.13\times10^{-5}$ and $2.23\times10^{-4}$. This calculation checks two particular laws. The proof for arbitrary spectra, including the endpoint assignments, is in \hyperref[sec-A.4]{Sec.~A.4}.
+
+\subsection{Why a dyadic grid can underestimate harmonic error}\phantomsection\label{sec-C.3}
+
+Write $x=(s-L)/(S-L)$, $1/2<a<1$, $\tau(x)=2\,{\rm dist}(x,\mathbb Z)$ and $h(x)=(1-a)\sum_{j\ge0}a^j\tau(2^jx)$. Let $h_N$ retain the first $N$ levels. As in \hyperref[sec-B.8]{Sec.~B.8}, keep the odd harmonics of each tent wave whose total frequency is below $2^N$. With the constant term chosen to give zero at $x=0$, the resulting polynomial is
+\begin{equation}
+ g_N(x)=\frac{4(1-a)}{\pi^2}\sum_{j=0}^{N-1} a^j
+ \sum_{\substack{k\ge1\ {\rm odd}\\ k2^j<2^N}}
+ \frac{1-\cos(2\pi k2^j x)}{k^2}.
+ \label{C-trig}
+\end{equation}
+The nonnegative harmonic terms give $0\le g_N\le h_N\le h$. With $F_N=(a^N-2^{-N})/(2a-1)$, \hyperref[sec-B.8]{Sec.~B.8} proves
+\begin{equation}
+ \frac23 a^N+\frac{2(1-a)}9 F_N
+ \le\|h-g_N\|_\infty\le
+ \frac23 a^N+\frac{4(1-a)}{\pi^2}F_N .
+ \label{C-harmonicbound}
+\end{equation}
+The upper bound uses $1-\cos u\le2$. The lower bound evaluates the error at $x=1/(3\cdot2^N)$, a point that avoids the eventual zeros of the ideal tail on a dyadic test grid (Fig.~\ref{C-probe}).
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=.99\linewidth]{tail.pdf}
+\caption{Spectral approximation at $a=3/4$. (a) The first four cells of $h_8$, its harmonic approximation $g_8$, and samples of $h$. The segment marks the exact-coordinate probe at $1/768$. (b) Bounds from Eq.~(\ref{C-harmonicbound}) and two numerical lower estimates, divided by $a^N$. The uniform grid uses $x=j/2^{16}$ and the other probe uses $x=1/(3\cdot2^N)$.}
+\label{C-probe}
+\end{figure}
+
+Use $a=3/4$ and $x_j=j/2^{16}$ for $0\le j<2^{16}$. The exact ideal response there is $h_{16}$ because all later tent terms are zero. We synthesized $g_N$ on this grid by inverse Fourier transformation for $N=1,\ldots,14$. Its constant coefficient is the sum of the positive amplitudes of the retained $1-\cos$ terms. Each corresponding pair of opposite nonzero frequencies receives minus half its amplitude. The factorization into an odd integer times a power of two is unique. Direct cosine sums at selected points agree within $2\times10^{-12}$.
+
+For $x_*=1/(3\cdot2^N)$ the tail instead reaches its maximum. Each tent term from level $N$ onward equals $2/3$, so
+\[
+ h(x_*)=2(1-a)x_*\sum_{j=0}^{N-1}(2a)^j+\frac23 a^N .
+\]
+This is rational for rational $a$. For $N=8$, $h(1/768)=19427/196608$. Direct 200-bit ball evaluation of the finite series for $g_8$ gives
+\[
+ 0.07961140074471<h(1/768)-g_8(1/768)<0.07961140074472 .
+\]
+The largest error on the dyadic grid is 0.07358047 to eight decimal places. The off-grid value gives a lower bound on the true supremum, which lies below 0.086238 by Eq.~(\ref{C-harmonicbound}). The script \texttt{harmonic\_check.py} repeats the probe for $a=3/5,3/4,9/10$ and $N=1,\ldots,16$. The dyadic comparison in the figure uses only $a=3/4$. For the piecewise linear truncation $h_N$ alone the exact supremum is $(2/3)a^N$.
+
+\subsection{A fixed estimator at a finite photon budget}\phantomsection\label{sec-C.4}
+
+\subsubsection{Training, constraint refinement and test domains}\phantomsection\label{sec-C.4.1}
+
+We use the two pupils and full band ratios from Table~\ref{C-pairs} and change the source support to $[-2,2]^2$. The 81 allowed centers have both coordinates in $\{-12,-9,\ldots,12\}$. A hit is integrated over a square of side 4. Group centers under reflections and coordinate interchange, giving 15 orbits. Each kernel $K_i(z)$ is the probability of one category averaged uniformly over one orbit at point source $z=(s,y)$. Misses are included for the two-port fits. With ordinary hits the miss can be absorbed in the free intercept. Symmetry of each averaged kernel allows test positions with $0\le y_2\le y_1\le2$. The model does not restrict the source itself to a symmetric profile.
+
+For each target $f=g_C$ or $g_X$, response, pupil and count we fit a single pair $(w,c)$ by linear programming on a finite set $\mathcal T$,
+\begin{equation}
+ \min_{w,c}\ \max_{z\in\mathcal T}
+   |c+w^TK(z)-f(z)|+\frac{\|w\|_1}{2\sqrt n}.
+ \label{C-fit}
+\end{equation}
+The article compares ordinary hits, $h_{\rm step}$, $g_C$ and $g_X$ for $n=10^4,10^6,10^8,10^9$. The source tables also retain other trial designs. The initial grid consists of ten ordered spatial pairs drawn from four equally spaced coordinates and 121 cosine-spaced spectral nodes augmented by endpoints, fractional positions and points close to routing seams. We include seams of the binary split and of the three-color control at multiples of $2d/3$ in log scale, where $d=-\log\rho$. The initial constraint counts are 1330 in A and 1390 in B.
+
+An additional bank uses 15 spatial positions from five coordinates, dyadic cells with fractional offsets $1/3$ and $2/3$ through depth 10, a uniform 1025-point grid, 1600 shifted points and seam probes. It has 70,245 and 70,290 entries. After each fit we add at most 32 constraints with large violations, including the largest residual for each spatial position when it exceeds the fitted error. The stopping tolerance on the bank is $5\times10^{-6}$, with at most nine fits. The linear programs use HiGHS dual simplex with a feasibility tolerance of $5\times10^{-9}$.
+
+For evaluation we use 1371 separate uniform spectral draws, the two endpoints, two interior thirds and one point on each side of each seam at distance $3\times10^{-9}$. Spatial positions include 13 scrambled Halton points reflected into the triangular domain and five fixed probes, including the origin and two corners of the triangle. Boundary probes can recur in training and evaluation. The two test sets contain 24,858 and 24,930 atoms. Training uses a $7\times7$ Gauss--Legendre integral over the square, and evaluation uses $10\times10$. The intensity is
+\[
+ \frac{[J_1(u)-\rho J_1(\rho u)]^2}{4\pi s^2(1-\rho^2)u^2},
+ \qquad u=\frac{\text{distance from the point source}}{2s},
+\]
+with its continuous value at zero. These finite constraints cannot control every off-grid source. Across all 224 refined fits in the archive, the largest test excess over the fitted penalized objective was about $7.48\times10^{-4}$.
+
+\subsubsection{Counting rule and an exact reduction for mixtures}\phantomsection\label{sec-C.4.2}
+
+Fix the weights before choosing the source. Set $A=\|w\|_1$ and $K(\mu)=\int K(z)\,d\mu(z)$. For $A>0$, sample index $i$ with probability $|w_i|/A$, choose a center uniformly from its orbit and observe the actual category. Denote by $I_i$ the indicator of the specified category. Average over $n$ incident photons the score
+\begin{equation}
+ c+\tfrac12\sum_j w_j+A\operatorname{sgn}(w_i)(I_i-\tfrac12).
+ \label{C-score}
+\end{equation}
+The last term is $\pm A/2$ with positive-sign probability
+$1/2+(w^T K(\mu)-\sum_jw_j/2)/A$. Define
+\[
+ b(\mu)=c+w^TK(\mu)-\int f\,d\mu,\qquad
+ z_*(\mu)=\frac{w^TK(\mu)-\sum_j w_j/2}{\sqrt n}.
+\]
+Independence gives the exact squared error in expectation
+\begin{equation}
+ {\rm MSE}(\mu)= b(\mu)^2+\frac{A^2}{4n}-z_*(\mu)^2 .
+ \label{C-mse}
+\end{equation}
+For $A=0$ return the constant $c$ and the same expression applies. These formulas also allow direct binomial simulation of Eq.~(\ref{C-score}).
+
+\noindent\phantomsection\label{st-C-Lemma-1}\textbf{Lemma C.1 (two atoms suffice for a fixed randomized score).}
+On any finite set of test atoms, some distribution supported on at most two of the atoms maximizes Eq.~(\ref{C-mse}) over all their probability mixtures.
+
+\noindent\emph{Proof.}
+Map each atom to $(z_*,b)$. Mixtures fill the convex hull of these points. At fixed $z_*$ the expression is convex in $b$, so a maximum is attained at an endpoint of a vertical section. For a polygon such an endpoint lies on an edge. A segment or a single point already has the required representation. Every edge is generated by two atoms, proving the assertion. Along the segment from $(z_0,b_0)$ to $(z_0+\delta z,b_0+\delta b)$ the only possible interior maximizer, apart from a constant edge, has parameter
+\[
+ \lambda=-\frac{b_0\delta b-z_0\delta z}{(\delta b)^2-(\delta z)^2},
+ \quad (\delta b)^2<(\delta z)^2,\quad 0<\lambda<1 .
+\]
+It suffices to compare these values and all vertices. \hfill$\square$
+
+The script \texttt{mixtures.py} recomputes the test kernels from the intensity and the saved weights, builds this two-dimensional hull, and evaluates each candidate. In the four designs, two targets, two pupils and four counts, the numerical maximum over mixtures coincided with the largest single-atom result in all 64 cases. Table~\ref{C-finite} gives the results used for the largest count in the article. The hull calculation uses floating-point quadrature and geometry. The lemma concerns a fixed estimator, independently of whether its coefficients minimize Eq.~(\ref{C-fit}).
+
+\begin{table}[htbp]
+\centering
+\caption{Numerical maximum root mean square error over mixtures of the indicated test atoms. Each column after the target uses a separate fitted score at $n=10^9$.}
+\label{C-finite}
+\begin{tabular}{llrrrr}
+\hline
+Case & Target & Ordinary & Binary & Cubic & Log\\
+\hline
+A & $g_X$ & 0.02261 & 0.02016 & 0.00143 & 0.00482\\
+B & $g_C$ & 0.11284 & 0.07546 & 0.00605 & 0.02611\\
+\hline
+\end{tabular}
+\end{table}
+
+\subsection{Sensitivity to specified calibration errors}\phantomsection\label{sec-C.5}
+
+As a separate comparison we fit one common score for six instrument states. Take $\Delta\rho=-0.005,0,0.005$ and conditional misrouting probability $e=0,0.01$. For two ports the actual probability becomes $(1-e)h+e(1-h)$. Misses are unchanged by this swap. Use the maximum residual in Eq.~(\ref{C-fit}) over the six states on the initial training grid. The nominal fit uses only $(0,0)$. To evaluate both fits we add $\Delta\rho=\pm0.0025$ and $e=0.005$, giving 15 combinations. The test set here uses 8484 atoms in A and 8568 in B, with $9\times9$ square quadrature. Its source positions and spectral probes differ from those in \hyperref[sec-C.4]{Sec.~C.4}. The comparison is discrete in calibration space.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=.99\linewidth]{calibration.pdf}
+\caption{Case A, cubic probability and cubic target at $10^9$ incident photons. The nominal fit (a) and the six-condition fit (b) use identical test atoms at each calibration setting. The curves show the maximum atomwise root mean square error for each of three misrouting probabilities.}
+\label{C-robust}
+\end{figure}
+
+In Fig.~\ref{C-robust} the maximum over the 15 tested states decreases from 0.02383 to 0.01136. At exact calibration it increases from 0.00640 to 0.01110. This sensitivity study treats errors in the radius ratio and a symmetric swap of hit labels. A continuous uncertainty region, losses varying across ports or chromatic changes of the spatial response could change the ranking.
+
+\subsection{An ordinary image and two identical port totals}\phantomsection\label{sec-C.6}
+
+\subsubsection{A different positive pair at the pupil and bandwidth of A}\phantomsection\label{sec-C.6.1}
+
+Use the split $h_{\rm step}$ of \hyperref[sec-C.1]{Sec.~C.1}, with $\rho=1/2$ and $B=7/2$. Here the spatial disk has radius 64. The radius-128 pair in Table~\ref{C-pairs} tests a different question, namely failure of the cubic probability even with its full port field.
+
+Use the two radius-64 pairs from Ref.~\cite{p1}, Sec.~C.1. Their original bands are $[1,2]$ and $[1,3]$. Call the pairs $C^\pm$ and $X^\pm$, for the cubic and log contacts respectively. Both have the form of Eq.~(\ref{C-positive}), with $(J,m)=(6,14)$ and $(7,13)$ and zero offset. The files \texttt{disk.json} and \texttt{mixed.json} in \texttt{verification/new/evidence} contain their rational coefficients. In each pair the ordinary field and spatial marginal agree. Before forming the positive densities, the two signed cores $V$ have target integrals $(1,0)$ and $(0,1)$ respectively in the coordinates $(s^3,\log s)$.
+
+Extend each source by zero to the full band and mix it with 15\% of the same probability law uniform in scale and area on the disk. Use tildes for the resulting laws. Define
+\begin{align}
+ d_i&=\int h_{\rm step}\,d(\widetilde i^+-\widetilde i^-),\qquad i=C,X,\nonumber\\
+ w_*&=\frac{d_X}{d_X-d_C},\qquad
+ \mu^\pm=w_*\widetilde C^\pm+(1-w_*)\widetilde X^\pm .
+ \label{C-mixtotals}
+\end{align}
+We obtain $d_C\simeq-0.07180059472$ and $d_X\simeq0.04426411017$, so $w_*\simeq0.3813744257$ lies strictly between zero and one. The exact definition gives $w_*d_C+(1-w_*)d_X=0$. Total mass one gives equality at the longer wavelengths too. The source differences in the means of $g_C$ and $g_X$ are approximately $0.00027942359$ and $0.00227668890$. They follow by multiplying the corresponding unit responses by the positive factors in Eq.~(\ref{C-size}) for the two core bands and by $w_*$ and $1-w_*$ respectively. Thus the full fields at the two ports must distinguish the sources by the sub-band recovery argument in the article.
+
+For reproducibility, the unnormalized signed spectral marginal of the disk example is $\sum_j C_{0j}s^j$. Integrate it from 1 to $\sqrt B$. In the mixed example it is
+\[
+ \frac4{\pi s}\sqrt{(v-\alpha)(\beta-v)}\sum_j C_{0j}v^j,\qquad
+ v=\beta/s^2,\quad \alpha=1/16,\quad\beta=9/16 .
+\]
+Put $z=\beta/B$, $Q(v)=(v-\alpha)(\beta-v)$ and $M_j=\int_z^\beta v^{j-1}\sqrt{Q(v)}\,dv$. The integral over the short port is $(2/\pi)\sum_j C_{0j}M_j$. In both cases multiply by $0.85\cdot1.8/(\sqrt{B_0-1}\|V\|_2)$ from Eq.~(\ref{C-positive}). For $\xi=(\alpha+\beta)/2$, $r=(\beta-\alpha)/2$, $\theta=\arccos((z-\xi)/r)$, substitution of $v=\xi+r\cos u$ gives
+\begin{align*}
+ M_0&=\xi\theta-r\sin\theta-2\sqrt{\alpha\beta}\arctan\!\left(\sqrt{\alpha/\beta}\tan(\theta/2)\right),\\
+ M_1&=\tfrac12 r^2(\theta-\sin\theta\cos\theta).
+\end{align*}
+Integrating the derivative of $v^jQ(v)^{3/2}$ yields
+\begin{equation}
+ (j+3)M_{j+2}=z^jQ(z)^{3/2}+(j+3/2)(\alpha+\beta)M_{j+1}-j\alpha\beta M_j .
+ \label{C-mixtotalsrec}
+\end{equation}
+In \texttt{verification/new}, the program \texttt{total\_vs\_field.py} uses exact coefficient checks for the ordinary cancellations and 512-bit balls for the two signed masses and the mixture weight. Separate quadrature of the nonnegative densities gives a common short-port mass of about 0.67641836.
+
+\subsubsection{A central-window decision with two known candidates}\phantomsection\label{sec-C.6.2}
+
+Take a square of side 4 centered at zero and one independent photon per trial. Write $p$ for the ordinary hit probability and $l_\pm$ for the probability of a short-port hit under $\mu^\pm$. Radial-frequency integration as in \hyperref[sec-C.2]{Sec.~C.2} gives
+\[
+ p\simeq0.004501836187,\qquad l_+\simeq0.003878549726,\qquad
+ l_-\simeq0.003998711109 .
+\]
+The refined quadrature uses 56 frequency and 84 spectral nodes per piece, 156 radial source nodes and 240 directions. A calculation in the position domain integrates both positive densities against the annular point intensity
+\[
+ \frac{1}{4\pi s^2(1-\rho^2)}
+ \left(\frac{J_1(t)-\rho J_1(\rho t)}{t}\right)^2,\qquad
+ t=\frac{|z_{\rm im}-y|}{2s},
+\]
+where $z_{\rm im}$ is focal-plane position and $y$ is source position. Use the continuous value at zero. With 88 spectral, 112 radial, 90 angular and seven nodes on each side coordinate of the square, its short-port probabilities agree with the Fourier result within $3\times10^{-15}$. This agreement checks numerical propagation. Equation~(\ref{C-mixtotals}) and the ordinary field identities establish the exact equalities.
+
+Under either law the number of hits $J$ has the binomial distribution with parameters $(n,p)$. Given $J=j$, the short count $K$ has parameters $(j,l_\pm/p)$. The long count is $j-K$ and the miss probability is common. For equal priors, $l_->l_+$ gives the likelihood rule to select $\mu^-$ if
+\begin{equation}
+ K>j\,\frac{\log[(p-l_+)/(p-l_-)]}
+ {\log(l_-/l_+)+\log[(p-l_+)/(p-l_-)]}.
+ \label{C-shortdecision}
+\end{equation}
+Ties may be assigned either way. Averaging the conditional binomial tail probabilities over $J$ gives
+\[
+\begin{array}{c|rrrr}
+ n& 10^4 &10^5&5\times10^5&10^6\\ \hline
+ \text{Error with port} &0.393288&0.195726&0.027654&0.003361\\
+ \text{Error without port}&0.5&0.5&0.5&0.5
+\end{array}
+\]
+The file \texttt{photon\_test.py} truncates the outer sum with omitted probability below $4\times10^{-15}$ for the seven reported counts in the data file. A separate sum conditioning on the long-port count in \texttt{other\_count.py} agrees within $10^{-12}$. These are numerical probabilities for a known pair. The source support, task and estimator all differ from those in \hyperref[sec-C.4]{Sec.~C.4}.
+
+\FloatBarrier
+
+\begin{thebibliography}{99}
+\bibitem{p1} Optics project, ``Two bandwidth thresholds for spectral moments in broadband annular imaging,'' companion manuscript, revision 4, Theorem 1, Appendix~A, Secs.~B.4--B.5 and Sec.~C.1 (unpublished).
+\bibitem{bost} A. Bostan and P. Dumas, \href{https://doi.org/10.4169/000298910X515785}{``Wronskians and linear independence,''} Am. Math. Mon. \textbf{117}, 722--727 (2010).
+\bibitem{le} D. Le, N. Bariletto, A. Rinaldo, and N. Ho, \href{https://arxiv.org/abs/2608.08597v1}{``Partial differential equation barriers to identifiability in infinite mixture models,''} arXiv:2608.08597v1 (2026).
+\bibitem{tak} Y. Mishura and A. Schied, \href{https://doi.org/10.1016/j.jmaa.2018.12.047}{``On (signed) Takagi--Landsberg functions: $p$th variation, maximum, and modulus of continuity,''} J. Math. Anal. Appl. \textbf{473}, 258--272 (2019). See \href{https://arxiv.org/abs/1806.05702}{author version}, Theorem~2.5.
+\bibitem{hoe} W. Hoeffding, \href{https://doi.org/10.1080/01621459.1963.10500830}{``Probability inequalities for sums of bounded random variables,''} J. Am. Stat. Assoc. \textbf{58}, 13--30 (1963).
+\bibitem{don} D. L. Donoho, \href{https://doi.org/10.1214/aos/1176325367}{``Statistical estimation and optimal recovery,''} Ann. Stat. \textbf{22}, 238--270 (1994).
+\bibitem{jud} A. Juditsky and A. Nemirovski, \href{https://doi.org/10.1214/08-AOS654}{``Nonparametric estimation by convex programming,''} Ann. Stat. \textbf{37}, 2278--2300 (2009).
+\bibitem{pw} Y. Polyanskiy and Y. Wu, \href{https://doi.org/10.1214/25-AOS2498}{``Dualizing Le Cam's method for functional estimation I: general theory,''} Ann. Stat. \textbf{54}, 1--24 (2026). See also \href{https://arxiv.org/abs/1902.05616v2}{arXiv:1902.05616v2}, Theorem~1.
+\bibitem{tem} V. N. Temlyakov, \href{https://arxiv.org/abs/2201.00415v1}{``On universal sampling representation,''} arXiv:2201.00415v1 (2022), Sec.~2.
+\bibitem{lag} J. C. Lagarias, \href{https://arxiv.org/abs/1112.4205}{``The Takagi function and its properties,''} RIMS K\^oky\^uroku Bessatsu \textbf{B34}, 153--189 (2012), Sec.~6.
+\bibitem{arb} F. Johansson, \href{https://doi.org/10.1109/TC.2017.2690633}{\textquotedblleft Arb: efficient arbitrary-precision midpoint-radius interval arithmetic,\textquotedblright} IEEE Trans. Comput. \textbf{66}, 1281--1292 (2017).
+\bibitem{cave} F. Yasuma, T. Mitsunaga, D. Iso, and S. K. Nayar, \href{https://doi.org/10.1109/TIP.2010.2046811}{\textquotedblleft Generalized assorted pixel camera: postcapture control of resolution, dynamic range, and spectrum,\textquotedblright} IEEE Trans. Image Process. \textbf{19}, 2241--2253 (2010). \href{https://cave.cs.columbia.edu/repository/Multispectral}{Columbia CAVE multispectral image database}.
+\end{thebibliography}
+\end{document}

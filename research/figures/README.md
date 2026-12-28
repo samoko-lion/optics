@@ -1,6 +1,8 @@
 # 图件
 
-以下为直接物理目录与现有材料。未改变理论内容或执行研究代码。
+[Optica 研究稿 R4 图源](optica-r4/) · [三篇论文](../manuscripts/optica-r4/)
+
+以下保留早期归档材料的入口。
 
 - [ANNULAR_COUNT_REGIMES_SYMBOLIC_CAPTION.md](ANNULAR_COUNT_REGIMES_SYMBOLIC_CAPTION.md)
 - [ANNULAR_CUBIC_THRESHOLD_SUPPORT_GEOMETRY_CAPTION.md](ANNULAR_CUBIC_THRESHOLD_SUPPORT_GEOMETRY_CAPTION.md)

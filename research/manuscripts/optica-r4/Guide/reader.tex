@@ -1,0 +1,47 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1.05in]{geometry}
+\usepackage{amsmath,xcolor}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={What survives broadband diffraction?},pdfauthor={Internal research draft},pdfsubject={Reader's guide to three research articles}}
+\definecolor{ink}{HTML}{192F3D}
+\definecolor{teal}{HTML}{006771}
+\definecolor{secondary}{HTML}{455E6A}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\IfFileExists{numbers.tex}{\input{numbers.tex}}{}
+\providecommand{\pageI}{}
+\providecommand{\pageII}{}
+\providecommand{\pageIII}{}
+\newcommand{\paper}[3]{\par\medskip{\sffamily\large\bfseries\color{teal}#1\hspace{.65em}#2\hfill{\normalsize #3}}\par}
+\begin{document}
+\color{ink}
+{\sffamily\small\color{secondary}OPTICS\hfill THREE RESEARCH ARTICLES\quad / \quad REVISION 4}\\[3pt]
+{\color{teal}\hrule height 0.75pt}
+\vspace{9pt}
+{\sffamily\LARGE\bfseries What survives broadband diffraction?}\par
+Blue and red light blur by different amounts. In an extended object, they may also come from different places. If the same image can arise from two different accounts of where the colors originated, which measurements of the object can we still trust?
+
+Each article starts with a square detector. Imagine knowing its hit probability exactly as it moves over an open part of the image plane. A finite set of positions, photon noise and additional detector outputs enter as separate changes to that experiment.
+
+\paper{I}{Can a pupil reveal a third moment but miss the variance?}{\pageI}
+In a 450--900 nm band with a central obstruction of radius 0.4 times the outer radius, the image fixes the arithmetic and geometric means and the third raw moment of wavelength. Two sources with the same image can still differ in variance and mean photon energy. Two optical cutoffs explain which moments survive. The remaining energy ambiguity gives a way to compare pupils.
+
+\paper{II}{Which tilt belongs to the source?}{\pageII}
+If red light moves farther to the right, correcting the apparent tilt requires knowing whether it originally came from higher up. An integrated spectrum gives the abundance of red photons. The image supplies two spectral weights for spatial moments. A second port can measure the missing correlation for a shift along one fixed axis.
+
+\paper{III}{Why keep two images when the totals agree?}{\pageIII}
+Two sources can have identical broadband images and send identical fractions of light to each spectral port. Among hits in the central square, however, the short-wavelength fractions can be 86.15\% and 88.82\%. This difference illustrates the value of recording which port was hit at each position. The minimum number of ports depends on the spectral response and the pupil.
+
+\medskip
+{\sffamily\bfseries One question for all three experiments}\par
+Let $A\mu$ be the measured probabilities for a source $\mu$ and let $T$ be the quantity of interest. How far apart can two answers be if the data agree within $\delta$?
+\[
+ \omega_T(\delta)=
+ \sup_{\|A\mu-A\nu\|_\infty\le\delta}|T(\mu)-T(\nu)|.
+\]
+An exact observation fixes the answer precisely when $\omega_T(0)=0$. How fast $\omega_T(\delta)$ shrinks as $\delta$ approaches zero determines how sensitive the answer is to small changes in the data.
+
+\vfill
+{\color{secondary}\footnotesize Each heading opens an article. The separate volumes include the proofs and computational methods.}
+\end{document}
