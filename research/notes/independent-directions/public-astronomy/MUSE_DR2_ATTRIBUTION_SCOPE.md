@@ -24,3 +24,9 @@
 ## CDS 权属区分的历史佐证（2026-12-28 补查）
 
 [CDS 提交的 CoreTrustSeal 申请文档](https://www.coretrustseal.org/wp-content/uploads/2019/02/Strasbourg-Astronomical-Data-Centre.pdf#page=9)（2019-02-05 认证版本，§II Licenses, R2 Response，PDF 第 9 页）自述其增添的元数据和增值内容由 CDS 持有并开放使用、保留数据生产者的原许可；部分科研机构来源的许可列于数据 ReadMe。该历史表述没有为 CDS 增值内容指定 CC BY 许可，早于 MUSE DR2 发布，也不适用于本地软件。此次仍未获得当前目录 rights_uri 的完整条款及 DOI 注册记录中的可判读权利声明；具体再分发范围继续 HOLD。未取得声明不表示不存在声明。本记录仅说明官方历史权属区分，不是现行许可确认或法律合规结论。
+
+## XDF 上游发行身份补查（2026-12-29）
+
+[MAST HLSP 总目录](https://mast.stsci.edu/hlsp/) 的 Hubble eXtreme Deep Field 项给出合集 DOI [10.17909/T9RG6J](https://doi.org/10.17909/T9RG6J)，登记发布日期为 2013-04-05；[官方 XDF Data Release 1.0](https://archive.stsci.edu/prepds/xdf/) 的 Citation 节列出 Illingworth et al., ApJS 209, 6 (2013)，[论文 DOI](https://doi.org/10.1088/0067-0049/209/1/6)。同一发布页 Data Products / Nomenclature 及 Data 的 ACS/WFC 60 mas 表中，四个 F606W、F814W 的 `sci`/`wht` 基名与旧目录文件名去掉本地 `.head` / `.cut.fits` 后对应，版本标记为 `v1`（1.0）。
+
+[MAST DOI 指引](https://archive.stsci.edu/publishing/doi) Step 1(b) 及 FAQ 说明 HLSP DOI 对应整个集合，文件版本须另行注明。上述为官方名称和版本身份的对应证据，未检查或下载原始 FITS、未检查本地头部或裁剪像素，不能证明逐字节来源链、裁剪方法、历史科学结果正确性或软件复现。
