@@ -52,3 +52,17 @@ P0 已完成证据试点，新颖性 HOLD；P1 宽泛证据分级已知先例，
 ## P4：民用生物显微图像档案（初筛，未立项）
 
 [Williams et al., Nature Methods 14 (2017), DOI 10.1038/nmeth.4326](https://doi.org/10.1038/nmeth.4326)，[作者稿 Fig.2](https://www.biorxiv.org/content/10.1101/089359v2.full.pdf#page=12)，已有基于三项公开显微研究标注的跨研究科学比较；这是资源作者展示再利用，不是外部独立团队从同一版本原始图像复现的证明。[REMBI 元数据建议，Nature Methods (2021)](https://doi.org/10.1038/s41592-021-01166-8) 与 [BioImage Archive 资源论文，JMB (2022)](https://doi.org/10.1016/j.jmb.2022.167505) 已建立明确在先的共享与复用范围。[档案政策 v1.2](https://www.ebi.ac.uk/bioimage-archive/help-policies/)（2026-09-17），Dataset submission, updates and persistence 第 6 条，说明修订不改变 accession；同一编号不直接建立同版本字节身份。此结论与已有天文档案出处审查相似，不是新光学规律。此次未核实同时具有独立团队、同一原始图像版本与新科学结果的案例；不足以独立成文，不启动技术项目。
+
+## 2026-12-29 工程可用性证据索引与立项状态
+
+以下汇总既有记录，不代表新科研突破或可部署算法。独立方向取舍以具体新科学贡献及相应验证证据为门槛，而不是资料数量。
+
+| 方向 | 已完成的补充证据 | 当前判断 |
+| --- | --- | --- |
+| P0 光计算 | [主张证据表及三轮 MLPerf 名单](optical-computing/CLAIM_EVIDENCE_PILOT.md)：有限的直接列名核查不是性能评价 | HOLD；未建立独立新贡献 |
+| P1 数值证据 | [发表证据范围](numerical-evidence/PUBLICATION_EVIDENCE_SCOPE.md)：宽泛证据分级已有直接先例 | 内部用途 GO；泛化理论 NO-GO，狭义元研究 HOLD |
+| P2 公共天文 | [MUSE/XDF 出处与发行版本](public-astronomy/MUSE_DR2_ATTRIBUTION_SCOPE.md)、[科研软件发行及实际采用参照](public-astronomy/SOFTWARE_ARTIFACT_EVIDENCE.md)：出处与复现、软件发布、实际采用各自独立 | 既有档案有部分可核出处；新科学发现、独立复现及工程部署均未建立；HOLD |
+| P3 光子生成 | [文献与公开产物范围](generative-optics/PHOTONIC_FLOW_MATCHING_SCOPE.md)：数据合理请求声明与归档软件先例，未确认独立复现 | 宽泛主张 NO-GO；具体新贡献 HOLD |
+| P4 生物显微档案 | 上节已有共享与复用先例及版本身份限制 | 不立项 |
+
+目录证据核查可提高已有成果的出处清晰度和审阅便利，但不能替代研究创新、独立复核或工程验收；不将协作者的三篇 R4 算作这批独立方向的成果。
